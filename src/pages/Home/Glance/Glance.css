@@ -1,0 +1,711 @@
+/* Viyash at a glance Section Styles */
+.glance-section {
+  width: 100%;
+  background: #F0F2F5;
+  padding: 80px 24px 96px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Section Header Container */
+.glance-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 56px;
+  gap: 16px;
+}
+
+/* Section title css */
+.glance-title {
+  margin: 0;
+  align-self: stretch;
+  color: #101828;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -0.02em;
+}
+
+/* Title divider with left line, icon, and right line */
+.glance-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* left line */
+.glance-divider-line-left {
+  width: 50px;
+  height: 1px;
+  background: #F8931D;
+}
+
+/* icon css */
+.glance-divider-icon {
+  width: 28px;
+  height: 22px;
+  aspect-ratio: 14 / 11;
+  object-fit: contain;
+  display: block;
+}
+
+/* right line css */
+.glance-divider-line-right {
+  width: 50px;
+  height: 1px;
+  background: #00AFEF;
+}
+
+/* Dynamic Cards Grid */
+.glance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 320px);
+  gap: 24px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* card css */
+.glance-card {
+  position: relative;
+  display: flex;
+  width: 320px;
+  min-width: 320px;
+  max-width: 320px;
+  padding-top: 32px;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 56px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #FFF;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.glance-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Content Area (Text) */
+.glance-card-content {
+  width: 100%;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+/* card title */
+.glance-card-title {
+  margin: 0;
+  align-self: stretch;
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 44px; /* 122.222% */
+  letter-spacing: -0.015em;
+  text-align: left;
+  transition: color 0.3s ease;
+}
+
+/* card tag line */
+.glance-card-tag {
+  margin: 4px 0 0 0;
+  align-self: stretch;
+  color: #1C1C1C;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 153.846% */
+  text-align: left;
+  transition: color 0.3s ease;
+}
+
+/* Bottom color vector / wave */
+.glance-card-wave-container {
+  width: 100%;
+  height: 10px;
+  display: flex;
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+}
+
+.glance-card-wave {
+  width: 320px;
+  height: 10px;
+  display: block;
+  flex-shrink: 0;
+  transition: height 0.3s ease, translate 0.3s ease, width 0.3s ease;
+  transform-origin: bottom center;
+}
+
+.glance-card-wave-flip {
+  transform: scaleX(-1);
+}
+
+/* ========================================================
+   HOVER KEYFRAME ANIMATIONS (Exact specs from Figma)
+   ======================================================== */
+
+/* --- Card 1: 3 / Business Segments --- */
+.glance-card-1:hover .glance-card-tag {
+  animation: kf_1640_918_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_918_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-1:hover .glance-card-wave {
+  animation:
+    kf_1640_915_height_0 0.3s linear forwards,
+    kf_1640_915_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_915_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 363px;
+  }
+}
+@keyframes kf_1640_915_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -353px;
+  }
+}
+
+.glance-card-1:hover .glance-card-title {
+  animation: kf_1640_917_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_917_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* --- Card 2: 150+ / Countries --- */
+.glance-card-2:hover .glance-card-tag {
+  animation: kf_1640_924_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_924_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-2:hover .glance-card-wave {
+  animation:
+    kf_1640_921_height_0 0.3s linear forwards,
+    kf_1640_921_width_0 0.3s linear forwards,
+    kf_1640_921_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_921_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 344px;
+  }
+}
+@keyframes kf_1640_921_width_0 {
+  0% {
+    animation-timing-function: ease-in;
+    width: 320px;
+  }
+  100% {
+    width: 325px;
+  }
+}
+@keyframes kf_1640_921_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 3px -334px;
+  }
+}
+
+.glance-card-2:hover .glance-card-title {
+  animation: kf_1640_923_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_923_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* --- Card 3: 250+ / Global Customers --- */
+.glance-card-3:hover .glance-card-title {
+  animation: kf_1640_534_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_534_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-3:hover .glance-card-wave {
+  animation:
+    kf_1640_536_height_0 0.3s linear forwards,
+    kf_1640_536_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_536_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 354px;
+  }
+}
+@keyframes kf_1640_536_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -344px;
+  }
+}
+
+.glance-card-3:hover .glance-card-tag {
+  animation: kf_1640_535_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_535_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* --- Card 4: 16 / Manufacturing Sites --- */
+.glance-card-4:hover .glance-card-tag {
+  animation: kf_1640_597_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_597_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-4:hover .glance-card-title {
+  animation: kf_1640_596_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_596_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-4:hover .glance-card-wave {
+  animation:
+    kf_1640_594_height_0 0.3s linear forwards,
+    kf_1640_594_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_594_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 286px;
+  }
+}
+@keyframes kf_1640_594_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -276px;
+  }
+}
+
+
+/* --- Card 5: 250+ / R&D Scientists --- */
+.glance-card-5:hover .glance-card-tag {
+  animation: kf_1640_657_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_657_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-5:hover .glance-card-title {
+  animation: kf_1640_656_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_656_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-5:hover .glance-card-content {
+  animation: kf_1640_655_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_655_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -1px;
+  }
+}
+
+.glance-card-5:hover .glance-card-wave {
+  animation:
+    kf_1640_658_height_0 0.3s linear forwards,
+    kf_1640_658_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_658_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 321px;
+  }
+}
+@keyframes kf_1640_658_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -311px;
+  }
+}
+
+
+/* --- Card 6: 3000+ / Skilled Employees --- */
+.glance-card-6:hover .glance-card-tag {
+  animation: kf_1640_718_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_718_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-6:hover .glance-card-wave {
+  animation:
+    kf_1640_719_height_0 0.3s linear forwards,
+    kf_1640_719_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_719_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 357px;
+  }
+}
+@keyframes kf_1640_719_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -347px;
+  }
+}
+
+.glance-card-6:hover .glance-card-title {
+  animation: kf_1640_717_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_717_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* --- Card 7: 175+ / Patents Filed --- */
+.glance-card-7:hover .glance-card-tag {
+  animation: kf_1640_780_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_780_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-7:hover .glance-card-title {
+  animation: kf_1640_779_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_779_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-7:hover .glance-card-wave {
+  animation:
+    kf_1640_777_height_0 0.3s linear forwards,
+    kf_1640_777_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_777_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 363px;
+  }
+}
+@keyframes kf_1640_777_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -352.5px;
+  }
+}
+
+
+/* --- Card 8: 110+ / APIs --- */
+.glance-card-8:hover .glance-card-wave {
+  animation:
+    kf_1640_841_height_0 0.3s linear forwards,
+    kf_1640_841_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_841_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 379px;
+  }
+}
+@keyframes kf_1640_841_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -368.5px;
+  }
+}
+
+.glance-card-8:hover .glance-card-title {
+  animation: kf_1640_839_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_839_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-8:hover .glance-card-tag {
+  animation: kf_1640_840_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_840_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* --- Card 9: 1,000+ / Drug products Registrations --- */
+.glance-card-9:hover .glance-card-wave {
+  animation:
+    kf_1640_899_height_0 0.3s linear forwards,
+    kf_1640_899_translate_0 0.3s linear forwards;
+}
+@keyframes kf_1640_899_height_0 {
+  0% {
+    animation-timing-function: ease-in;
+    height: 10px;
+  }
+  100% {
+    height: 336px;
+  }
+}
+@keyframes kf_1640_899_translate_0 {
+  0% {
+    animation-timing-function: ease-in;
+    translate: 0px 0px;
+  }
+  100% {
+    translate: 0px -325.5px;
+  }
+}
+
+.glance-card-9:hover .glance-card-tag {
+  animation: kf_1640_902_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_902_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #1C1C1C;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+.glance-card-9:hover .glance-card-title {
+  animation: kf_1640_901_color_0 0.3s linear forwards;
+}
+@keyframes kf_1640_901_color_0 {
+  0% {
+    animation-timing-function: ease-in;
+    color: #003D7A;
+  }
+  100% {
+    color: #FFF;
+  }
+}
+
+
+/* Responsive Media Queries */
+@media (max-width: 1080px) {
+  .glance-grid {
+    grid-template-columns: repeat(2, 320px);
+    gap: 20px;
+  }
+
+  .glance-section {
+    padding: 60px 20px 72px;
+  }
+
+  .glance-header {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 720px) {
+  .glance-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+
+  .glance-card {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    gap: 40px;
+  }
+
+  .glance-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 440px) {
+  .glance-section {
+    padding: 48px 16px;
+  }
+
+  .glance-title {
+    font-size: 26px;
+  }
+
+  .glance-card-title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+}
