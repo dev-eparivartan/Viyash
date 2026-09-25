@@ -1,7 +1,7 @@
 import React from 'react';
 import './Proper.css';
 
-const ValueChain = () => {
+const Proper = () => {
   const chainItems = [
     {
       id: 'intermediates',
@@ -120,5 +120,5 @@ const ValueChain = () => {
   );
 };
 
-export default ValueChain;
-export { ValueChain as Proper };
+export default Proper;
+

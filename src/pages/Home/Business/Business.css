@@ -1,0 +1,268 @@
+/* Business Section Styles */
+
+.business-section {
+  width: 100%;
+  padding: 80px 24px 96px;
+  background: #FFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.business-header {
+  margin-bottom: 56px;
+}
+
+/* Cards Grid / Container */
+.business-cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Base Card Styles */
+.business-card {
+  position: relative;
+  height: 551px;
+  flex: 1 0 0;
+  min-width: 0;
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transition: transform 0.3s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.business-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 40, 90, 0.15);
+}
+
+/* Individual Card Themes from Specs */
+.business-card--1 {
+  background: #063D6B;
+  border: 1px solid #EDEDED;
+}
+
+.business-card--2 {
+  background: #01589B;
+}
+
+.business-card--3 {
+  background: #3E86C4;
+}
+
+/* Content Area inside each Card */
+.business-card-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 46px 36px 0 32px;
+  gap: 24px;
+}
+
+/* Card Title */
+.business-card-title {
+  margin: 0;
+  align-self: stretch;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 39px; /* 108.333% */
+  letter-spacing: 0.07px;
+  white-space: pre-line;
+}
+
+/* Card Button / Link */
+.business-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px; /* 150% */
+  letter-spacing: -0.312px;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.business-card-btn:hover {
+  opacity: 0.85;
+}
+
+.business-card-btn-icon {
+  width: 11.667px;
+  height: 11.667px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.business-card-btn-icon svg {
+  width: 11.667px;
+  height: 11.667px;
+  display: block;
+}
+
+.business-card-btn:hover .business-card-btn-icon {
+  transform: translateX(4px);
+}
+
+/* Bottom Media Containers */
+.business-card-media {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: flex-end;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Card 1 Media (Conical Flasks) */
+.business-card-media--1 {
+  height: 275px;
+  justify-content: flex-start;
+}
+
+.business-card-img-1 {
+  width: 100%;
+  max-width: 367px;
+  height: 265px;
+  object-fit: contain;
+  object-position: bottom left;
+  display: block;
+}
+
+/* Card 2 Media (Stethoscope) */
+.business-card-media--2 {
+  height: 346px;
+  justify-content: center;
+}
+
+.business-card-img-2 {
+  width: 346px;
+  height: 346px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  filter: drop-shadow(-15px 3px 10px rgba(0, 47, 145, 0.56));
+}
+
+/* Card 3 Media (Animal Health / Calf) */
+.business-card-media--3 {
+  height: 349px;
+  justify-content: center;
+}
+
+.business-card-img-3 {
+  width: 512px;
+  max-width: 135%;
+  height: 349px;
+  aspect-ratio: 245 / 167;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  filter: drop-shadow(0 0 40px rgba(0, 0, 0, 0.25));
+}
+
+/* Responsive Styles */
+@media (max-width: 1120px) {
+  .business-cards-container {
+    gap: 16px;
+  }
+
+  .business-card {
+    height: 520px;
+  }
+
+  .business-card-content {
+    padding: 36px 24px 0 24px;
+    gap: 20px;
+  }
+
+  .business-card-title {
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  .business-card-img-2 {
+    width: 300px;
+    height: 300px;
+  }
+
+  .business-card-img-3 {
+    width: 440px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 860px) {
+  .business-cards-container {
+    flex-direction: column;
+    align-items: center;
+    max-width: 480px;
+  }
+
+  .business-card {
+    width: 100%;
+    flex: none;
+    height: 480px;
+  }
+
+  .business-section {
+    padding: 60px 20px 72px;
+  }
+
+  .business-header {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .business-card {
+    height: 440px;
+  }
+
+  .business-card-content {
+    padding: 28px 20px 0 20px;
+    gap: 16px;
+  }
+
+  .business-card-title {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .business-card-img-2 {
+    width: 250px;
+    height: 250px;
+  }
+
+  .business-card-img-3 {
+    width: 360px;
+    height: 250px;
+  }
+}

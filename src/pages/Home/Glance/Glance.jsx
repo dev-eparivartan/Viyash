@@ -1,6 +1,6 @@
 import React from 'react';
+import SecHeading from '../../../components/SecHeading/SecHeading';
 import './Glance.css';
-import viyashIcon from './assets/viyash-iocn.png';
 
 // Dynamic cards data with exact SVGs and gradients
 const defaultGlanceData = [
@@ -153,19 +153,8 @@ const defaultGlanceData = [
 const Glance = ({ cards = defaultGlanceData, title = 'Viyash at a glance' }) => {
   return (
     <section className="glance-section" aria-label="Viyash at a glance">
-      {/* Header with Title and Decorative Lines/Icon */}
-      <div className="glance-header">
-        <h2 className="glance-title">{title}</h2>
-        <div className="glance-divider" aria-hidden="true">
-          <div className="glance-divider-line-left" />
-          <img
-            src={viyashIcon}
-            alt=""
-            className="glance-divider-icon"
-          />
-          <div className="glance-divider-line-right" />
-        </div>
-      </div>
+      {/* Reusable Section Heading */}
+      <SecHeading title={title} className="glance-header" />
 
       {/* Dynamic Grid of Cards with card index classes for custom hover animations */}
       <div className="glance-grid">
