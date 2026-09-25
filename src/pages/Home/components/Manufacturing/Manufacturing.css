@@ -1,0 +1,524 @@
+/* Manufacturing Section Styles */
+
+.mfg-section {
+  width: 100%;
+  padding: 48px 0;
+  background: #FFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.mfg-header {
+  margin-bottom: 56px;
+  padding: 0 24px;
+}
+
+/* Metrics Pill Bar at Top of Map */
+.mfg-metrics-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  margin-bottom: -2px;
+}
+
+.mfg-metrics-bar {
+  display: flex;
+  width: 600px;
+  max-width: 90%;
+  height: 84px;
+  padding: 14px 32px;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  border-radius: 42px 42px 0 0;
+  background: linear-gradient(90deg, #005CC1 0%, #004A9C 100%);
+  box-sizing: border-box;
+}
+
+.mfg-metric-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.mfg-metric-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.mfg-metric-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mfg-metric-val {
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.3px;
+}
+
+.mfg-metric-lbl {
+  align-self: stretch;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: -0.1px;
+  white-space: nowrap;
+}
+
+.mfg-metric-divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.4);
+  flex-shrink: 0;
+}
+
+/* Map Card Container from Specs - Properly balanced top & bottom spacing */
+.mfg-map-card {
+  display: flex;
+  height: auto;
+  min-height: 700px;
+  padding: 36px clamp(24px, 4.5vw, 72px);
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  background: linear-gradient(275deg, #003978 3.96%, #0069DE 98.19%);
+  box-sizing: border-box;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.mfg-map-container {
+  position: relative;
+  width: 100%;
+  max-width: 1746px;
+  height: auto;
+  max-height: 748px;
+  aspect-ratio: 873 / 374;
+  background: url('./assets/map.png') transparent 50% / contain no-repeat;
+  user-select: none;
+  margin: 0 auto;
+}
+
+.mfg-map-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Country Flag Badges (No text label) */
+.mfg-badge {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 4px;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.mfg-badge:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  z-index: 8;
+}
+
+.mfg-badge--formulations {
+  background: #F8931D;
+}
+
+.mfg-badge--sales {
+  background: #7B1FA2;
+}
+
+.mfg-flag-img {
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Map Ring Pins */
+.mfg-pin {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.mfg-pin-core {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #FFF;
+}
+
+.mfg-pin--orange {
+  background: rgba(248, 147, 29, 0.4);
+  border: 2.5px solid #F8931D;
+}
+
+.mfg-pin--purple {
+  background: rgba(123, 31, 162, 0.4);
+  border: 2.5px solid #7B1FA2;
+}
+
+.mfg-pin--blue {
+  background: rgba(87, 228, 255, 0.4);
+  border: 2.5px solid #57E4FF;
+}
+
+/* 10 API Manufacturing Sites Card - Reduced */
+.mfg-api-card {
+  position: absolute;
+  display: flex;
+  width: 148px;
+  padding: 10px 14px;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 7px;
+  background: #ADD8FF;
+  box-shadow: 0 1.729px 5.186px 0 rgba(0, 0, 0, 0.15);
+  transform: translate(-50%, -50%);
+  z-index: 6;
+  box-sizing: border-box;
+}
+
+.mfg-api-card-title {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.mfg-api-number {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mfg-api-text {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mfg-api-card-sub {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin-top: 3px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Bottom Color Info Card / Legend */
+.mfg-legend-card {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  padding: 8px 18px;
+  align-items: center;
+  gap: 26px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 6;
+}
+
+.mfg-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.mfg-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.mfg-legend-dot--api {
+  background: #57E4FF;
+}
+
+.mfg-legend-dot--formulations {
+  background: #F8931D;
+}
+
+.mfg-legend-dot--sales {
+  background: #9C27B0;
+}
+
+/* Read More Button Below Map */
+.mfg-action-wrapper {
+  margin-top: 36px;
+  display: flex;
+  justify-content: center;
+}
+
+.mfg-read-more-btn {
+  background: #004B87;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 13px 40px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.mfg-read-more-btn:hover {
+  background: #003D7A;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1080px) {
+  .mfg-map-card {
+    height: auto;
+    min-height: auto;
+    padding: 30px clamp(16px, 4vw, 40px) 48px;
+  }
+
+  .mfg-map-container {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .mfg-metrics-bar {
+    width: min(600px, calc(100% - 48px));
+    height: auto;
+    min-height: 84px;
+    padding: 14px 20px;
+    gap: 24px;
+  }
+
+  .mfg-metric-val {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .mfg-metric-lbl {
+    font-size: 11.5px;
+    line-height: 15px;
+  }
+
+  .mfg-metric-divider {
+    height: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mfg-section {
+    padding: 48px 0 60px;
+  }
+
+  .mfg-header {
+    margin-bottom: 32px;
+    padding: 0 16px;
+  }
+
+  .mfg-metrics-wrapper {
+    margin-bottom: -1px;
+  }
+
+  .mfg-metrics-bar {
+    width: calc(100% - 32px);
+    max-width: 480px;
+    height: auto;
+    min-height: 68px;
+    border-radius: 34px 34px 0 0;
+    padding: 10px 14px;
+    gap: 10px;
+    justify-content: space-evenly;
+  }
+
+  .mfg-metric-item {
+    gap: 2px;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .mfg-metric-top {
+    gap: 5px;
+  }
+
+  .mfg-metric-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .mfg-metric-val {
+    font-size: 17px;
+    line-height: 17px;
+  }
+
+  .mfg-metric-lbl {
+    font-size: 10.5px;
+    line-height: 13px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .mfg-metric-divider {
+    height: 26px;
+    margin: 0;
+  }
+
+  .mfg-map-card {
+    height: auto;
+    min-height: auto;
+    padding: 24px 16px 52px;
+    flex-direction: column;
+  }
+
+  .mfg-map-container {
+    width: 100%;
+    height: auto;
+    position: relative;
+    overflow: visible;
+  }
+
+  .mfg-legend-card {
+    position: absolute;
+    bottom: -36px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-flex;
+    padding: 6px 14px;
+    gap: 14px;
+    border-radius: 6px;
+    max-width: calc(100% - 20px);
+    width: max-content;
+    box-sizing: border-box;
+    white-space: nowrap;
+  }
+
+  .mfg-legend-item {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .mfg-legend-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .mfg-action-wrapper {
+    margin-top: 28px;
+  }
+
+  .mfg-read-more-btn {
+    padding: 12px 32px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mfg-section {
+    padding: 36px 0 48px;
+  }
+
+  .mfg-metrics-bar {
+    width: calc(100% - 20px);
+    border-radius: 26px 26px 0 0;
+    padding: 8px 8px;
+    gap: 6px;
+    min-height: 60px;
+  }
+
+  .mfg-metric-icon svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .mfg-metric-val {
+    font-size: 15px;
+    line-height: 15px;
+  }
+
+  .mfg-metric-lbl {
+    font-size: 9.5px;
+    line-height: 11.5px;
+  }
+
+  .mfg-metric-divider {
+    height: 22px;
+  }
+
+  .mfg-map-card {
+    padding: 16px 10px 48px;
+  }
+
+  .mfg-legend-card {
+    bottom: -34px;
+    padding: 5px 10px;
+    gap: 10px;
+    max-width: calc(100% - 12px);
+  }
+
+  .mfg-legend-item {
+    font-size: 9.5px;
+    gap: 4px;
+  }
+
+  .mfg-legend-dot {
+    width: 6px;
+    height: 6px;
+  }
+}

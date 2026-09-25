@@ -48,7 +48,7 @@
   align-items: center;
   justify-content: center;
   gap: 14px;
-  margin-top: 14px;
+  margin-top: 18px;
 }
 
 .sec-heading--left .sec-heading-divider {
@@ -93,7 +93,7 @@
 
 /* Description (optional) */
 .sec-heading-desc {
-  margin: 24px 0 0 0;
+  margin: 54px 0 0 0;
   width: 1000px;
   max-width: 100%;
   color: #4A5565;
@@ -101,7 +101,7 @@
   font-size: 20px;
   font-style: normal;
   font-weight: 400;
-  line-height: normal;
+  line-height: 1.6;
   box-sizing: border-box;
 }
 
@@ -121,6 +121,7 @@
 @media (max-width: 1024px) {
   .sec-heading-desc {
     width: 100%;
+    margin-top: 36px;
   }
 }
 
@@ -131,7 +132,7 @@
 
   .sec-heading-divider {
     gap: 10px;
-    margin-top: 12px;
+    margin-top: 14px;
   }
 
   .sec-heading-line-left,
@@ -141,7 +142,7 @@
 
   .sec-heading-desc {
     font-size: 16px;
-    margin-top: 18px;
+    margin-top: 24px;
   }
 }
 

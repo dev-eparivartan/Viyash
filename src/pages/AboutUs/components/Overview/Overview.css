@@ -1,0 +1,261 @@
+/* Overview Section Styles */
+
+.overview-section {
+  width: 100%;
+  padding: 64px var(--page-padding-x, clamp(24px, 5.5vw, 80px)) 48px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+
+.overview-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Image + Text Top Card */
+.overview-top-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 23px;
+  align-self: stretch;
+  border-radius: 12px;
+  background: #FFF;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.10);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Top Card Image */
+.overview-card-image-wrapper {
+  height: 398px;
+  flex: 1 0 0;
+  border-radius: 12px 0 0 12px;
+  background-position: 50% 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: lightgray;
+  position: relative;
+  overflow: hidden;
+}
+
+.overview-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Top Card Content */
+.overview-card-text-wrapper {
+  flex: 1 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 48px 40px 24px;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.overview-card-title {
+  align-self: stretch;
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 133.333% */
+  letter-spacing: 0.07px;
+  margin: 0;
+}
+
+.overview-card-desc {
+  align-self: stretch;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  margin: 0;
+}
+
+/* Bottom Cards Grid */
+.overview-bottom-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  align-self: stretch;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Bottom Card (Mission / Vision) */
+.overview-bottom-card {
+  border-radius: 16px;
+  background: #01589B;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.10), 0 4px 6px -4px rgba(0, 0, 0, 0.10);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.overview-bottom-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(1, 88, 155, 0.25), 0 8px 10px -6px rgba(1, 88, 155, 0.20);
+}
+
+/* Second Card (Vision) Orange Background */
+.overview-bottom-card:nth-child(2),
+.overview-bottom-card--vision {
+  background: #F8931D;
+}
+
+.overview-bottom-card:nth-child(2):hover,
+.overview-bottom-card--vision:hover {
+  box-shadow: 0 20px 25px -5px rgba(248, 147, 29, 0.30), 0 8px 10px -6px rgba(248, 147, 29, 0.20);
+}
+
+.overview-bottom-card:nth-child(2) .overview-bottom-desc,
+.overview-bottom-card--vision .overview-bottom-desc {
+  color: #FFF;
+}
+
+/* SVG Icon Container */
+.overview-icon-wrapper {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.20);
+  box-sizing: border-box;
+}
+
+.overview-icon-svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* Bottom Card Title */
+.overview-bottom-title {
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 133.333% */
+  letter-spacing: 0.07px;
+  margin: 0;
+}
+
+/* Bottom Card Description */
+.overview-bottom-desc {
+  width: 100%;
+  max-width: 540px;
+  color: #DBEAFE;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 162.5% */
+  letter-spacing: -0.312px;
+  margin: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 991px) {
+  .overview-section {
+    padding: 48px 24px 36px;
+  }
+
+  .overview-top-card {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .overview-card-image-wrapper {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .overview-card-text-wrapper {
+    padding: 32px 24px;
+  }
+
+  .overview-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .overview-section {
+    padding: 36px 16px 28px;
+  }
+
+  .overview-container {
+    gap: 24px;
+  }
+
+  .overview-card-text-wrapper {
+    padding: 24px 18px;
+    gap: 12px;
+  }
+
+  .overview-card-title,
+  .overview-bottom-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .overview-card-desc,
+  .overview-bottom-desc {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .overview-bottom-card {
+    padding: 24px 20px;
+    gap: 14px;
+  }
+
+  .overview-card-image-wrapper {
+    height: 220px;
+  }
+}
+
+@media (max-width: 380px) {
+  .overview-section {
+    padding: 28px 12px 20px;
+  }
+
+  .overview-card-image-wrapper {
+    height: 180px;
+  }
+
+  .overview-card-text-wrapper {
+    padding: 20px 14px;
+  }
+
+  .overview-bottom-card {
+    padding: 20px 16px;
+  }
+}

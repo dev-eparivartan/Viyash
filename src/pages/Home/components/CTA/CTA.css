@@ -1,0 +1,159 @@
+/* CTA Section Styles */
+
+.cta-section {
+  width: 100%;
+  padding: 48px var(--page-padding-x, clamp(32px, 5.5vw, 80px)) 80px;
+  background: #FFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* CTA Card Container from Specs */
+.cta-card {
+  display: flex;
+  width: 1678px;
+  max-width: 100%;
+  min-height: 268px;
+  padding: 34px 24px 28px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  border-radius: 12px;
+  background: #F1F7FE;
+  box-sizing: border-box;
+}
+
+/* Header Icon */
+.cta-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.cta-icon {
+  width: 44px;
+  height: 40px;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* Text Content Area */
+.cta-text-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+/* Title from Specs */
+.cta-title {
+  margin: 0;
+  color: #101828;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+/* Description from Specs */
+.cta-desc {
+  margin: 0;
+  color: #4A5565;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* Button from Specs */
+.cta-btn {
+  display: flex;
+  width: 177px;
+  height: 53px;
+  padding: 15px 32px 14px 32px;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #01589B;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #00457A;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(1, 88, 155, 0.25);
+}
+
+.cta-btn-text {
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px; /* 150% */
+  letter-spacing: -0.312px;
+  white-space: nowrap;
+}
+
+.cta-btn-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-btn-icon svg {
+  display: block;
+}
+
+/* Responsive adjustments matching Hero section padding */
+@media (max-width: 960px) {
+  .cta-section {
+    padding: 40px 24px 60px;
+  }
+
+  .cta-card {
+    padding: 32px 20px 28px;
+    gap: 18px;
+    min-height: auto;
+  }
+
+  .cta-title {
+    font-size: 20px;
+  }
+
+  .cta-desc {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .cta-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-section {
+    padding: 30px 16px 50px;
+  }
+}

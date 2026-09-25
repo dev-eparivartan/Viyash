@@ -1,5 +1,5 @@
 import React from 'react';
-import SecHeading from '../../../components/SecHeading/SecHeading';
+import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Business.css';
 
 import imageFlasks from './assets/Image-1.png';

@@ -1,0 +1,348 @@
+/* Sustainability Section Styles */
+
+.sustainability-section {
+  width: 100%;
+  padding: 48px 0;
+  background: #FFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.sustainability-header {
+  margin-bottom: 56px;
+  padding: 0 24px;
+}
+
+/* =========================================
+   Carousel Section
+   ========================================= */
+
+.sustainability-carousel-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 10px 0;
+  cursor: grab;
+  user-select: none;
+}
+
+.sustainability-carousel-container:active {
+  cursor: grabbing;
+}
+
+/* Continuous infinite marquee track */
+.sustainability-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: max-content;
+  will-change: transform;
+}
+
+.sustainability-carousel-track.is-animating {
+  animation: sustainability-scroll 32s linear infinite;
+}
+
+.sustainability-carousel-container:hover .sustainability-carousel-track.is-animating {
+  animation-play-state: paused;
+}
+
+@keyframes sustainability-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-50% - 12px));
+  }
+}
+
+/* Individual Carousel Card */
+.sustainability-card {
+  position: relative;
+  width: 832px;
+  height: 443px;
+  flex-shrink: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sustainability-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
+}
+
+/* Background image */
+.sustainability-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Gradient overlay */
+.sustainability-card-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 41.62%, #000 99.93%);
+  pointer-events: none;
+}
+
+/* Card bottom content */
+.sustainability-card-content {
+  position: absolute;
+  left: 36px;
+  bottom: 32px;
+  right: 36px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+
+/* Image title */
+.sustainability-card-title {
+  margin: 0;
+  max-width: 320px;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1.25;
+  white-space: pre-line;
+}
+
+/* Optional subtitle */
+.sustainability-card-subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* =========================================
+   Logos / Certifications Row
+   ========================================= */
+
+.sustainability-logos-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-top: 64px;
+  padding: 0 24px;
+  width: 100%;
+  max-width: 1100px;
+  box-sizing: border-box;
+}
+
+.sustainability-logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.sustainability-logo-item:hover {
+  transform: translateY(-2px);
+}
+
+.sustainability-logo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* 1st logo: ISO 14001 */
+.sustainability-logo--1 {
+  width: 236px;
+  height: 133px;
+  flex-shrink: 0;
+  aspect-ratio: 236 / 133;
+}
+
+/* 2nd logo: Ecovadis */
+.sustainability-logo--2 {
+  width: 176.162px;
+  height: 108.024px;
+  flex-shrink: 0;
+  aspect-ratio: 106 / 65;
+}
+
+/* 3rd logo: Science Based Targets */
+.sustainability-logo--3 {
+  width: 175.109px;
+  height: 102.22px;
+  flex-shrink: 0;
+  aspect-ratio: 175.11 / 102.22;
+}
+
+/* 4th logo: CDP */
+.sustainability-logo--4 {
+  width: 152px;
+  height: 51px;
+  flex-shrink: 0;
+  aspect-ratio: 152 / 51;
+}
+
+/* =========================================
+   Buttons Row
+   ========================================= */
+
+.sustainability-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.sustainability-btn {
+  display: inline-flex;
+  height: 53px;
+  padding: 15px 40px 14px 40px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+/* 1st button: Primary filled */
+.sustainability-btn--primary {
+  background: #01589B;
+  color: #FFF;
+  border: 1px solid #01589B;
+}
+
+.sustainability-btn--primary:hover {
+  background: #00457A;
+  border-color: #00457A;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(1, 88, 155, 0.25);
+}
+
+/* 2nd button: Outline */
+.sustainability-btn--outline {
+  background: transparent;
+  color: #01589B;
+  border: 1px solid #01589B;
+}
+
+.sustainability-btn--outline:hover {
+  background: rgba(1, 88, 155, 0.05);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(1, 88, 155, 0.12);
+}
+
+/* =========================================
+   Responsive Breakpoints
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .sustainability-section {
+    padding: 60px 0 72px;
+  }
+
+  .sustainability-card {
+    width: 680px;
+    height: 380px;
+  }
+
+  .sustainability-logos-row {
+    gap: 36px;
+    margin-top: 48px;
+  }
+
+  .sustainability-logo--1 {
+    width: 190px;
+    height: auto;
+  }
+
+  .sustainability-logo--2 {
+    width: 145px;
+    height: auto;
+  }
+
+  .sustainability-logo--3 {
+    width: 145px;
+    height: auto;
+  }
+
+  .sustainability-logo--4 {
+    width: 130px;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .sustainability-section {
+    padding: 48px 0 60px;
+  }
+
+  .sustainability-header {
+    margin-bottom: 36px;
+  }
+
+  .sustainability-card {
+    width: clamp(280px, 85vw, 500px);
+    height: 300px;
+    border-radius: 18px;
+  }
+
+  .sustainability-card-content {
+    left: 24px;
+    bottom: 24px;
+    right: 24px;
+  }
+
+  .sustainability-card-title {
+    font-size: 20px;
+  }
+
+  .sustainability-card-subtitle {
+    font-size: 13px;
+  }
+
+  .sustainability-logos-row {
+    gap: 28px;
+    margin-top: 40px;
+  }
+
+  .sustainability-actions {
+    gap: 16px;
+    margin-top: 36px;
+  }
+
+  .sustainability-btn {
+    width: 100%;
+    max-width: 320px;
+    padding: 14px 24px;
+    font-size: 15px;
+  }
+}
