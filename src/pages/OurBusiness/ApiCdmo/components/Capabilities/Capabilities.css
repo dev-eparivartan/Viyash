@@ -1,0 +1,158 @@
+/* Capabilities Component Styles */
+
+.capabilities-section {
+  width: 100%;
+  padding: 48px 20px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.capabilities-container {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* Card CSS (Exact Specs) */
+.capabilities-card {
+  display: flex;
+  width: 930px;
+  max-width: 100%;
+  padding: 40px;
+  align-items: center;
+  gap: 32px;
+  border-radius: 16px;
+  border: 1px solid #F6F6F6;
+  background: #FFF;
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+/* Left Card CSS (Exact Specs) */
+.capabilities-left-box {
+  display: flex;
+  width: 360px;
+  max-width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: 16px;
+  background: rgba(0, 61, 122, 0.05);
+  padding: 32px 20px;
+  box-sizing: border-box;
+}
+
+/* Big Stat Title CSS (Exact Specs) */
+.capabilities-stat-value {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 72px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100%; /* 72px */
+  margin: 0;
+}
+
+/* Stat Tag CSS (Exact Specs) */
+.capabilities-stat-tag {
+  color: #6B7280;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Right Side Content Container */
+.capabilities-right-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1;
+  align-self: stretch;
+  min-width: 0;
+}
+
+/* Right Side Bar Item (Exact Specs) */
+.capabilities-bar-item {
+  display: flex;
+  padding: 16px 20px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+  align-self: stretch;
+  border-left: 4px solid #003D7A;
+  background: linear-gradient(90deg, rgba(0, 61, 122, 0.05) 0%, rgba(0, 61, 122, 0.00) 100%);
+  box-sizing: border-box;
+}
+
+/* Bar Title (Exact Specs) */
+.bar-title {
+  align-self: stretch;
+  color: #1E2939;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+/* Bar Tag (Exact Specs) */
+.bar-tag {
+  align-self: stretch;
+  color: #6B7280;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 21px */
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .capabilities-card {
+    flex-direction: column;
+    padding: 24px;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .capabilities-left-box {
+    width: 100%;
+    padding: 24px 16px;
+  }
+
+  .capabilities-stat-value {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 480px) {
+  .capabilities-section {
+    padding: 40px 16px;
+  }
+
+  .capabilities-card {
+    padding: 16px;
+  }
+
+  .capabilities-bar-item {
+    padding: 12px 16px;
+  }
+
+  .capabilities-stat-value {
+    font-size: 48px;
+  }
+}

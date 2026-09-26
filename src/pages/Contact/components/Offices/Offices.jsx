@@ -24,7 +24,7 @@ const OFFICES = [
   {
     id: 'corporate-hq',
     chip: 'Corporate HQ',
-    title: 'Head Office — India',
+    title: 'Head Office - India',
     image: buildingImg,
     theme: 'blue',
     company: 'Viyash Scientific Limited',

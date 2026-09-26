@@ -1,0 +1,315 @@
+/* CDMO Services Component Styles */
+
+.services-section {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top Area (F6F6F6 Gray Background) */
+.services-top-area {
+  width: 100%;
+  background: #F6F6F6;
+  padding: 48px 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.services-top-container {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Button CSS (Exact Specs) */
+.cdmo-learn-btn {
+  width: 163px;
+  height: 53px;
+  border-radius: 12px;
+  background: #01589B;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px; /* 150% */
+  border: none;
+  cursor: pointer;
+  margin-top: 32px;
+  margin-bottom: 48px;
+  box-shadow: 0 2px 6px rgba(1, 88, 155, 0.2);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cdmo-learn-btn:hover {
+  background: #00467c;
+  transform: translateY(-2px);
+}
+
+/* 3 Stat Cards Grid */
+.cdmo-stat-cards-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+/* Stat Card CSS (Exact Specs) */
+.cdmo-stat-card {
+  display: flex;
+  width: 359px;
+  max-width: 100%;
+  padding: 29px;
+  align-items: center;
+  gap: 16px;
+  border-radius: 12px;
+  background: #FFF;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cdmo-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* SVG Icon Box */
+.cdmo-stat-icon-box {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+/* Card Content Layout */
+.cdmo-stat-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2px;
+  flex: 1;
+}
+
+/* Card Value (Exact Specs) */
+.cdmo-stat-value {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+/* Card Title (Exact Specs) */
+.cdmo-stat-title {
+  align-self: stretch;
+  color: #1E2939;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* Card Tag Line (Exact Specs) */
+.cdmo-stat-tag {
+  align-self: stretch;
+  color: #99A1AF;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* Bottom Area (White Background) */
+.services-bottom-area {
+  width: 100%;
+  background: #FFFFFF;
+  padding: 48px 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.services-bottom-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 1200px;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* Left Image Card (Exact Specs) */
+.cdmo-image-card {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Gradient Overlay at Bottom of Image */
+.cdmo-image-card-overlay {
+  background: linear-gradient(0deg, rgba(28, 57, 142, 0.85) 0%, rgba(0, 0, 0, 0.00) 100%);
+  padding: 48px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Image Card Title (Exact Specs) */
+.cdmo-image-card-title {
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 133.333% */
+  letter-spacing: 0.07px;
+  margin: 0;
+}
+
+/* Image Card Tag (Exact Specs) */
+.cdmo-image-card-tag {
+  color: #DBEAFE;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 142.857% */
+  letter-spacing: -0.15px;
+  margin: 0;
+}
+
+/* Right Side Text Card (Exact Specs) */
+.cdmo-why-card {
+  align-self: stretch;
+  border-radius: 16px;
+  border: 1px solid #DBEAFE;
+  background: linear-gradient(135deg, #EFF6FF 0%, #FFF 100%);
+  padding: 32px 28px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+/* Why Title (Exact Specs) */
+.cdmo-why-title {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 133.333% */
+  letter-spacing: 0.07px;
+  margin: 0;
+}
+
+/* Why Tag (Exact Specs) */
+.cdmo-why-tag {
+  width: 100%;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22.75px; /* 162.5% */
+  letter-spacing: -0.15px;
+  margin: 0 0 4px 0;
+}
+
+/* Checkpoints List */
+.cdmo-points-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cdmo-point-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Check Icon Box (Exact Specs) */
+.cdmo-point-icon-box {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #0066CC;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Point Text (Exact Specs) */
+.cdmo-point-text {
+  color: #364153;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22.75px; /* 162.5% */
+  letter-spacing: -0.15px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .services-bottom-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cdmo-image-card {
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-top-area,
+  .services-bottom-area {
+    padding: 50px 16px;
+  }
+
+  .cdmo-stat-cards-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cdmo-stat-card {
+    width: 100%;
+  }
+
+  .cdmo-why-card {
+    padding: 24px 20px;
+  }
+}

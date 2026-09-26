@@ -1,0 +1,163 @@
+/* Business Hero Section Styles */
+
+.business-hero-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Hero Banner Container */
+.business-hero-banner {
+  width: 100%;
+  max-width: 1931px;
+  height: 488px;
+  position: relative;
+  background: linear-gradient(90deg, #015496 0%, #066b9d 50%, #008462 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 clamp(24px, 5vw, 80px);
+  overflow: hidden;
+}
+
+/* Overlay Background Image with Opacity 0.1 */
+.business-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.1;
+  background: url('./assets/hero-bg.png') lightgray 50% / cover no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Hero Banner Title (Exact CSS Specifications) */
+.business-hero-title {
+  width: 846px;
+  max-width: 100%;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.009px;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+  text-transform: uppercase;
+}
+
+/* Hero Banner Bottom Bar (Breadcrumb) */
+.business-hero-bottom-bar {
+  display: flex;
+  height: 40px;
+  padding: 10px 80px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  flex-shrink: 0;
+  align-self: stretch;
+  background: #E9F5FF;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Breadcrumb Navigation Content */
+.business-hero-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Home Breadcrumb Link */
+.breadcrumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #01589B;
+}
+
+/* Breadcrumb Icons */
+.breadcrumb-icon,
+.breadcrumb-separator {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Current Page Label */
+.breadcrumb-current {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .business-hero-banner {
+    height: 380px;
+  }
+
+  .business-hero-title {
+    font-size: 36px;
+  }
+
+  .business-hero-bottom-bar {
+    padding: 10px clamp(20px, 4vw, 40px);
+  }
+}
+
+@media (max-width: 576px) {
+  .business-hero-banner {
+    height: 280px;
+    padding: 0 16px;
+  }
+
+  .business-hero-title {
+    font-size: clamp(22px, 6vw, 28px);
+  }
+
+  .business-hero-bottom-bar {
+    padding: 10px 16px;
+    height: auto;
+    min-height: 40px;
+  }
+
+  .business-hero-breadcrumb {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .breadcrumb-link span,
+  .breadcrumb-current {
+    font-size: 13px;
+  }
+}

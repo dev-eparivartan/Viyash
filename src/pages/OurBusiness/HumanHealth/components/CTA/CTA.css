@@ -1,0 +1,165 @@
+/* Human Health CTA Component Styles */
+
+.human-cta-section {
+  width: 100%;
+  padding: 48px 20px 80px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.human-cta-container {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Card Container: Single Horizontal Row Layout */
+.human-cta-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 140px;
+  padding: 32px 48px;
+  border-radius: 20px;
+  background: #111827;
+  box-sizing: border-box;
+  gap: 32px;
+  box-shadow: 0 16px 40px rgba(17, 24, 39, 0.2);
+}
+
+/* Left Group */
+.human-cta-left-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+/* SVG Globe Box */
+.human-cta-icon-box {
+  display: flex;
+  width: 52px;
+  height: 52px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #0066CC;
+}
+
+/* Text Group */
+.human-cta-text-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+/* Title */
+.human-cta-title {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  margin: 0;
+}
+
+/* Tag / Subtitle */
+.human-cta-tag {
+  max-width: 580px;
+  color: #8E9BAE;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Right Action Button */
+.human-cta-btn {
+  display: inline-flex;
+  padding: 14px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: #0066CC;
+  color: #FFFFFF;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 102, 204, 0.4);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.human-cta-btn:hover {
+  background: #0052a3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 102, 204, 0.55);
+}
+
+.human-cta-btn-text {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.human-cta-btn-arrow {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s ease;
+}
+
+.human-cta-btn:hover .human-cta-btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 900px) {
+  .human-cta-card {
+    padding: 28px 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .human-cta-btn {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .human-cta-section {
+    padding: 40px 16px;
+  }
+
+  .human-cta-card {
+    padding: 24px 20px;
+  }
+
+  .human-cta-left-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .human-cta-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

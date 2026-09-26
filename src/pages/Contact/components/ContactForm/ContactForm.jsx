@@ -621,7 +621,7 @@ const ContactForm = () => {
           <BuildingHeaderIcon />
           <div className="contact-topbar-text-group">
             <h2 className="contact-topbar-title">
-              Viyash Scientific Limited — General Enquiry
+              Viyash Scientific Limited - General Enquiry
             </h2>
             <p className="contact-topbar-tagline">Fields marked * are mandatory</p>
           </div>
@@ -793,7 +793,7 @@ const ContactForm = () => {
             {/* File Upload Box */}
             <div className="contact-field-group contact-field-group--full">
               <label className="contact-field-label">
-                Attach Document <span className="contact-label-optional">(Optional — PDF / DOC / DOCX)</span>
+                Attach Document <span className="contact-label-optional">(Optional - PDF / DOC / DOCX)</span>
               </label>
               <div
                 className="contact-file-dropzone"

@@ -1,0 +1,266 @@
+/* SearchCard Component Styles */
+
+.human-health-search-section {
+  width: 100%;
+  padding: 80px 20px 48px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.human-health-search-container {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+/* Top Part: SecHeading Wrapper */
+.search-sec-heading-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.search-top-paragraph {
+  margin: 0 0 16px 0;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.search-top-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Middle Part: Stat Cards Grid */
+.human-health-stat-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Stat Card CSS (Exact Specs) */
+.human-health-stat-card {
+  display: flex;
+  width: 450px;
+  max-width: 100%;
+  padding: 34px;
+  align-items: center;
+  gap: 26px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  border: 1px solid #EDEDED;
+  background: #FFF;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.10);
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.human-health-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.12);
+}
+
+/* SVG Card Box CSS (Exact Specs) */
+.human-health-svg-card {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+  border-radius: 14px;
+  background: #01589B;
+}
+
+.human-health-stat-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+  flex: 1;
+}
+
+/* Title CSS (Exact Specs) */
+.human-health-stat-title {
+  align-self: stretch;
+  color: #06C;
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 36px; /* 112.5% */
+  letter-spacing: 0.396px;
+  margin: 0;
+}
+
+/* Tag CSS (Exact Specs) */
+.human-health-stat-tag {
+  align-self: stretch;
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 175% */
+  letter-spacing: -0.439px;
+  margin: 0;
+}
+
+/* Bottom Part: Search Bar Wrapper */
+.human-health-search-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  gap: 16px;
+}
+
+/* Search Tagline CSS (Exact Specs) */
+.human-health-search-tagline {
+  align-self: stretch;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 140% */
+  letter-spacing: -0.449px;
+  margin: 0;
+}
+
+.human-health-search-tagline strong {
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.449px;
+}
+
+/* Search Bar CSS (Exact Specs) */
+.human-health-search-bar {
+  display: flex;
+  height: 74px;
+  padding: 8px 30px;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 16px;
+  border: 1px solid #003D7A;
+  background: #FFF;
+  box-sizing: border-box;
+  gap: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.human-health-search-bar:focus-within {
+  border-color: #01589B;
+  box-shadow: 0 0 0 3px rgba(1, 88, 155, 0.15);
+}
+
+/* Input Text CSS (Exact Specs) */
+.human-health-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1A1A1A;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.15px;
+}
+
+.human-health-search-input::placeholder {
+  color: rgba(26, 26, 26, 0.50);
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.15px;
+}
+
+/* Search Icon CSS (Exact Specs) */
+.human-health-search-icon {
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1/1;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 991px) {
+  .human-health-stat-card {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .human-health-search-bar {
+    height: 64px;
+    padding: 8px 20px;
+  }
+
+  .human-health-search-input,
+  .human-health-search-input::placeholder,
+  .human-health-search-tagline,
+  .human-health-search-tagline strong {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .human-health-search-section {
+    padding: 40px 16px;
+  }
+
+  .human-health-stat-grid {
+    gap: 16px;
+  }
+
+  .human-health-stat-card {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .human-health-svg-card {
+    width: 52px;
+    height: 52px;
+  }
+
+  .human-health-stat-title {
+    font-size: 26px;
+  }
+
+  .human-health-search-bar {
+    height: 56px;
+    padding: 8px 16px;
+  }
+
+  .human-health-search-input,
+  .human-health-search-input::placeholder,
+  .human-health-search-tagline,
+  .human-health-search-tagline strong {
+    font-size: 15px;
+  }
+
+  .human-health-search-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
