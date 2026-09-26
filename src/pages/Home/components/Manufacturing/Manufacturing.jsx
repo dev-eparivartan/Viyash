@@ -1,19 +1,20 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Manufacturing.css';
 
-import mapImg from './assets/map.png';
-import flagBrazilI from './assets/flag-imgae-1.png';
-import flagItaly from './assets/flag-imgae-2.png';
-import flagTurkey from './assets/flag-imgae-3.png';
-import flagMexico from './assets/flag-imgae-4.png';
-import flagIndia from './assets/flag-imgae-5.png';
-import flagSweden from './assets/flag-imgae-6.png';
-import flagNetherlands from './assets/flag-imgae-7.png';
-import flagBrazilII from './assets/flag-imgae-8.png';
-import flagSpain from './assets/flag-imgae-9.png';
-import flagUsa from './assets/flag-imgae-10.png';
-import flagBelgium from './assets/flag-imgae-11.png';
+import mapImg from './assets/map.webp';
+import flagBrazilI from './assets/flag-imgae-1.webp';
+import flagItaly from './assets/flag-imgae-2.webp';
+import flagTurkey from './assets/flag-imgae-3.webp';
+import flagMexico from './assets/flag-imgae-4.webp';
+import flagIndia from './assets/flag-imgae-5.webp';
+import flagSweden from './assets/flag-imgae-6.webp';
+import flagNetherlands from './assets/flag-imgae-7.webp';
+import flagBrazilII from './assets/flag-imgae-8.webp';
+import flagSpain from './assets/flag-imgae-9.webp';
+import flagUsa from './assets/flag-imgae-10.webp';
+import flagBelgium from './assets/flag-imgae-11.webp';
 
 // Locations list with badges and pinpoint coordinates matching exact design
 export const defaultManufacturingLocations = [
@@ -115,7 +116,7 @@ const Manufacturing = ({
   title = 'Manufacturing Footprint',
   description = 'Manufacturing is the backbone of our platform. Our network brings together scale, scientific depth, quality discipline and regulatory readiness to make our products dependable in every market we serve - supporting the complex portfolios today and the capacities we are building for tomorrow.',
   buttonText = 'Read More',
-  buttonLink = '#',
+  buttonLink = '/manufacturing',
   className = '',
   ...rest
 }) => {
@@ -205,23 +206,21 @@ const Manufacturing = ({
             className="mfg-map-bg"
             loading="lazy"
           />
+        </div>
 
-
-
-          {/* Color Info Card / Legend */}
-          <div className="mfg-legend-card" aria-label="Map Legend">
-            <div className="mfg-legend-item">
-              <span className="mfg-legend-dot mfg-legend-dot--api" />
-              <span>API</span>
-            </div>
-            <div className="mfg-legend-item">
-              <span className="mfg-legend-dot mfg-legend-dot--formulations" />
-              <span>Formulations</span>
-            </div>
-            <div className="mfg-legend-item">
-              <span className="mfg-legend-dot mfg-legend-dot--sales" />
-              <span>Sales Office/Distributors</span>
-            </div>
+        {/* Color Info Card / Legend */}
+        <div className="mfg-legend-card" aria-label="Map Legend">
+          <div className="mfg-legend-item">
+            <span className="mfg-legend-dot mfg-legend-dot--api" />
+            <span>API</span>
+          </div>
+          <div className="mfg-legend-item">
+            <span className="mfg-legend-dot mfg-legend-dot--formulations" />
+            <span>Formulations</span>
+          </div>
+          <div className="mfg-legend-item">
+            <span className="mfg-legend-dot mfg-legend-dot--sales" />
+            <span>Sales Office/Distributors</span>
           </div>
         </div>
       </div>
@@ -229,9 +228,9 @@ const Manufacturing = ({
       {/* Action / Read More Button */}
       {buttonText && (
         <div className="mfg-action-wrapper">
-          <a href={buttonLink} className="mfg-read-more-btn">
+          <Link to={buttonLink || '/manufacturing'} className="mfg-read-more-btn">
             {buttonText}
-          </a>
+          </Link>
         </div>
       )}
     </section>

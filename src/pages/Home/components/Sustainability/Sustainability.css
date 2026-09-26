@@ -22,11 +22,19 @@
 
 .sustainability-carousel-container {
   width: 100%;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
   position: relative;
   padding: 10px 0;
   cursor: grab;
   user-select: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sustainability-carousel-container::-webkit-scrollbar {
+  display: none;
 }
 
 .sustainability-carousel-container:active {
@@ -40,14 +48,12 @@
   gap: 24px;
   width: max-content;
   will-change: transform;
+  padding-left: clamp(24px, 5.5vw, 80px);
+  padding-right: clamp(24px, 5.5vw, 80px);
 }
 
 .sustainability-carousel-track.is-animating {
   animation: sustainability-scroll 32s linear infinite;
-}
-
-.sustainability-carousel-container:hover .sustainability-carousel-track.is-animating {
-  animation-play-state: paused;
 }
 
 @keyframes sustainability-scroll {
@@ -55,7 +61,7 @@
     transform: translateX(0);
   }
   100% {
-    transform: translateX(calc(-50% - 12px));
+    transform: translateX(-33.333333%);
   }
 }
 
@@ -309,20 +315,32 @@
     margin-bottom: 36px;
   }
 
+  .sustainability-carousel-container {
+    padding: 12px 0;
+  }
+
+  .sustainability-carousel-track {
+    animation: sustainability-scroll 26s linear infinite !important;
+    padding-left: 24px;
+    padding-right: 24px;
+    gap: 16px;
+  }
+
   .sustainability-card {
-    width: clamp(280px, 85vw, 500px);
-    height: 300px;
+    width: clamp(270px, 80vw, 340px);
+    height: 280px;
     border-radius: 18px;
+    flex-shrink: 0;
   }
 
   .sustainability-card-content {
-    left: 24px;
-    bottom: 24px;
-    right: 24px;
+    left: 20px;
+    bottom: 20px;
+    right: 20px;
   }
 
   .sustainability-card-title {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .sustainability-card-subtitle {

@@ -1,0 +1,477 @@
+/* Financials Component Styles */
+
+.financials-page {
+  width: 100%;
+  overflow-x: hidden;
+  background: #F8FAFC;
+}
+
+.financials-hero-section {
+  padding: 80px 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.financials-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.financials-heading {
+  margin-bottom: 24px;
+}
+
+/* Sub-Navigation Tabs */
+.financials-tabs-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.financials-tabs-list {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.financials-tabs-list::-webkit-scrollbar {
+  display: none;
+}
+
+.financials-tab-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #475467;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  padding: 12px 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.financials-tab-btn:hover {
+  color: #003D7A;
+}
+
+.financials-tab-btn.active {
+  color: #003D7A;
+  border-bottom-color: #003D7A;
+  font-weight: 700;
+}
+
+/* Main Card Wrapper */
+.financials-main-card {
+  width: 100%;
+  max-width: 1240px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 16px 32px -12px rgba(0, 61, 122, 0.08);
+  overflow: hidden;
+}
+
+/* Card Header Bar Controls */
+.card-header-bar {
+  padding: 24px 32px;
+  border-bottom: 1px solid #EAECF0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #FFFFFF;
+}
+
+.card-header-title {
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+.card-controls-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Search Box */
+.search-input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input-box .search-svg {
+  position: absolute;
+  left: 12px;
+  stroke: #98A2B3;
+  pointer-events: none;
+}
+
+.search-control-input {
+  height: 38px;
+  width: 220px;
+  padding: 0 14px 0 36px;
+  border-radius: 8px;
+  border: 1px solid #D0D5DD;
+  background: #FFFFFF;
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-control-input::placeholder {
+  color: #98A2B3;
+}
+
+.search-control-input:focus {
+  outline: none;
+  border-color: #003D7A;
+  box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.12);
+}
+
+/* Year Select Box */
+.year-select-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.year-select-box .calendar-svg {
+  position: absolute;
+  left: 12px;
+  stroke: #98A2B3;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.year-select-box .chevron-svg {
+  position: absolute;
+  right: 12px;
+  stroke: #98A2B3;
+  pointer-events: none;
+  z-index: 2;
+  transition: transform 0.2s ease, stroke 0.2s ease;
+}
+
+.year-select-box .chevron-svg.open {
+  transform: rotate(180deg);
+  stroke: #003D7A;
+}
+
+.year-dropdown-btn {
+  height: 38px;
+  min-width: 155px;
+  padding: 0 34px 0 36px;
+  border-radius: 8px;
+  border: 1px solid #D0D5DD;
+  background-color: #FFFFFF;
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.year-dropdown-btn:hover {
+  border-color: #98A2B3;
+  background-color: #FAFAFA;
+}
+
+.year-dropdown-btn:focus,
+.year-dropdown-btn.open {
+  outline: none;
+  border-color: #003D7A;
+  box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.12);
+  background-color: #FFFFFF;
+}
+
+.year-dropdown-popup {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 175px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.05);
+  padding: 6px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: fadeInDropdown 0.15s ease-out;
+}
+
+@keyframes fadeInDropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.year-dropdown-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 12px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  color: #475467;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.year-dropdown-option:hover {
+  background: #F8FAFC;
+  color: #101828;
+}
+
+.year-dropdown-option.selected {
+  background: #EFF6FF;
+  color: #003D7A;
+  font-weight: 600;
+}
+
+/* Card Body Content */
+.card-content-body {
+  padding: 32px;
+}
+
+.no-docs-found {
+  padding: 48px 0;
+  text-align: center;
+  color: #64748B;
+  font-size: 14px;
+}
+
+/* Financial Year Document Groups */
+.fy-document-group {
+  margin-bottom: 36px;
+}
+
+.fy-document-group:last-child {
+  margin-bottom: 0;
+}
+
+.fy-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #F1F5F9;
+  margin-bottom: 20px;
+}
+
+.fy-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fy-group-title h4 {
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+  margin: 0;
+}
+
+.fy-file-count {
+  color: #98A2B3;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Document Cards Grid (4 columns) */
+.doc-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+/* Individual Document Card */
+.doc-card {
+  background: #FAFAFA;
+  border: 1px solid #EAECF0;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  min-height: 120px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.doc-card:hover {
+  transform: translateY(-2px);
+  border-color: #BFDBFE;
+  box-shadow: 0 6px 16px rgba(0, 61, 122, 0.08);
+  background: #FFFFFF;
+}
+
+.doc-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdf-icon-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #FEF2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doc-card-title {
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 18.5px;
+  margin: 0;
+  word-break: break-word;
+}
+
+.doc-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.presentation-card .doc-card-bottom {
+  justify-content: flex-start;
+}
+
+.doc-year-tag {
+  color: #98A2B3;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11.5px;
+  font-weight: 400;
+}
+
+.doc-download-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: #FFFFFF;
+  border: 1px solid #EAECF0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.doc-download-btn:hover {
+  background: #EFF6FF;
+  border-color: #93C5FD;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .doc-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .doc-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-header-bar {
+    padding: 20px 24px;
+  }
+
+  .card-content-body {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .financials-hero-section {
+    padding: 48px 16px;
+  }
+
+  .financials-tabs-list {
+    gap: 20px;
+  }
+
+  .financials-tab-btn {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .card-header-bar {
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .card-controls-wrap {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-box,
+  .search-control-input,
+  .year-select-box,
+  .year-dropdown-btn {
+    width: 100%;
+  }
+
+  .doc-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card-content-body {
+    padding: 16px;
+  }
+}

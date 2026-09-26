@@ -1,8 +1,8 @@
 import React from 'react';
 import './PageInfo.css';
-import cattleImg from './assets/image-1.png';
-import poultryImg from './assets/image-2.png';
-import companionImg from './assets/image-3.png';
+import cattleImg from './assets/image-1.webp';
+import poultryImg from './assets/image-2.webp';
+import companionImg from './assets/image-3.webp';
 
 const PageInfo = () => {
   const statCards = [

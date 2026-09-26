@@ -3,26 +3,26 @@ import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Leadership.css';
 
 /* ── Board of Directors images ─────────────────────────────────────────── */
-import imgKamal    from './assets/directors/kamal.png';
+import imgKamal    from './assets/directors/kamal.webp';
 import imgHaribabu from './assets/directors/haribabu.svg';
-import imgRajaram  from './assets/leadership/rajaram.png';
-import imgSrinivasD from './assets/directors/executiveD.png';
-import imgAnuj     from './assets/directors/anuj.png';
+import imgRajaram  from './assets/leadership/rajaram.webp';
+import imgSrinivasD from './assets/directors/executiveD.webp';
+import imgAnuj     from './assets/directors/anuj.webp';
 import imgMilind   from './assets/directors/milind.svg';
-import imgRevati   from './assets/directors/revathi.png';
-import imgAmitJain from './assets/directors/amit.png';
-import imgAbhiroop from './assets/directors/abhiroop.png';
+import imgRevati   from './assets/directors/revathi.webp';
+import imgAmitJain from './assets/directors/amit.webp';
+import imgAbhiroop from './assets/directors/abhiroop.webp';
 
 /* ── Leadership Team images ─────────────────────────────────────────────── */
 import imgHaribabuL  from './assets/leadership/haribabu.svg';
-import imgRajaramL   from './assets/leadership/rajaram.png';
-import imgRamakant   from './assets/leadership/ramakant.png';
-import imgSrinivas   from './assets/leadership/srinivas.png';
-import imgAttanti    from './assets/leadership/attanti.png';
-import imgBNSrinivas from './assets/leadership/bnsrinivas.png';
-import imgAlexis     from './assets/leadership/alexis.png';
-import imgRamon      from './assets/leadership/ramon.png';
-import imgSamson     from './assets/leadership/samson.png';
+import imgRajaramL   from './assets/leadership/rajaram.webp';
+import imgRamakant   from './assets/leadership/ramakant.webp';
+import imgSrinivas   from './assets/leadership/srinivas.webp';
+import imgAttanti    from './assets/leadership/attanti.webp';
+import imgBNSrinivas from './assets/leadership/bnsrinivas.webp';
+import imgAlexis     from './assets/leadership/alexis.webp';
+import imgRamon      from './assets/leadership/ramon.webp';
+import imgSamson     from './assets/leadership/samson.webp';
 
 /* ── Arrow icon SVG ─────────────────────────────────────────────────────── */
 const ArrowIcon = () => (

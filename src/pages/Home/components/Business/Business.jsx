@@ -1,10 +1,11 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Business.css';
 
-import imageFlasks from './assets/Image-1.png';
-import imageCalf from './assets/image-2.png';
-import imageStethoscope from './assets/image-3.png';
+import imageFlasks from './assets/Image-1.webp';
+import imageCalf from './assets/image-2.webp';
+import imageStethoscope from './assets/image-3.webp';
 
 // Dynamic cards list definition
 export const defaultBusinessCards = [
@@ -12,7 +13,7 @@ export const defaultBusinessCards = [
     id: 'api-cdmo',
     title: 'Active\nPharmaceutical\nIngredients (API)\n& CDMO',
     buttonText: 'Learn More',
-    buttonLink: '#',
+    buttonLink: '/our-business/api-cdmo',
     image: imageFlasks,
     imageAlt: 'Active Pharmaceutical Ingredients (API) & CDMO',
     cardModifier: 'business-card--1',
@@ -23,7 +24,7 @@ export const defaultBusinessCards = [
     id: 'human-health',
     title: 'Human Health',
     buttonText: 'Learn More',
-    buttonLink: '#',
+    buttonLink: '/our-business/human-health',
     image: imageStethoscope,
     imageAlt: 'Human Health',
     cardModifier: 'business-card--2',
@@ -34,7 +35,7 @@ export const defaultBusinessCards = [
     id: 'animal-health',
     title: 'Animal Health',
     buttonText: 'Learn More',
-    buttonLink: '#',
+    buttonLink: '/our-business/animal-health',
     image: imageCalf,
     imageAlt: 'Animal Health',
     cardModifier: 'business-card--3',
@@ -76,8 +77,8 @@ const Business = ({
             {/* Top Text & Action */}
             <div className="business-card-content">
               <h3 className="business-card-title">{card.title}</h3>
-              <a
-                href={card.buttonLink || '#'}
+              <Link
+                to={card.buttonLink || '#'}
                 className="business-card-btn"
                 aria-label={`${card.buttonText || 'Learn More'} about ${card.title.replace(/\n/g, ' ')}`}
               >
@@ -106,7 +107,7 @@ const Business = ({
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
 
             {/* Bottom Card Media */}

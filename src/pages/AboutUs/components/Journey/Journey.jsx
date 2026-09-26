@@ -1,8 +1,8 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Journey.css';
-import journeyDesktop from './assets/image-1.png';
-import journeyMobile from './assets/image-2.png';
+import journeyDesktop from './assets/image-1.webp';
+import journeyMobile from './assets/image-2.webp';
 
 const Journey = () => {
   return (

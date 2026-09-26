@@ -94,9 +94,10 @@
 /* Map Card Container from Specs - Properly balanced top & bottom spacing */
 .mfg-map-card {
   display: flex;
+  flex-direction: column;
   height: auto;
-  min-height: 700px;
-  padding: 36px clamp(24px, 4.5vw, 72px);
+  min-height: 600px;
+  padding: 36px clamp(24px, 4.5vw, 72px) 28px;
   justify-content: center;
   align-items: center;
   align-self: stretch;
@@ -114,7 +115,7 @@
   height: auto;
   max-height: 748px;
   aspect-ratio: 873 / 374;
-  background: url('./assets/map.png') transparent 50% / contain no-repeat;
+  background: url('./assets/map.webp') transparent 50% / contain no-repeat;
   user-select: none;
   margin: 0 auto;
 }
@@ -252,19 +253,21 @@
 
 /* Bottom Color Info Card / Legend */
 .mfg-legend-card {
-  position: absolute;
-  bottom: 22px;
-  left: 50%;
-  transform: translateX(-50%);
+  position: relative;
+  bottom: auto;
+  left: auto;
+  transform: none;
   display: inline-flex;
-  padding: 8px 18px;
+  margin-top: 24px;
+  padding: 10px 24px;
   align-items: center;
-  gap: 26px;
-  border-radius: 6px;
+  gap: 28px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   z-index: 6;
+  box-sizing: border-box;
 }
 
 .mfg-legend-item {
@@ -273,7 +276,7 @@
   gap: 6px;
   color: #FFF;
   font-family: 'Inter', sans-serif;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 500;
   white-space: nowrap;
 }
@@ -330,7 +333,7 @@
   .mfg-map-card {
     height: auto;
     min-height: auto;
-    padding: 30px clamp(16px, 4vw, 40px) 48px;
+    padding: 30px clamp(16px, 4vw, 40px) 24px;
   }
 
   .mfg-map-container {
@@ -423,7 +426,7 @@
   .mfg-map-card {
     height: auto;
     min-height: auto;
-    padding: 24px 16px 52px;
+    padding: 24px 16px 20px;
     flex-direction: column;
   }
 
@@ -435,13 +438,13 @@
   }
 
   .mfg-legend-card {
-    position: absolute;
-    bottom: -36px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: inline-flex;
-    padding: 6px 14px;
-    gap: 14px;
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    margin-top: 18px;
+    padding: 8px 16px;
+    gap: 16px;
     border-radius: 6px;
     max-width: calc(100% - 20px);
     width: max-content;
@@ -502,18 +505,18 @@
   }
 
   .mfg-map-card {
-    padding: 16px 10px 48px;
+    padding: 18px 10px 16px;
   }
 
   .mfg-legend-card {
-    bottom: -34px;
-    padding: 5px 10px;
-    gap: 10px;
+    margin-top: 14px;
+    padding: 6px 12px;
+    gap: 12px;
     max-width: calc(100% - 12px);
   }
 
   .mfg-legend-item {
-    font-size: 9.5px;
+    font-size: 10px;
     gap: 4px;
   }
 

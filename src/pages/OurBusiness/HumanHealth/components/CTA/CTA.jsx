@@ -44,7 +44,7 @@ const CTA = () => {
             <div className="human-cta-text-group">
               <h2 className="human-cta-title">Not sure which model fits?</h2>
               <p className="human-cta-tag">
-                Our CDMO business development team will evaluate your programme and recommend the most appropriate partnership structure — at no commitment.
+                Our CDMO business development team will evaluate your programme and recommend the most appropriate partnership structure - at no commitment.
               </p>
             </div>
           </div>

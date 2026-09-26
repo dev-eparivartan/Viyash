@@ -127,7 +127,7 @@
   .hero-section {
     height: auto;
     flex-direction: column;
-    padding: 40px 24px;
+    padding: 40px 24px 0 24px;
     align-items: flex-start;
   }
 
@@ -156,13 +156,16 @@
     position: relative;
     top: auto;
     right: auto;
-    width: calc(100% + 24px);
+    width: calc(100% + 48px);
     max-width: none;
     height: auto;
     aspect-ratio: 211 / 144;
-    border-radius: 60px 0 0 60px;
+    border-radius: 0;
     margin-top: 32px;
-    align-self: flex-end;
+    margin-left: -24px;
+    margin-right: -24px;
+    margin-bottom: 0;
+    align-self: center;
   }
 
   .hero-badge {
@@ -176,7 +179,7 @@
 /* Responsive Styles for Mobile Phones */
 @media (max-width: 480px) {
   .hero-section {
-    padding: 30px 16px;
+    padding: 30px 16px 0 16px;
   }
 
   .hero-title-orange,
@@ -195,9 +198,12 @@
   }
 
   .hero-image-wrapper {
-    border-radius: 36px 0 0 36px;
+    border-radius: 0;
     margin-top: 20px;
-    width: calc(100% + 16px);
+    width: calc(100% + 32px);
+    margin-left: -16px;
+    margin-right: -16px;
+    margin-bottom: 0;
   }
 
   .hero-badge {

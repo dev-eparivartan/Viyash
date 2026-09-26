@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './CTA.css';
 
 /**
@@ -8,7 +9,7 @@ const CTA = ({
   title = 'Not sure where to start?',
   description = 'Our dedicated team is here to guide you to the right solution for your needs',
   buttonText = 'Contact Us',
-  buttonLink = '#',
+  buttonLink = '/contact-us',
   className = '',
   ...rest
 }) => {
@@ -64,7 +65,7 @@ const CTA = ({
 
         {/* Action Button from Specs */}
         {buttonText && (
-          <a href={buttonLink} className="cta-btn" aria-label={buttonText}>
+          <Link to={buttonLink || '/contact-us'} className="cta-btn" aria-label={buttonText}>
             <span className="cta-btn-text">{buttonText}</span>
             <span className="cta-btn-icon" aria-hidden="true">
               <svg
@@ -90,7 +91,7 @@ const CTA = ({
                 />
               </svg>
             </span>
-          </a>
+          </Link>
         )}
       </div>
     </section>

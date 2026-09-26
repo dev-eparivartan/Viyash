@@ -1,0 +1,255 @@
+/* Sustainability Community Impact Component Styles */
+
+.sustainability-impact-section {
+  width: 100%;
+  background-color: #FFFFFF;
+  padding: 48px clamp(24px, 5vw, 80px);
+  box-sizing: border-box;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.sustainability-impact-container {
+  width: 100%;
+  max-width: 1361px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Green Banner: CSR Investment FY 2024–25 */
+.csr-investment-banner {
+  display: flex;
+  width: 100%;
+  max-width: 1361px;
+  min-height: 90px;
+  padding: 20px 32px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  margin-top: 40px;
+  box-sizing: border-box;
+}
+
+.csr-investment-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.csr-investment-title {
+  color: #FFF;
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.439px;
+  margin: 0;
+}
+
+.csr-investment-tagline {
+  color: rgba(255, 255, 255, 0.60);
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+  margin: 4px 0 0 0;
+}
+
+.csr-investment-metrics {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+}
+
+.csr-metric-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.csr-metric-value {
+  color: #FFF;
+  font-family: Inter, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.csr-metric-label {
+  color: rgba(255, 255, 255, 0.70);
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  margin-top: 4px;
+  white-space: nowrap;
+}
+
+/* 4 Feature Cards Grid */
+.impact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 1361px;
+  margin-top: 36px;
+  box-sizing: border-box;
+}
+
+.impact-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background: #FFFFFF;
+}
+
+.impact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.impact-card-image-box {
+  width: 100%;
+  height: 160px;
+  position: relative;
+  overflow: hidden;
+}
+
+.impact-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.impact-card-gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.00) 60%);
+  pointer-events: none;
+}
+
+.impact-chip {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  padding: 5px 9.789px 3px 10px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16777200px;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px;
+  z-index: 2;
+}
+
+.impact-chip--health {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+.impact-chip--environment {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.impact-chip--education {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.impact-chip--community {
+  background: #F3E5F5;
+  color: #6A1B9A;
+}
+
+.impact-card-content {
+  display: flex;
+  width: 100%;
+  min-height: 186.5px;
+  padding: 20px 20px 28px 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-top: none;
+  border-radius: 0 0 16px 16px;
+}
+
+.impact-card-title {
+  color: #101828;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  margin: 0;
+}
+
+.impact-card-desc {
+  color: #6A7282;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 19.5px;
+  margin: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1100px) {
+  .impact-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .csr-investment-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 24px;
+  }
+
+  .csr-investment-metrics {
+    width: 100%;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .csr-metric-item {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .sustainability-impact-section {
+    padding: 40px 16px 56px 16px;
+  }
+
+  .impact-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .csr-investment-metrics {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}

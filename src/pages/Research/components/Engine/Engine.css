@@ -1,0 +1,429 @@
+/* One R&D Engine Component Styles */
+
+.rd-engine-section {
+  width: 100%;
+  padding: 80px 0 48px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rd-engine-top-container {
+  width: 100%;
+  max-width: 1280px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top Description Paragraphs */
+.engine-top-paragraph {
+  margin: 0 0 16px 0;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.engine-top-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Full-Width Map Wrapper */
+.engine-map-fullwidth-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 144px;
+}
+
+/* Stat Arch Container (Exact user screenshot design) */
+.engine-stat-arch {
+  display: flex;
+  width: 690px;
+  max-width: calc(100% - 32px);
+  height: 96px;
+  padding: 16px 40px;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  border-radius: 70px 70px 0 0;
+  background: linear-gradient(90deg, #005CC1 0%, #004A9C 100%);
+  box-sizing: border-box;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: -1px;
+  z-index: 10;
+}
+
+.engine-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+}
+
+.stat-top-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.engine-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-num {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.stat-label {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.engine-stat-divider {
+  width: 1px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+}
+
+/* Map Banner Container - Occupies 100% Full Width */
+.engine-map-banner {
+  width: 100%;
+  background: linear-gradient(275deg, #003978 3.96%, #0069DE 98.19%);
+  border-radius: 0;
+  padding: 40px 20px 36px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.engine-map-image {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Bottom Container: Core R&D Capabilities */
+.rd-engine-bottom-container {
+  width: 100%;
+  max-width: 1280px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+/* Bottom Card: Core R&D Capabilities */
+.engine-capabilities-card {
+  width: 900px;
+  max-width: 100%;
+  margin: 48px auto 0;
+  padding: 32px 36px;
+  background: #F8FAFC;
+  border: 1px solid #EEF2F6;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  box-sizing: border-box;
+}
+
+.engine-cap-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.engine-cap-title {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  margin: 0;
+}
+
+.engine-cap-subtitle {
+  color: #6B7280;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+}
+
+.engine-cap-divider {
+  height: 1px;
+  background: #E2E8F0;
+  margin: 20px 0;
+  width: 100%;
+}
+
+/* Capabilities List */
+.engine-cap-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.engine-cap-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.engine-cap-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00AFEF;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.engine-cap-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.engine-item-title {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  margin: 0;
+}
+
+.engine-item-desc {
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .rd-engine-section {
+    padding: 60px 0 40px;
+  }
+
+  .engine-map-fullwidth-wrapper {
+    margin-top: 120px;
+  }
+
+  .engine-stat-arch {
+    width: 620px;
+    height: 90px;
+    padding: 14px 28px;
+    gap: 32px;
+  }
+
+  .stat-num {
+    font-size: 22px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 860px) {
+  .engine-map-fullwidth-wrapper {
+    margin-top: 32px;
+  }
+
+  .engine-stat-arch {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    margin: 0 auto -1px;
+    height: auto;
+    min-height: 72px;
+    width: min(690px, calc(100% - 24px));
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 36px 36px 0 0;
+  }
+
+  .engine-stat-item {
+    flex: 1 1 0;
+    min-width: 0;
+    align-items: center;
+    text-align: center;
+    gap: 2px;
+  }
+
+  .stat-top-row {
+    gap: 6px;
+  }
+
+  .stat-num {
+    font-size: 19px;
+    line-height: 22px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    line-height: 14px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .engine-stat-divider {
+    display: block;
+    width: 1px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.35);
+    flex-shrink: 0;
+  }
+
+  .engine-capabilities-card {
+    margin-top: 36px;
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .rd-engine-section {
+    padding: 48px 0 36px;
+  }
+
+  .rd-engine-top-container {
+    padding: 0 16px;
+  }
+
+  .engine-top-paragraph {
+    font-size: 14.5px;
+    line-height: 23px;
+    margin-bottom: 12px;
+  }
+
+  .engine-stat-arch {
+    width: calc(100% - 20px);
+    padding: 12px 8px;
+    gap: 6px;
+    min-height: 66px;
+    border-radius: 28px 28px 0 0;
+  }
+
+  .stat-top-row {
+    gap: 4px;
+  }
+
+  .engine-stat-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .stat-num {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+    line-height: 13px;
+  }
+
+  .engine-stat-divider {
+    height: 26px;
+  }
+
+  .engine-map-banner {
+    padding: 20px 10px 16px;
+  }
+
+  .rd-engine-bottom-container {
+    padding: 0 16px;
+  }
+
+  .engine-capabilities-card {
+    padding: 20px 16px;
+    border-radius: 12px;
+    margin-top: 28px;
+  }
+
+  .engine-cap-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .engine-cap-subtitle {
+    font-size: 12.5px;
+    line-height: 18px;
+  }
+
+  .engine-cap-list {
+    gap: 16px;
+  }
+
+  .engine-item-title {
+    font-size: 14px;
+  }
+
+  .engine-item-desc {
+    font-size: 12.5px;
+    line-height: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .engine-stat-arch {
+    padding: 10px 4px;
+    gap: 4px;
+  }
+
+  .stat-num {
+    font-size: 14.5px;
+    line-height: 16px;
+  }
+
+  .stat-label {
+    font-size: 9.5px;
+    line-height: 12px;
+  }
+
+  .engine-stat-icon svg {
+    width: 12px;
+    height: 12px;
+  }
+}

@@ -14,7 +14,7 @@
   width: 100%;
   max-width: 1920px;
   height: 488px;
-  background-image: linear-gradient(90deg, #01589B 0%, rgba(233, 245, 255, 0.00) 100%), url('./assets/hero-bg.png');
+  background-image: linear-gradient(90deg, #01589B 0%, rgba(233, 245, 255, 0.00) 100%), url('./assets/hero-bg.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

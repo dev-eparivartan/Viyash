@@ -1,6 +1,6 @@
 import React from 'react';
 import './Overview.css';
-import overviewImg from './assets/image-1.png';
+import overviewImg from './assets/image-1.webp';
 
 const Overview = ({
   cardTitle = 'Integrated Science & Global Manufacturing',
@@ -15,12 +15,7 @@ const Overview = ({
       <div className="overview-container">
         {/* Top Image + Text Card */}
         <div className="overview-top-card">
-          <div
-            className="overview-card-image-wrapper"
-            style={{
-              backgroundImage: `url(${overviewImg})`,
-            }}
-          >
+          <div className="overview-card-image-wrapper">
             <img
               src={overviewImg}
               alt={cardTitle}

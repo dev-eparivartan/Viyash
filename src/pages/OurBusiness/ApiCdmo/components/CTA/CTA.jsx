@@ -4,7 +4,7 @@ import './CTA.css';
 
 const CTA = ({
   title = "Not sure which model fits?",
-  tag = "Our CDMO business development team will evaluate your programme and recommend the most appropriate partnership structure — at no commitment.",
+  tag = "Our CDMO business development team will evaluate your programme and recommend the most appropriate partnership structure - at no commitment.",
   buttonText = "Schedule a Discussion",
   buttonLink = "/contact-us",
 }) => {

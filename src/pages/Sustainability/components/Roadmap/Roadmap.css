@@ -1,0 +1,125 @@
+/* Sustainability ESG Roadmap Component Styles */
+
+.sustainability-roadmap-section {
+  width: 100%;
+  background-color: #FFFFFF;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Top Navigation Tabs */
+.sustainability-tabs-wrapper {
+  width: 100%;
+  border-bottom: 1px solid #E5E7EB;
+  background-color: #FFFFFF;
+}
+
+.sustainability-tabs-container {
+  width: 100%;
+  padding: 0 clamp(16px, 4.5vw, 80px);
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  box-sizing: border-box;
+}
+
+.sustainability-tab-btn {
+  background: transparent;
+  border: none;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #6B7280;
+  padding: 16px 4px;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.sustainability-tab-btn:hover {
+  color: #111827;
+}
+
+.sustainability-tab-btn.active {
+  color: #166534;
+  font-weight: 700;
+}
+
+.sustainability-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #22C55E;
+  border-radius: 3px 3px 0 0;
+}
+
+/* Main Section Content */
+.sustainability-roadmap-content {
+  width: 100%;
+  padding: 48px clamp(24px, 5vw, 80px);
+  box-sizing: border-box;
+}
+
+.sustainability-roadmap-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Roadmap Graphic Container */
+.roadmap-graphic-wrapper {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.roadmap-graphic-wrapper picture {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.roadmap-graphic-img {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .sustainability-tabs-container {
+    padding: 0 clamp(16px, 4.5vw, 80px);
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+    padding-bottom: 2px;
+  }
+
+  .sustainability-tabs-container::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+  }
+
+  .sustainability-tab-btn {
+    font-size: 14px;
+    padding: 14px 2px;
+  }
+
+  .sustainability-roadmap-content {
+    padding: 40px 16px 56px 16px;
+  }
+
+  .roadmap-graphic-wrapper {
+    margin-top: 28px;
+  }
+}

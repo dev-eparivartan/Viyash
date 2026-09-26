@@ -1,7 +1,7 @@
 import React from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
 import './Services.css';
-import cdmoScientistsImg from './assets/image-1.jpg';
+import cdmoScientistsImg from './assets/image-1.webp';
 
 const statCardsData = [
   {
@@ -76,7 +76,7 @@ const Services = () => {
             descAlign="center"
             maxWidth={780}
           >
-            Viyash also provides end-to-end development and manufacturing services — from early-stage molecule to commercial scale, with backward integration facilities to leading global customers.
+            Viyash also provides end-to-end development and manufacturing services - from early-stage molecule to commercial scale, with backward integration facilities to leading global customers.
             <br /><br />
             We work with innovators, generics companies and virtual pharma teams across API development for both human and animal health.
           </SecHeading>
@@ -110,10 +110,12 @@ const Services = () => {
       <div className="services-bottom-area">
         <div className="services-bottom-container">
           {/* Left Column: Image Card */}
-          <div
-            className="cdmo-image-card"
-            style={{ backgroundImage: `url(${cdmoScientistsImg})` }}
-          >
+          <div className="cdmo-image-card">
+            <img
+              src={cdmoScientistsImg}
+              alt="Science-Driven Development - Molecular research and lab equipment"
+              className="cdmo-image-card-img"
+            />
             <div className="cdmo-image-card-overlay">
               <h3 className="cdmo-image-card-title">Science-Driven Development</h3>
               <p className="cdmo-image-card-tag">
@@ -126,7 +128,7 @@ const Services = () => {
           <div className="cdmo-why-card">
             <h3 className="cdmo-why-title">Why Viyash as Your CDMO?</h3>
             <p className="cdmo-why-tag">
-              With a deeply integrated development-to-commercial platform, Viyash eliminates the hand-off risk inherent to fragmented CDMO partnerships. One partner — from IND-enabling to commercial supply.
+              With a deeply integrated development-to-commercial platform, Viyash eliminates the hand-off risk inherent to fragmented CDMO partnerships. One partner - from IND-enabling to commercial supply.
             </p>
 
             <ul className="cdmo-points-list">

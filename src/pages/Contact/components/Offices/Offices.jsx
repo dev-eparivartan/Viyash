@@ -1,8 +1,8 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Offices.css';
-import buildingImg from './assets/image-1.jpg';
-import plantImg from './assets/image-2.jpg';
+import buildingImg from './assets/image-1.webp';
+import plantImg from './assets/image-2.webp';
 
 const OFFICES = [
   {

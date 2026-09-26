@@ -1,26 +1,27 @@
 import React, { useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Sustainability.css';
 
 // Carousel images
-import imgEnvironmental from './assets/image-1.png';
-import imgZeroLiquid from './assets/image-2.png';
-import imgSolarPv from './assets/image-3.png';
+import imgEnvironmental from './assets/image-1.webp';
+import imgZeroLiquid from './assets/image-2.webp';
+import imgSolarPv from './assets/image-3.webp';
 
 // Certification logos
-import logoIso from './assets/logo-1.png';
-import logoEcovadis from './assets/logo-2.png';
-import logoScienceTargets from './assets/logo-3.png';
-import logoCdp from './assets/logo-4.png';
+import logoIso from './assets/logo-1.webp';
+import logoEcovadis from './assets/logo-2.webp';
+import logoScienceTargets from './assets/logo-3.webp';
+import logoCdp from './assets/logo-4.webp';
 
 // Carousel items definition
 const defaultSustainabilityItems = [
   {
     id: 'environmental',
     image: imgEnvironmental,
-    title: 'Environmental\nCommunity Programs',
-    subtitle: '',
-    alt: 'Environmental Community Programs'
+    title: 'Environmental Care',
+    subtitle: 'Community programs & green initiatives',
+    alt: 'Environmental Care and Community Programs'
   },
   {
     id: 'zero-liquid',
@@ -98,9 +99,9 @@ const Sustainability = ({
   items = defaultSustainabilityItems,
   logos = defaultLogos,
   primaryButtonText = 'Read our latest ESG Report',
-  primaryButtonLink = '#',
+  primaryButtonLink = '/sustainability',
   secondaryButtonText = 'Visit our Sustainability Page',
-  secondaryButtonLink = '#',
+  secondaryButtonLink = '/sustainability',
   className = '',
   ...rest
 }) => {
@@ -126,15 +127,11 @@ const Sustainability = ({
       {/* Dynamic Auto-Scrolling Image Carousel */}
       <div
         className="sustainability-carousel-container"
-        onMouseEnter={() => setIsPaused(true)}
-        onMouseLeave={() => setIsPaused(false)}
-        onTouchStart={() => setIsPaused(true)}
-        onTouchEnd={() => setIsPaused(false)}
         aria-label="Sustainability Initiatives Carousel"
       >
         <div
           ref={trackRef}
-          className={`sustainability-carousel-track ${!isPaused ? 'is-animating' : ''}`}
+          className="sustainability-carousel-track is-animating"
         >
           {duplicatedItems.map((item, index) => (
             <SustainabilityCard
@@ -164,22 +161,22 @@ const Sustainability = ({
       {/* Call to Action Buttons */}
       <div className="sustainability-actions">
         {primaryButtonText && (
-          <a
-            href={primaryButtonLink}
+          <Link
+            to={primaryButtonLink}
             className="sustainability-btn sustainability-btn--primary"
           >
             <span>{primaryButtonText}</span>
             <span aria-hidden="true">&rarr;</span>
-          </a>
+          </Link>
         )}
         {secondaryButtonText && (
-          <a
-            href={secondaryButtonLink}
+          <Link
+            to={secondaryButtonLink}
             className="sustainability-btn sustainability-btn--outline"
           >
             <span>{secondaryButtonText}</span>
             <span aria-hidden="true">&rarr;</span>
-          </a>
+          </Link>
         )}
       </div>
     </section>

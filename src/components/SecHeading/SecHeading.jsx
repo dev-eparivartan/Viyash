@@ -1,6 +1,6 @@
 import React from 'react';
 import './SecHeading.css';
-import defaultViyashIcon from './assets/viyash-iocn.png';
+import defaultViyashIcon from './assets/viyash-iocn.webp';
 
 /**
  * Reusable Section Heading Component

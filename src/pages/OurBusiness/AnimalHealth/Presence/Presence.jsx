@@ -1,7 +1,7 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Presence.css';
-import mapImg from './assets/Group 239.png';
+import mapImg from './assets/Group 239.webp';
 
 const Presence = () => {
   const strategyPoints = [

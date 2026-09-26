@@ -8,7 +8,7 @@ const modelsData = [
     title: 'Full CDMO Partnership',
     tag: 'Ideal for: Virtual pharma, biotech, innovators',
     description:
-      'End-to-end engagement covering development, scale-up, regulatory filing and long-term commercial supply — a single-partner solution.',
+      'End-to-end engagement covering development, scale-up, regulatory filing and long-term commercial supply - a single-partner solution.',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
         <path d="M12.832 19.8327L15.1654 22.166C15.3952 22.3958 15.668 22.5781 15.9683 22.7025C16.2685 22.8269 16.5904 22.8909 16.9154 22.8909C17.2404 22.8909 17.5622 22.8269 17.8625 22.7025C18.1627 22.5781 18.4356 22.3958 18.6654 22.166C18.8952 21.9362 19.0775 21.6634 19.2018 21.3631C19.3262 21.0628 19.3902 20.741 19.3902 20.416C19.3902 20.091 19.3262 19.7692 19.2018 19.4689C19.0775 19.1687 18.8952 18.8958 18.6654 18.666" stroke="white" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
@@ -31,7 +31,7 @@ const modelsData = [
     title: 'API Supply Partnership',
     tag: 'Ideal for: Generic pharma companies, distributors',
     description:
-      'Reliable, long-term API supply for generic pharmaceutical companies — backed by our 10 USFDA-approved API manufacturing sites.',
+      'Reliable, long-term API supply for generic pharmaceutical companies - backed by our 10 USFDA-approved API manufacturing sites.',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
         <path d="M14 3.5L23.3333 8.16667V19.8333L14 24.5L4.66667 19.8333V8.16667L14 3.5Z" stroke="white" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>

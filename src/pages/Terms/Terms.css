@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.terms-page {
+  width: 100%;
+  background-color: #FFFFFF;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Header Section */
+.terms-header-section {
+  width: 100%;
+  padding: 60px var(--page-padding-x, clamp(16px, 4.5vw, 80px)) 20px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+}
+
+.terms-header-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Content Document Section */
+.terms-content-section {
+  width: 100%;
+  padding: 20px var(--page-padding-x, clamp(16px, 4.5vw, 80px)) 80px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+}
+
+.terms-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.terms-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #EAECF0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  box-sizing: border-box;
+}
+
+.terms-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.terms-block-title {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.terms-text {
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+  margin: 0;
+}
+
+.terms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0 0 0;
+  padding-left: 20px;
+  color: #475569;
+}
+
+.terms-list-item {
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.terms-list-item strong {
+  color: #1E293B;
+  font-weight: 600;
+}
+
+.terms-contact-link {
+  color: #01589B;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.terms-contact-link:hover {
+  color: #00AFEF;
+  text-decoration: underline;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .terms-header-section {
+    padding: 40px 16px 16px;
+  }
+
+  .terms-content-section {
+    padding: 16px 16px 60px;
+  }
+
+  .terms-card {
+    padding: 24px 20px;
+    gap: 28px;
+    border-radius: 12px;
+  }
+
+  .terms-block-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .terms-text,
+  .terms-list-item {
+    font-size: 14px;
+    line-height: 24px;
+  }
+}

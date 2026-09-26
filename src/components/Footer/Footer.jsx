@@ -1,6 +1,6 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import logoImg from './assets/logo.png';
+import { Link, useLocation } from 'react-router-dom';
+import logoImg from './assets/logo.webp';
 import './Footer.css';
 
 /**
@@ -12,6 +12,23 @@ const Footer = ({
   className = '',
   ...rest
 }) => {
+  const location = useLocation();
+
+  const isLinkActive = (to) => {
+    if (!to) return false;
+    const [path] = to.split('?');
+    if (path === '/') {
+      return location.pathname === '/';
+    }
+    if (path === '/about-us') {
+      return location.pathname === '/about-us' || location.pathname === '/about';
+    }
+    if (path === '/r-and-d') {
+      return location.pathname === '/r-and-d' || location.pathname === '/research' || location.pathname === '/rd';
+    }
+    return location.pathname === path;
+  };
+
   return (
     <footer className={`footer-container ${className}`.trim()} aria-label="Footer" {...rest}>
       <div className="footer-content">
@@ -106,27 +123,32 @@ const Footer = ({
             <h3 className="footer-col-title">Navigation</h3>
             <div className="footer-nav-columns">
               <ul className="footer-links-list">
-                <li><Link to="/" className="footer-link">Home</Link></li>
-                <li><a href="#api" className="footer-link">API</a></li>
-                <li><a href="#animal-health" className="footer-link">Animal Health</a></li>
-                <li><a href="#manufacturing-quality" className="footer-link">Manufacturing &amp; Quality</a></li>
+                <li><Link to="/" className={`footer-link ${isLinkActive('/') ? 'active' : ''}`}>Home</Link></li>
+                <li><Link to="/about-us" className={`footer-link ${isLinkActive('/about-us') ? 'active' : ''}`}>About Viyash</Link></li>
+                <li><Link to="/our-business/api-cdmo" className={`footer-link ${isLinkActive('/our-business/api-cdmo') ? 'active' : ''}`}>API &amp; CDMO</Link></li>
+                <li><Link to="/our-business/human-health" className={`footer-link ${isLinkActive('/our-business/human-health') ? 'active' : ''}`}>Human Health</Link></li>
+                <li><Link to="/our-business/animal-health" className={`footer-link ${isLinkActive('/our-business/animal-health') ? 'active' : ''}`}>Animal Health</Link></li>
               </ul>
               <ul className="footer-links-list">
-                <li><Link to="/about-us" className="footer-link">About Viyash</Link></li>
-                <li><a href="#human-health" className="footer-link">Human Health</a></li>
-                <li><a href="#cdmo-capabilities" className="footer-link">CDMO &amp; Capabilities</a></li>
+                <li><Link to="/r-and-d" className={`footer-link ${isLinkActive('/r-and-d') ? 'active' : ''}`}>R&amp;D</Link></li>
+                <li><Link to="/manufacturing" className={`footer-link ${isLinkActive('/manufacturing') ? 'active' : ''}`}>Manufacturing</Link></li>
+                <li><Link to="/sustainability" className={`footer-link ${isLinkActive('/sustainability') ? 'active' : ''}`}>Sustainability &amp; CSR</Link></li>
+                <li><Link to="/careers" className={`footer-link ${isLinkActive('/careers') ? 'active' : ''}`}>Careers</Link></li>
+                <li><Link to="/contact-us" className={`footer-link ${isLinkActive('/contact-us') ? 'active' : ''}`}>Contact Us</Link></li>
               </ul>
             </div>
           </div>
 
-          {/* Quick Links Column */}
+          {/* Quick Links / Investors Column */}
           <div className="footer-quicklinks-col">
-            <h3 className="footer-col-title">Quick Links</h3>
+            <h3 className="footer-col-title">Investors</h3>
             <ul className="footer-links-list">
-              <li><a href="#investors" className="footer-link">Investors</a></li>
-              <li><a href="#sustainability" className="footer-link">Sustainability &amp; CSR</a></li>
-              <li><a href="#careers" className="footer-link">Careers</a></li>
-              <li><Link to="/contact" className="footer-link">Contact</Link></li>
+              <li><Link to="/investors/annual-reports" className={`footer-link ${isLinkActive('/investors/annual-reports') ? 'active' : ''}`}>Annual Reports</Link></li>
+              <li><Link to="/investors/financials" className={`footer-link ${isLinkActive('/investors/financials') ? 'active' : ''}`}>Financials</Link></li>
+              <li><Link to="/investors/corporate-governance" className={`footer-link ${isLinkActive('/investors/corporate-governance') ? 'active' : ''}`}>Corporate Governance</Link></li>
+              <li><Link to="/investors/stock-exchange-correspondence" className={`footer-link ${isLinkActive('/investors/stock-exchange-correspondence') ? 'active' : ''}`}>Stock Exchange</Link></li>
+              <li><Link to="/investors/shareholder-information" className={`footer-link ${isLinkActive('/investors/shareholder-information') ? 'active' : ''}`}>Shareholder Info</Link></li>
+              <li><Link to="/investors/investor-contacts" className={`footer-link ${isLinkActive('/investors/investor-contacts') ? 'active' : ''}`}>Investor Contacts</Link></li>
             </ul>
           </div>
         </div>
@@ -218,8 +240,8 @@ const Footer = ({
 
           {/* Legal Links */}
           <div className="footer-legal-links">
-            <a href="#privacy" className="footer-legal-link">Privacy Policy</a>
-            <a href="#terms" className="footer-legal-link">Terms of Use</a>
+            <Link to="/privacy" className={`footer-legal-link ${isLinkActive('/privacy') ? 'active' : ''}`}>Privacy Policy</Link>
+            <Link to="/terms" className={`footer-legal-link ${isLinkActive('/terms') ? 'active' : ''}`}>Terms of Use</Link>
           </div>
         </div>
       </div>

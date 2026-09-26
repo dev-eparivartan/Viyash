@@ -1,0 +1,8 @@
+/* Careers Main Page Styles */
+
+.careers-page {
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}

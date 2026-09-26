@@ -1,6 +1,6 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
-import valuesImage from './assets/image-1.png';
+import valuesImage from './assets/image-1.webp';
 import './Values.css';
 
 const Values = ({

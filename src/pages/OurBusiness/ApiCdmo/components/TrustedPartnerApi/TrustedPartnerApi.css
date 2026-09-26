@@ -30,19 +30,19 @@
 /* Individual Stat Card */
 .stat-card {
   display: flex;
-  height: 142px;
-  padding: 16px 14px;
+  min-height: 142px;
+  height: auto;
+  padding: 20px 16px;
   justify-content: flex-start;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   width: 100%;
   min-width: 0;
-  border-radius: 12px;
+  border-radius: 14px;
   border: 1px solid #F8F8F8;
   background: #FFF;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.10);
   box-sizing: border-box;
-  overflow: hidden;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -72,7 +72,6 @@
   gap: 3px;
   flex: 1;
   min-width: 0;
-  overflow: hidden;
 }
 
 /* Card Value */
@@ -83,11 +82,10 @@
   font-size: clamp(20px, 1.3vw, 25px);
   font-style: normal;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: -0.2px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  word-break: break-word;
 }
 
 /* Card Title */
@@ -210,6 +208,7 @@
 
 /* Search Bar Container (Exact CSS Specs) */
 .api-search-container {
+  position: relative;
   display: flex;
   height: 74px;
   padding: 8px 30px;
@@ -290,6 +289,50 @@
 
   .stat-cards-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .stat-card {
+    min-height: auto;
+    height: auto;
+    padding: 24px 20px;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .stat-card-svg-box {
+    margin-bottom: 2px;
+  }
+
+  .stat-card-content {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .stat-card-value {
+    font-size: 22px;
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
+    word-break: break-word;
+    overflow: visible;
+    text-overflow: unset;
+  }
+
+  .stat-card-title {
+    font-size: 14px;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .stat-card-tag {
+    font-size: 12px;
+    line-height: 1.35;
+    text-align: center;
   }
 
   .tab-pill-container {

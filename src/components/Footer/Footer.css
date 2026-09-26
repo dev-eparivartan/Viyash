@@ -166,6 +166,11 @@
   transform: translateX(2px);
 }
 
+.footer-link.active {
+  color: #00AFEF;
+  font-weight: 600;
+}
+
 /* Quick Links Column */
 .footer-quicklinks-col {
   display: flex;
@@ -256,6 +261,11 @@
 
 .footer-legal-link:hover {
   color: #FFF;
+}
+
+.footer-legal-link.active {
+  color: #00AFEF;
+  font-weight: 600;
 }
 
 /* =========================================

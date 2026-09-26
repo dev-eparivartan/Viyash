@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Hero.css';
-import heroBg from './assets/hero-bg.png';
+import heroBg from './assets/hero-bg.webp';
 
 const Hero = ({
   title = 'ACTIVE PHARMACEUTICAL INGREDIENTS (APIs) & CDMO',

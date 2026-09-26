@@ -1,0 +1,309 @@
+/* Careers Hero Component Styles */
+
+.careers-hero-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Hero Banner Container */
+.careers-hero-banner {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  background: #0A2240;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Background Image Layer */
+.careers-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* Dark Gradient Vignette Overlay matching screenshot */
+.careers-hero-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(23, 73, 128, 0.95) 0%, rgba(23, 73, 128, 0.82) 42%, rgba(23, 73, 128, 0.45) 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Hero Main Content Container */
+.careers-hero-container {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1440px;
+  padding: 80px clamp(24px, 5.5vw, 80px) 48px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.careers-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 680px;
+  box-sizing: border-box;
+}
+
+/* Hero Title */
+.careers-hero-title {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 52.8px; /* 110% */
+  letter-spacing: -0.608px;
+  text-transform: uppercase;
+}
+
+.careers-title-white {
+  display: block;
+  color: #FFF;
+}
+
+.careers-title-blue {
+  display: block;
+  color: #60A5FA;
+}
+
+/* Tag / Subheading */
+.careers-hero-tag {
+  margin: 12px 0 0 0;
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+}
+
+/* Description */
+.careers-hero-desc {
+  margin: 4px 0 0 0;
+  width: 485px;
+  max-width: 100%;
+  color: rgba(255, 255, 255, 0.55);
+  font-family: 'Inter', sans-serif;
+  font-size: 15.68px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25.48px; /* 162.5% */
+  letter-spacing: -0.287px;
+  box-sizing: border-box;
+}
+
+/* Bottom Stat Card Row across full width */
+.careers-hero-stats-bar {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  background: rgba(10, 30, 55, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  box-sizing: border-box;
+}
+
+.careers-hero-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.careers-stat-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 16px;
+  gap: 4px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.careers-stat-col:last-child {
+  border-right: none;
+}
+
+.careers-stat-value {
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 22.4px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 33.6px; /* 150% */
+  letter-spacing: -0.197px;
+}
+
+.careers-stat-tag {
+  color: rgba(255, 255, 255, 0.50);
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px; /* 133.333% */
+}
+
+/* Breadcrumb Navigation Bar */
+.careers-hero-bottom-bar {
+  display: flex;
+  height: 40px;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  align-self: stretch;
+  background: #E9F5FF;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.careers-hero-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 clamp(24px, 5.5vw, 80px);
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.breadcrumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #01589B;
+}
+
+.breadcrumb-icon,
+.breadcrumb-separator {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.breadcrumb-current {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+  .careers-hero-title {
+    font-size: 38px;
+    line-height: 44px;
+  }
+
+  .careers-hero-container {
+    padding: 60px 32px 36px;
+  }
+
+  .careers-hero-desc {
+    width: 100%;
+  }
+
+  .careers-stat-value {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .careers-hero-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .careers-stat-col:nth-child(2) {
+    border-right: none;
+  }
+
+  .careers-stat-col {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    padding: 16px 12px;
+  }
+
+  .careers-stat-col:nth-child(3),
+  .careers-stat-col:nth-child(4) {
+    border-bottom: none;
+  }
+
+  .careers-hero-title {
+    font-size: 32px;
+    line-height: 38px;
+  }
+}
+
+@media (max-width: 480px) {
+  .careers-hero-container {
+    padding: 40px 16px 28px;
+  }
+
+  .careers-hero-title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .careers-hero-tag {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .careers-hero-desc {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .careers-hero-bottom-bar {
+    padding: 10px 16px;
+  }
+}

@@ -1,0 +1,214 @@
+/* Composite Scheme of Arrangement Component Styles */
+
+.scheme-page {
+  width: 100%;
+  overflow-x: hidden;
+  background: #F8FAFC;
+  min-height: calc(100vh - 200px);
+}
+
+.scheme-hero-section {
+  padding: 80px 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.scheme-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scheme-heading {
+  margin-bottom: 12px;
+}
+
+.scheme-subtitle {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #64748B;
+  text-align: center;
+  max-width: 720px;
+  margin: 0 0 36px 0;
+  line-height: 22px;
+}
+
+/* Main Card Wrapper */
+.scheme-main-card {
+  width: 100%;
+  max-width: 1240px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 16px 32px -12px rgba(0, 61, 122, 0.08);
+  overflow: hidden;
+}
+
+/* Card Header Bar */
+.card-header-bar {
+  padding: 24px 32px;
+  border-bottom: 1px solid #EAECF0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #FFFFFF;
+}
+
+.card-header-title {
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+.file-count-tag {
+  color: #98A2B3;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Card Content Body */
+.card-content-body {
+  padding: 32px;
+}
+
+.no-docs-found {
+  padding: 48px 0;
+  text-align: center;
+  color: #64748B;
+  font-size: 14px;
+}
+
+/* Document Cards Grid */
+.doc-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.doc-card {
+  background: #FFFFFF;
+  border: 1px solid #EAECF0;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  min-height: 125px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.doc-card:hover {
+  transform: translateY(-2px);
+  border-color: #BFDBFE;
+  box-shadow: 0 6px 18px rgba(0, 61, 122, 0.07);
+}
+
+.doc-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdf-icon-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #FEF2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doc-card-title {
+  color: #101828;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 18.5px;
+  margin: 0;
+  word-break: break-word;
+}
+
+.doc-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.doc-type-tag {
+  color: #98A2B3;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11.5px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.doc-download-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: #FFFFFF;
+  border: 1px solid #EAECF0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.doc-download-btn:hover {
+  background: #EFF6FF;
+  border-color: #93C5FD;
+}
+
+/* Responsive Layout */
+@media (max-width: 1200px) {
+  .doc-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .doc-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-header-bar {
+    padding: 20px 24px;
+  }
+
+  .card-content-body {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .scheme-hero-section {
+    padding: 48px 16px;
+  }
+
+  .card-header-bar {
+    padding: 16px;
+  }
+
+  .doc-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card-content-body {
+    padding: 16px;
+  }
+}

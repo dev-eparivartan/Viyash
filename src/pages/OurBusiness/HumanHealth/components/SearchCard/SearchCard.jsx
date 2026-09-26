@@ -1,17 +1,42 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
+import SearchSuggestionsMenu from '../../../../../components/SearchSuggestionsMenu/SearchSuggestionsMenu';
 import './SearchCard.css';
 
 const SearchCard = ({ onSearch }) => {
   const [searchTerm, setSearchTerm] = useState('');
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const searchContainerRef = useRef(null);
 
   const handleSearchChange = (e) => {
     const value = e.target.value;
     setSearchTerm(value);
+    setShowSuggestions(true);
     if (onSearch) {
       onSearch(value);
     }
   };
+
+  const handleSelectSuggestion = (productName) => {
+    setSearchTerm(productName);
+    setShowSuggestions(false);
+    if (onSearch) {
+      onSearch(productName);
+    }
+  };
+
+  // Close suggestions menu on click outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
+        setShowSuggestions(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
 
   const statCardsData = [
     {
@@ -89,7 +114,7 @@ const SearchCard = ({ onSearch }) => {
         </div>
 
         {/* Bottom Part: Search Bar & Subtitle */}
-        <div className="human-health-search-wrapper">
+        <div className="human-health-search-wrapper" ref={searchContainerRef}>
           <p className="human-health-search-tagline">
             Search for high-quality Active Pharmaceutical Ingredients through our extensive{' '}
             <strong>Human portfolio.</strong>
@@ -102,6 +127,7 @@ const SearchCard = ({ onSearch }) => {
               placeholder="Search by Product or therapeutic category"
               value={searchTerm}
               onChange={handleSearchChange}
+              onFocus={() => setShowSuggestions(true)}
               aria-label="Search by Product or therapeutic category"
             />
             <svg
@@ -128,6 +154,14 @@ const SearchCard = ({ onSearch }) => {
                 strokeLinejoin="round"
               />
             </svg>
+
+            {/* Suggestions Dropdown Menu */}
+            <SearchSuggestionsMenu
+              searchQuery={searchTerm}
+              onSelectSuggestion={handleSelectSuggestion}
+              onClose={() => setShowSuggestions(false)}
+              visible={showSuggestions}
+            />
           </div>
         </div>
       </div>

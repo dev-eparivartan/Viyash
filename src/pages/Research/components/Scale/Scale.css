@@ -1,0 +1,475 @@
+/* The Science Behind the Scale Section Styles */
+
+.scale-section {
+  width: 100%;
+  padding: 48px 20px 80px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.scale-container {
+  width: 100%;
+  max-width: 1140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Section Header Spacing matching Home.jsx */
+.scale-header {
+  margin-bottom: 56px;
+}
+
+/* Top 3 Stat Cards Grid */
+.scale-stats-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.scale-stat-card {
+  display: flex;
+  flex-direction: column;
+  width: 232px;
+  padding: 15px 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: 16px;
+  border: 1px solid #F3F4F6;
+  background: #FFF;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+  box-sizing: border-box;
+}
+
+.scale-icon-box {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #003D7A 0%, #005FAD 100%);
+  flex-shrink: 0;
+}
+
+.scale-stat-num {
+  align-self: stretch;
+  color: #003D7A;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 24px;
+  letter-spacing: 0.07px;
+}
+
+.scale-stat-label {
+  align-self: stretch;
+  color: #1E2939;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+}
+
+.scale-stat-sub {
+  align-self: stretch;
+  color: #99A1AF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+/* Subheading */
+.scale-subheading {
+  color: #101828;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin: 56px 0 32px;
+}
+
+/* Bottom 2-Column Section */
+.scale-strength-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+}
+
+.scale-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #F3F4F6;
+  box-sizing: border-box;
+}
+
+/* Left Card: Regulatory Filings */
+.scale-filings-card {
+  display: flex;
+  height: 472.398px;
+  padding: 29px 29px 1px 29px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  justify-self: stretch;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.scale-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.scale-card-icon-box {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.scale-card-icon-box.blue-badge {
+  background: #EEF4FF;
+}
+
+.scale-card-icon-box.green-badge {
+  background: #EDFAF3;
+}
+
+.scale-card-title {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.312px;
+  margin: 0;
+}
+
+/* Left Card Filings Grid */
+.scale-filings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.scale-filing-pill {
+  display: flex;
+  padding-left: 14px;
+  align-items: center;
+  gap: 12px;
+  align-self: stretch;
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid #E5EAF2;
+  background: #F7F9FC;
+  box-sizing: border-box;
+}
+
+.filing-num {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 20px;
+  letter-spacing: -0.449px;
+  min-width: 24px;
+}
+
+.filing-code {
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 19.2px;
+  letter-spacing: -0.06px;
+}
+
+/* Right Side Card: Intellectual Property Strength */
+.scale-ip-card {
+  height: 472.398px;
+  padding: 29px;
+  justify-self: stretch;
+  border-radius: 16px;
+  border: 1px solid #F3F4F6;
+  background: #FFF;
+  box-shadow: 0 2px 12px 0 rgba(0, 61, 122, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.scale-ip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.scale-ip-row {
+  display: flex;
+  width: 100%;
+  max-width: 566px;
+  height: 81px;
+  padding-left: 16px;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  border: 1px solid #D6E8FF;
+  background: linear-gradient(135deg, #EEF4FF 0%, #EDFAF3 100%);
+  box-sizing: border-box;
+}
+
+.scale-ip-icon-box {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #FFF;
+}
+
+.scale-ip-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.scale-ip-num {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 25.6px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 25.6px;
+  letter-spacing: 0.185px;
+}
+
+.scale-ip-label {
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 19.68px;
+  letter-spacing: -0.085px;
+}
+
+.scale-ip-divider {
+  height: 1px;
+  background: #E2E8F0;
+  margin: 4px 0 0;
+  width: 100%;
+}
+
+.scale-ip-footer-text {
+  color: #99A1AF;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.8px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20.8px;
+  letter-spacing: -0.06px;
+  max-width: 564px;
+  width: 100%;
+  margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1080px) {
+  .scale-section {
+    padding: 48px 24px 72px;
+  }
+
+  .scale-stats-grid {
+    gap: 16px;
+  }
+
+  .scale-stat-card {
+    width: calc(33.333% - 12px);
+    min-width: 200px;
+  }
+
+  .scale-strength-grid {
+    gap: 20px;
+  }
+
+  .scale-filings-card,
+  .scale-ip-card {
+    height: auto;
+    min-height: 472px;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .scale-section {
+    padding: 40px 20px 60px;
+  }
+
+  .scale-header {
+    margin-bottom: 40px;
+  }
+
+  .scale-stats-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .scale-stat-card {
+    width: calc(50% - 10px);
+    max-width: 280px;
+  }
+
+  .scale-subheading {
+    margin: 40px 0 24px;
+    font-size: 21px;
+  }
+
+  .scale-strength-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .scale-filings-card,
+  .scale-ip-card {
+    height: auto;
+    min-height: auto;
+    padding: 24px 20px;
+  }
+
+  .scale-ip-row {
+    height: auto;
+    min-height: 72px;
+    padding: 12px 16px;
+  }
+
+  .scale-ip-footer-text {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .scale-section {
+    padding: 36px 16px 48px;
+  }
+
+  .scale-header {
+    margin-bottom: 32px;
+  }
+
+  .scale-stats-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .scale-stat-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 14px 16px;
+  }
+
+  .scale-subheading {
+    margin: 32px 0 20px;
+    font-size: 19px;
+  }
+
+  .scale-card-header {
+    gap: 10px;
+  }
+
+  .scale-card-title {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .scale-filings-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .scale-filing-pill {
+    height: 44px;
+    padding-left: 10px;
+    gap: 8px;
+  }
+
+  .filing-num {
+    font-size: 17px;
+    min-width: 20px;
+  }
+
+  .filing-code {
+    font-size: 11.5px;
+  }
+
+  .scale-ip-card {
+    gap: 16px;
+  }
+
+  .scale-ip-row {
+    gap: 12px;
+    padding: 10px 12px;
+  }
+
+  .scale-ip-icon-box {
+    width: 36px;
+    height: 36px;
+  }
+
+  .scale-ip-num {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .scale-ip-label {
+    font-size: 12px;
+  }
+
+  .scale-ip-footer-text {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .scale-filings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scale-stat-num {
+    font-size: 22px;
+  }
+}

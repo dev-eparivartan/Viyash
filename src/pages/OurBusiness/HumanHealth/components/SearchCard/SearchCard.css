@@ -152,6 +152,7 @@
 
 /* Search Bar CSS (Exact Specs) */
 .human-health-search-bar {
+  position: relative;
   display: flex;
   height: 74px;
   padding: 8px 30px;

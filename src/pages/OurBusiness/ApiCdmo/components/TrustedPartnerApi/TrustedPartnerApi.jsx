@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
+import SearchSuggestionsMenu from '../../../../../components/SearchSuggestionsMenu/SearchSuggestionsMenu';
 import './TrustedPartnerApi.css';
 
 const statCardsData = [
@@ -74,6 +75,32 @@ const statCardsData = [
 const TrustedPartnerApi = () => {
   const [activeTab, setActiveTab] = useState('human');
   const [searchQuery, setSearchQuery] = useState('');
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const searchContainerRef = useRef(null);
+
+  const handleSearchChange = (e) => {
+    const value = e.target.value;
+    setSearchQuery(value);
+    setShowSuggestions(true);
+  };
+
+  const handleSelectSuggestion = (productName) => {
+    setSearchQuery(productName);
+    setShowSuggestions(false);
+  };
+
+  // Close suggestions menu on click outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
+        setShowSuggestions(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
 
   return (
     <section className="trusted-partner-section">
@@ -113,7 +140,7 @@ const TrustedPartnerApi = () => {
         </div>
 
         {/* Filter Tabs & Search Bar Container */}
-        <div className="api-filter-section">
+        <div className="api-filter-section" ref={searchContainerRef}>
           <div className="tab-pill-container">
             <button
               type="button"
@@ -148,7 +175,8 @@ const TrustedPartnerApi = () => {
               className="api-search-input"
               placeholder="Search by Product or therapeutic category"
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={handleSearchChange}
+              onFocus={() => setShowSuggestions(true)}
             />
             <svg
               className="api-search-icon"
@@ -173,6 +201,14 @@ const TrustedPartnerApi = () => {
                 strokeLinejoin="round"
               />
             </svg>
+
+            {/* Suggestions Dropdown Menu */}
+            <SearchSuggestionsMenu
+              searchQuery={searchQuery}
+              onSelectSuggestion={handleSelectSuggestion}
+              onClose={() => setShowSuggestions(false)}
+              visible={showSuggestions}
+            />
           </div>
         </div>
       </div>
