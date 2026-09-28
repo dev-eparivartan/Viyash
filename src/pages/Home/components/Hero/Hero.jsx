@@ -1,7 +1,7 @@
 import React from 'react';
 import './Hero.css';
 import heroBanner from './assets/hero-bg.webp';
-import cgmpLogo from './assets/cgmp-logo.png';
+import cgmpLogo from './assets/cgmp-logo.webp';
 
 const Hero = () => {
   return (
@@ -22,7 +22,7 @@ const Hero = () => {
         </p>
 
         <p className="hero-description">
-          Viyash build across the entire pharmaceutical value chain — intermediates, active pharmaceutical ingredients and finished formulations — backed by front-end market access in human and animal health, at global manufacturing scale.
+          Viyash build across the entire pharmaceutical value chain - intermediates, active pharmaceutical ingredients and finished formulations - backed by front-end market access in human and animal health, at global manufacturing scale.
         </p>
       </div>
 

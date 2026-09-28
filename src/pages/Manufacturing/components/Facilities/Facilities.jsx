@@ -435,9 +435,9 @@ const Facilities = () => {
           className="facilities-sec-heading"
         />
 
-        {/* Category 1: API Manufacturing — India */}
+        {/* Category 1: API Manufacturing - India */}
         <div className="facilities-category-badge-wrapper">
-          <span className="facilities-category-badge">API MANUFACTURING — INDIA</span>
+          <span className="facilities-category-badge">API MANUFACTURING - INDIA</span>
         </div>
 
         <div className="facilities-list">
