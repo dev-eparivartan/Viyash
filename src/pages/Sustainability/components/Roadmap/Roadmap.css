@@ -12,6 +12,10 @@
   width: 100%;
   border-bottom: 1px solid #E5E7EB;
   background-color: #FFFFFF;
+  position: sticky;
+  top: 100px;
+  z-index: 90;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 .sustainability-tabs-container {
@@ -97,6 +101,10 @@
 
 /* Responsive Styles */
 @media (max-width: 768px) {
+  .sustainability-tabs-wrapper {
+    top: 76px;
+  }
+
   .sustainability-tabs-container {
     padding: 0 clamp(16px, 4.5vw, 80px);
     gap: 20px;

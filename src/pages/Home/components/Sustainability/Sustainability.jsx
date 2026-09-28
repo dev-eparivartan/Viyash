@@ -109,7 +109,7 @@ const Sustainability = ({
   const trackRef = useRef(null);
 
   // Duplicate items to ensure smooth infinite loop
-  const duplicatedItems = [...items, ...items, ...items];
+  const duplicatedItems = [...items, ...items, ...items, ...items];
 
   return (
     <section

@@ -34,7 +34,7 @@ const Reports = () => {
   ];
 
   return (
-    <section className="sustainability-reports-section">
+    <section id="esg-reports" className="sustainability-reports-section">
       <div className="sustainability-reports-container">
         {/* Section Heading */}
         <SecHeading
@@ -46,7 +46,7 @@ const Reports = () => {
         />
 
         {/* 3 Reports Grid */}
-        <div className="esg-reports-grid">
+        <div id="downloads" className="esg-reports-grid">
           {reports.map((report) => (
             <div key={report.id} className="esg-report-card">
               {/* Header Green Banner */}

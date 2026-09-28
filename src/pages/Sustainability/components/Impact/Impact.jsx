@@ -48,7 +48,7 @@ const Impact = () => {
   ];
 
   return (
-    <section className="sustainability-impact-section">
+    <section id="csr" className="sustainability-impact-section">
       <div className="sustainability-impact-container">
         {/* Section Heading */}
         <SecHeading

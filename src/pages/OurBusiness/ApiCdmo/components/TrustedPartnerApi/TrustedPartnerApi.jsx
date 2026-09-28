@@ -10,7 +10,7 @@ const statCardsData = [
     title: 'Commercial APIs',
     tag: 'Presence in 150+ Countries',
     color: '#003D7A',
-    iconBg: '#EEF4FF',
+    iconBg: '#FFFFFF',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="15" height="19" viewBox="0 0 15 19" fill="none">
         <rect x="0.832031" y="0.833984" width="13.3341" height="16.6667" stroke="#003D7A" strokeWidth="1.66667" strokeLinejoin="round" />
@@ -25,7 +25,7 @@ const statCardsData = [
     title: 'Global Regulatory Approved Facilities',
     tag: 'USFDA, EU GMP, WHO-GMP',
     color: '#7C3AED',
-    iconBg: '#F5F3FF',
+    iconBg: '#FFFFFF',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="15" height="19" viewBox="0 0 15 19" fill="none">
         <rect x="0.832031" y="0.833984" width="13.3333" height="16.6695" stroke="#7C3AED" strokeWidth="1.66667" strokeLinejoin="round" />
@@ -39,7 +39,7 @@ const statCardsData = [
     title: 'Global Customers',
     tag: 'Across regulated markets',
     color: '#0891B2',
-    iconBg: '#ECFEFF',
+    iconBg: '#FFFFFF',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
         <g clipPath="url(#clip0_1556_7613_stat)">
@@ -62,7 +62,7 @@ const statCardsData = [
     title: 'Multi-scale reactor capabilities',
     tag: 'Versatile manufacturing scale',
     color: '#00A651',
-    iconBg: '#F0FDF4',
+    iconBg: '#FFFFFF',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
         <path d="M18.3346 5.83398L11.2513 12.9173L7.08464 8.75065L1.66797 14.1673" stroke="#00A651" strokeWidth="1.66667" strokeLinecap="round" strokeLinejoin="round" />
