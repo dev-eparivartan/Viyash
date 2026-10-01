@@ -5,18 +5,23 @@ import './Capabilities.css';
 const capabilitiesData = [
   {
     id: 1,
-    title: 'Domain expertise',
-    description: 'Complex chemistry, chiral chemistry, critical reactions',
+    text: 'Semi- automated GMP pilot plant for all OEB classes (1 to 5)',
   },
   {
     id: 2,
-    title: 'Backward integration',
-    description: 'In-house intermediates for supply reliability',
+    text: 'Proven Expertise in handling complex & critical reactions',
   },
   {
     id: 3,
-    title: 'Technical expertise',
-    description: 'Tech transfer teams handling high-potent cytotoxic products',
+    text: 'Niche capabilities in Preparatory HPLC separations at scale',
+  },
+  {
+    id: 4,
+    text: 'Advanced spray drying capabilities to address solubility challenges',
+  },
+  {
+    id: 5,
+    text: 'Specialized capabilities for complex & high-potency APIs, including dedicated containment for cytotoxic products',
   },
 ];
 
@@ -45,8 +50,7 @@ const Capabilities = () => {
           <div className="capabilities-right-content">
             {capabilitiesData.map((item) => (
               <div key={item.id} className="capabilities-bar-item">
-                <div className="bar-title">{item.title}</div>
-                <div className="bar-tag">{item.description}</div>
+                <div className="bar-title">{item.text}</div>
               </div>
             ))}
           </div>

@@ -10,7 +10,7 @@ const Hero = ({ title = 'About Viyash', breadcrumb = 'About Viyash' }) => {
       <div
         className="about-hero-banner"
         style={{
-          backgroundImage: `linear-gradient(90deg, #01589B 0%, rgba(233, 245, 255, 0.00) 100%), url(${heroBg})`,
+          backgroundImage: `linear-gradient(180deg, rgba(1, 88, 155, 0.85) 0%, rgba(1, 88, 155, 0.72) 100%), url(${heroBg})`,
         }}
       >
         <h1 className="about-hero-title">{title}</h1>

@@ -23,26 +23,111 @@ const Engine = () => {
     },
   ];
 
+  const rdStatCardsData = [
+    {
+      id: 1,
+      value: '5',
+      title: 'R&D Centres',
+      tag: '1 API + 4 Formulation',
+      color: '#003D7A',
+      iconBg: '#EEF4FF',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#003D7A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 2v7.31L4.69 18.5A2 2 0 0 0 6.41 21h11.18a2 2 0 0 0 1.72-2.5L14 9.31V2"/>
+          <line x1="8.5" y1="2" x2="15.5" y2="2"/>
+          <line x1="14" y1="9" x2="10" y2="9"/>
+        </svg>
+      ),
+    },
+    {
+      id: 2,
+      value: '335+',
+      title: 'Scientists',
+      tag: 'Multi-disciplinary scientific team',
+      color: '#259AD0',
+      iconBg: '#E0F2FE',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#259AD0" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      ),
+    },
+    {
+      id: 3,
+      value: '190+',
+      title: 'Patents filed',
+      tag: 'Global patent applications',
+      color: '#0891B2',
+      iconBg: '#E0F7FA',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0891B2" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+        </svg>
+      ),
+    },
+    {
+      id: 4,
+      value: '60+',
+      title: 'Patents granted',
+      tag: 'Active IP portfolio',
+      color: '#F8931D',
+      iconBg: '#FFF7ED',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F8931D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="8" r="7"/>
+          <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+        </svg>
+      ),
+    },
+  ];
+
   return (
-    <section className="rd-engine-section" aria-label="One R&D Engine">
+    <section className="rd-engine-section" aria-label="One R&D">
       {/* Top Part: Title & Description */}
       <div className="rd-engine-top-container">
         <SecHeading
-          title="One R&D Engine"
+          title={
+            <span className="engine-heading-wrapper">
+              <span className="engine-heading-main">One R&amp;D</span>
+              <span className="engine-heading-sub">
+                From API to Formulations<br />
+                For Human &amp; Animal Health
+              </span>
+            </span>
+          }
           align="center"
           descAlign="center"
           maxWidth={880}
           desc={
-            <>
-              <p className="engine-top-paragraph">
-                Viyash has created a World-class research infrastructure that scales up complex chemistry to commercial scale.
-              </p>
-              <p className="engine-top-paragraph">
-                One R&D is our integrated product development engine, and a core driver of future growth. It brings multi-site, multi-disciplinary expertise across human and animal health under a single structure - scaling scientific capability, accelerating execution and converting research strength into differentiated products.
-              </p>
-            </>
+            <p className="engine-top-paragraph">
+              From cytotoxic API synthesis to complex sterile formulations, Viyash's R&amp;D network turns molecules into filings working as One team with proven analytical depth and regulatory record.
+            </p>
           }
         />
+
+        {/* 4 Stat Cards Grid (Reference Image UI) */}
+        <div className="engine-stat-cards-grid">
+          {rdStatCardsData.map((card) => (
+            <div key={card.id} className="engine-stat-card">
+              <div className="engine-stat-icon-box" style={{ background: card.iconBg }}>
+                {card.icon}
+              </div>
+              <div className="engine-stat-content">
+                <div className="engine-stat-value" style={{ color: card.color }}>
+                  {card.value}
+                </div>
+                <div className="engine-stat-title">{card.title}</div>
+                <div className="engine-stat-tag">{card.tag}</div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* Full-Width Global Map Section with Seamless Arch Header */}
@@ -65,7 +150,7 @@ const Engine = () => {
               </span>
               <span className="stat-num">16+</span>
             </div>
-            <span className="stat-label">State of the art facilities</span>
+            <span className="stat-label engine-arch-label">State of the art facilities</span>
           </div>
 
           <div className="engine-stat-divider" />
@@ -83,7 +168,7 @@ const Engine = () => {
               </span>
               <span className="stat-num">4</span>
             </div>
-            <span className="stat-label">Continents</span>
+            <span className="stat-label engine-arch-label">Continents</span>
           </div>
 
           <div className="engine-stat-divider" />
@@ -101,7 +186,7 @@ const Engine = () => {
               </span>
               <span className="stat-num">1</span>
             </div>
-            <span className="stat-label">Quality standard.</span>
+            <span className="stat-label engine-arch-label">Quality standard.</span>
           </div>
         </div>
 
@@ -112,7 +197,7 @@ const Engine = () => {
       </div>
 
       {/* Bottom Container: Core R&D Capabilities */}
-      <div className="rd-engine-bottom-container">
+      {/* <div className="rd-engine-bottom-container">
         <div className="engine-capabilities-card">
           <div className="engine-cap-header">
             <h3 className="engine-cap-title">Core R&D Capabilities</h3>
@@ -135,7 +220,7 @@ const Engine = () => {
             ))}
           </ul>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 };

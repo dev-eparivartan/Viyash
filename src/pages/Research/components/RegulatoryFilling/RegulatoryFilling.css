@@ -1,0 +1,1255 @@
+/* Regulatory Filings Component Styles */
+
+.regulatory-filling-section {
+  width: 100%;
+  padding: 64px 20px 72px;
+  background: #F8FAFC;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.regulatory-filling-container {
+  width: 100%;
+  max-width: 1240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* -----------------------------------------
+   Top 2 Patent Highlight Cards
+----------------------------------------- */
+.regulatory-patents-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  width: 100%;
+  margin-top: 40px;
+  box-sizing: border-box;
+}
+
+.regulatory-patent-card {
+  display: flex;
+  padding: 28px 24px;
+  align-items: flex-start;
+  gap: 20px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 16px rgba(0, 61, 122, 0.04);
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.regulatory-patent-card:hover {
+  transform: translateY(-2px);
+  border-color: #CBD5E1;
+  box-shadow: 0 8px 24px rgba(0, 61, 122, 0.08);
+}
+
+.regulatory-patent-icon-box {
+  display: flex;
+  width: 52px;
+  height: 52px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.regulatory-patent-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.regulatory-patent-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.regulatory-patent-label {
+  color: #101828;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  margin-top: 4px;
+}
+
+.regulatory-patent-desc {
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 6px 0 0 0;
+}
+
+/* -----------------------------------------
+   Regulatory Filings Table Card Wrapper
+----------------------------------------- */
+.regulatory-table-wrapper {
+  width: 100%;
+  margin-top: 36px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0, 61, 122, 0.04);
+  box-sizing: border-box;
+}
+
+.regulatory-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.regulatory-table-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.regulatory-table-badge {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.regulatory-table-title {
+  margin: 0;
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+}
+
+.regulatory-total-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  background: #EEF4FF;
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.regulatory-total-count {
+  font-weight: 800;
+  font-size: 16px;
+  color: #003D7A;
+}
+
+/* -----------------------------------------
+   Quick-Glance Grid of Filing Pills
+----------------------------------------- */
+.regulatory-pills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+  gap: 12px;
+  margin: 24px 0 28px 0;
+}
+
+.regulatory-filing-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.regulatory-filing-pill:hover {
+  background: #EEF4FF;
+  border-color: #BFDBFE;
+  transform: translateY(-1px);
+}
+
+.regulatory-pill-count {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.regulatory-pill-code {
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+/* -----------------------------------------
+   Detailed Table Styling
+----------------------------------------- */
+.regulatory-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+}
+
+.regulatory-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.regulatory-table thead {
+  background: #003D7A;
+}
+
+.regulatory-table th {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 14px 20px;
+  border: none;
+}
+
+.regulatory-table .col-type {
+  width: 220px;
+}
+
+.regulatory-table .col-desc {
+  width: auto;
+}
+
+.regulatory-table .col-count {
+  width: 120px;
+  text-align: right;
+  padding-right: 28px;
+}
+
+.regulatory-table tbody tr {
+  border-bottom: 1px solid #F1F5F9;
+  transition: background-color 0.15s ease;
+}
+
+.regulatory-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.regulatory-table tbody tr:hover {
+  background-color: #F8FAFC;
+}
+
+.regulatory-table td {
+  padding: 14px 20px;
+  vertical-align: middle;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Chip in Table */
+.filing-type-chip {
+  display: inline-flex;
+  padding: 4px 10px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 61, 122, 0.15);
+  background: rgba(0, 61, 122, 0.08);
+  color: #003D7A;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.cell-desc {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.filing-full-desc {
+  color: #1E2939;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.filing-region-tag {
+  color: #64748B;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.cell-count {
+  text-align: right;
+  padding-right: 28px;
+}
+
+.filing-count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  padding: 4px 10px;
+  background: #F1F5F9;
+  color: #003D7A;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* -----------------------------------------
+   By Centre Capabilities & Global Footprint
+----------------------------------------- */
+.regulatory-centres-wrapper {
+  width: 100%;
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.regulatory-section-subhead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.regulatory-subhead-pill {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.regulatory-subhead-title {
+  margin: 0;
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.regulatory-centres-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.regulatory-centre-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 22px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.regulatory-centre-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 61, 122, 0.08);
+}
+
+.regulatory-centre-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.regulatory-centre-icon-box {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.regulatory-centre-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.regulatory-centre-name {
+  margin: 0;
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.regulatory-centre-badge {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.regulatory-centre-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.regulatory-centre-label {
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.regulatory-centre-desc {
+  margin: 0;
+  color: #334155;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+/* Filing Footprint Banner Card */
+.regulatory-footprint-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px 24px;
+  background: linear-gradient(135deg, #F0F7FF 0%, #FFFFFF 100%);
+  border: 1px solid #BFDBFE;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 61, 122, 0.04);
+}
+
+.regulatory-footprint-icon-box {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background: #DBEAFE;
+  flex-shrink: 0;
+}
+
+.regulatory-footprint-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.regulatory-footprint-top {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.regulatory-footprint-title {
+  margin: 0;
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.regulatory-footprint-text {
+  margin: 0;
+  color: #334155;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.regulatory-footprint-text strong {
+  color: #0F172A;
+  font-weight: 600;
+}
+
+.regulatory-footprint-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.regulatory-market-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 61, 122, 0.18);
+  background: rgba(0, 61, 122, 0.08);
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: normal;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.regulatory-market-chip:hover {
+  background: rgba(0, 61, 122, 0.14);
+  border-color: rgba(0, 61, 122, 0.28);
+}
+
+/* -----------------------------------------
+   Dosage Forms Matrix Table (Senior Designer Redesign)
+----------------------------------------- */
+.dosage-forms-matrix-wrapper {
+  width: 100%;
+  margin-top: 48px;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF2;
+  border-radius: 24px;
+  padding: 36px 32px 28px;
+  box-shadow: 0 10px 30px rgba(0, 45, 95, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  box-sizing: border-box;
+}
+
+.dosage-matrix-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.dosage-matrix-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 680px;
+}
+
+.dosage-matrix-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dosage-matrix-badge {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: rgba(0, 61, 122, 0.08);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.dosage-matrix-badge-divider {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #94A3B8;
+}
+
+.dosage-matrix-stat-text {
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.dosage-matrix-title {
+  margin: 2px 0 0 0;
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: -0.02em;
+}
+
+.dosage-matrix-desc {
+  margin: 0;
+  color: #64748B;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/* Legend Styling */
+.dosage-matrix-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 10px 16px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+}
+
+.matrix-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.legend-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.indicator-blue {
+  background: rgba(0, 102, 204, 0.12);
+  color: #0066CC;
+}
+
+.indicator-orange {
+  background: rgba(234, 88, 12, 0.12);
+  color: #EA580C;
+}
+
+.indicator-dev {
+  background: #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.indicator-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #64748B;
+}
+
+/* Interactive Category Filter Bar */
+.dosage-matrix-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.matrix-filter-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.matrix-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.matrix-filter-btn:hover {
+  background: #F1F5F9;
+  border-color: #CBD5E1;
+  color: #0F172A;
+}
+
+.matrix-filter-btn.active {
+  background: #003D7A;
+  border-color: #003D7A;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 61, 122, 0.2);
+}
+
+.filter-count {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.matrix-filter-btn.active .filter-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+}
+
+/* Scroll Container */
+.dosage-matrix-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+  border-radius: 16px;
+  border: 1px solid #E8EEF5;
+  background: #FFFFFF;
+}
+
+.dosage-matrix-table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+}
+
+/* Table Header Cards */
+.dosage-matrix-table thead th {
+  padding: 14px 10px;
+  background: #F8FAFC;
+  border-bottom: 2px solid #E2E8F0;
+  vertical-align: middle;
+}
+
+.th-dosage-name {
+  width: 28%;
+  text-align: left;
+  padding-left: 16px !important;
+}
+
+.th-country {
+  width: 14.4%;
+}
+
+.th-country-hh {
+  width: 14.4%;
+}
+
+/* Mobile Swipe Indicator */
+.matrix-mobile-scroll-hint {
+  display: none;
+}
+
+/* Column Header Cards (Cohesive, polished enterprise design) */
+.column-header-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-card-main {
+  background: linear-gradient(135deg, #003D7A 0%, #002244 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 61, 122, 0.18);
+  justify-content: flex-start;
+}
+
+.header-card-main .header-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.header-card-main .header-card-title {
+  color: #FFFFFF;
+}
+
+.header-card-country {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.header-card-hh {
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  box-shadow: 0 2px 6px rgba(234, 88, 12, 0.05);
+}
+
+.country-flag-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  flex-shrink: 0;
+}
+
+.header-card-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.header-card-hh .header-card-title {
+  color: #C2410C;
+}
+
+/* Table Body Rows */
+.matrix-row {
+  transition: background-color 0.15s ease;
+  background: #FFFFFF;
+}
+
+.matrix-row:hover {
+  background-color: #F8FAFC !important;
+}
+
+.matrix-row-highlight {
+  background: #F0F7FF !important;
+  border-top: 1px solid #DBEAFE;
+  border-bottom: 1px solid #DBEAFE;
+}
+
+.matrix-row-highlight:hover {
+  background: #E8F2FE !important;
+}
+
+.matrix-row td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #F1F5F9;
+  font-family: 'Inter', sans-serif;
+  vertical-align: middle;
+}
+
+.matrix-cell-name {
+  text-align: left;
+  padding-left: 20px !important;
+}
+
+.dosage-item-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.category-marker {
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: #0066CC;
+  flex-shrink: 0;
+}
+
+.dosage-title-text {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #1E293B;
+  line-height: 19px;
+  transition: color 0.15s ease;
+}
+
+.matrix-row:hover .dosage-title-text {
+  color: #003D7A;
+}
+
+.is-category-title {
+  font-weight: 700;
+  color: #003D7A;
+}
+
+/* Status Badges - Fully Rounded / Circular */
+.matrix-cell-check {
+  text-align: center;
+}
+
+.cell-hh-col {
+  background-color: rgba(255, 247, 237, 0.35);
+}
+
+.matrix-cell-empty {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+}
+
+/* Fully Rounded Status Pill / Circle */
+.matrix-status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  box-sizing: border-box;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.matrix-status-pill:hover {
+  transform: scale(1.12);
+}
+
+.status-blue {
+  background: rgba(0, 102, 204, 0.08);
+  border: 1.5px solid rgba(0, 102, 204, 0.28);
+  color: #0066CC;
+  box-shadow: 0 2px 6px rgba(0, 102, 204, 0.1);
+}
+
+.status-orange {
+  background: rgba(234, 88, 12, 0.09);
+  border: 1.5px solid rgba(234, 88, 12, 0.28);
+  color: #EA580C;
+  box-shadow: 0 2px 6px rgba(234, 88, 12, 0.1);
+}
+
+.status-dev {
+  width: auto;
+  min-width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  padding: 0 12px;
+  gap: 6px;
+  background: #F1F5F9;
+  border: 1.5px solid #CBD5E1;
+  color: #475569;
+}
+
+.dev-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+
+/* Bottom Strip */
+.dosage-matrix-bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #F1F5F9;
+  font-family: 'Inter', sans-serif;
+  font-size: 12.5px;
+  color: #64748B;
+}
+
+.bottom-bar-note {
+  max-width: 600px;
+  line-height: 18px;
+}
+
+.bottom-bar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #003D7A;
+}
+
+.status-live-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+
+/* -----------------------------------------
+   Responsive Media Queries
+----------------------------------------- */
+@media (max-width: 900px) {
+  .regulatory-table-wrapper,
+  .dosage-forms-matrix-wrapper {
+    padding: 24px 18px;
+  }
+
+  .regulatory-centres-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .matrix-mobile-scroll-hint {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 14px;
+    margin-top: 14px;
+    border-radius: 20px;
+    background: #EFF6FF;
+    color: #004B99;
+    font-family: 'Inter', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    width: fit-content;
+    align-self: center;
+  }
+
+  .dosage-matrix-scroll {
+    -webkit-overflow-scrolling: touch;
+    margin-top: 12px;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.03);
+  }
+
+  .dosage-matrix-table {
+    min-width: 660px;
+  }
+
+  .matrix-filter-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+
+  .matrix-filter-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .matrix-filter-btn {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .dosage-matrix-legend {
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 14px;
+  }
+
+  .regulatory-market-chip {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .regulatory-filling-section {
+    padding: 44px 16px 56px;
+  }
+
+  .regulatory-patents-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .regulatory-patent-card {
+    padding: 20px 18px;
+  }
+
+  .regulatory-patent-value {
+    font-size: 26px;
+  }
+
+  .regulatory-table-wrapper,
+  .dosage-forms-matrix-wrapper {
+    padding: 20px 14px;
+    border-radius: 16px;
+    margin-top: 24px;
+  }
+
+  .regulatory-table-header,
+  .dosage-matrix-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .regulatory-pills-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .regulatory-filing-pill {
+    height: 40px;
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .regulatory-pill-count {
+    font-size: 14px;
+  }
+
+  .regulatory-pill-code {
+    font-size: 11px;
+  }
+
+  .regulatory-table-scroll {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .regulatory-table {
+    min-width: 480px;
+  }
+
+  .regulatory-table th,
+  .regulatory-table td {
+    padding: 12px 14px;
+  }
+
+  .regulatory-footprint-card {
+    flex-direction: column;
+    padding: 18px 16px;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .regulatory-filling-section {
+    padding: 36px 12px 48px;
+  }
+
+  .regulatory-patent-card {
+    padding: 16px 14px;
+    gap: 12px;
+  }
+
+  .regulatory-patent-icon-box {
+    width: 44px;
+    height: 44px;
+  }
+
+  .regulatory-patent-value {
+    font-size: 24px;
+  }
+
+  .regulatory-patent-label {
+    font-size: 14.5px;
+  }
+
+  .regulatory-patent-desc {
+    font-size: 12.5px;
+    line-height: 18px;
+  }
+
+  .regulatory-table-wrapper,
+  .dosage-forms-matrix-wrapper {
+    padding: 16px 12px;
+    border-radius: 14px;
+  }
+
+  .regulatory-table-title,
+  .dosage-matrix-title {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .regulatory-pills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+
+  .regulatory-filing-pill {
+    height: 38px;
+    padding: 0 6px;
+  }
+
+  .regulatory-centre-card {
+    padding: 16px 14px;
+  }
+
+  .regulatory-footprint-card {
+    padding: 16px 12px;
+  }
+
+  .regulatory-footprint-title {
+    font-size: 15px;
+  }
+
+  .regulatory-footprint-text {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .matrix-status-pill {
+    width: 28px;
+    height: 28px;
+  }
+
+  .matrix-row td {
+    padding: 10px 8px;
+  }
+
+  .dosage-title-text {
+    font-size: 12.5px;
+  }
+
+  .dosage-matrix-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

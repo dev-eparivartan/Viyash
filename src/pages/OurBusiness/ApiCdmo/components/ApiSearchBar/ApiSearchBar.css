@@ -1,0 +1,202 @@
+/* API Search Bar Section Styles */
+
+.api-search-bar-section {
+  width: 100%;
+  padding: 0 20px 48px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.api-search-bar-container {
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* Tab Pill Container (Matches dark blue pill wrapper) */
+.api-search-bar-container .tab-pill-container {
+  display: inline-flex;
+  padding: 4px;
+  align-items: center;
+  gap: 4px;
+  border-radius: 14px;
+  background: #005094;
+  width: 340px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tab Card Button */
+.api-search-bar-container .tab-card {
+  display: flex;
+  padding: 12px 11px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex: 1 0 0;
+  align-self: stretch;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+  border-radius: 12px;
+}
+
+/* Active Tab Card */
+.api-search-bar-container .tab-card.active {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #FFF;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Active Text */
+.api-search-bar-container .tab-card-text.active-text {
+  color: #000;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* Inactive Text */
+.api-search-bar-container .tab-card-text.no-active-text {
+  color: #FFF;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* Tab Subtitle Line */
+.api-search-bar-container .tab-subtitle {
+  align-self: stretch;
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.449px;
+  margin: 16px 0;
+}
+
+.api-search-bar-container .tab-subtitle strong {
+  color: #4A5565;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.449px;
+}
+
+/* Search Bar Container */
+.api-search-bar-container .api-search-container {
+  position: relative;
+  display: flex;
+  height: 74px;
+  padding: 8px 30px;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 16px;
+  border: 1px solid #003D7A;
+  background: #FFF;
+  box-sizing: border-box;
+  gap: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.api-search-bar-container .api-search-container:focus-within {
+  border-color: #005094;
+  box-shadow: 0 0 0 3px rgba(0, 80, 148, 0.15);
+}
+
+/* Search Input Text */
+.api-search-bar-container .api-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1A1A1A;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.15px;
+}
+
+.api-search-bar-container .api-search-input::placeholder {
+  color: rgba(26, 26, 26, 0.50);
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.15px;
+}
+
+/* Search Icon */
+.api-search-bar-container .api-search-icon {
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1/1;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .api-search-bar-container .api-search-container {
+    height: 64px;
+    padding: 8px 20px;
+  }
+
+  .api-search-bar-container .api-search-input,
+  .api-search-bar-container .api-search-input::placeholder,
+  .api-search-bar-container .tab-subtitle,
+  .api-search-bar-container .tab-subtitle strong,
+  .api-search-bar-container .tab-card-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .api-search-bar-section {
+    padding: 0 16px 40px;
+  }
+
+  .api-search-bar-container .tab-pill-container {
+    width: 100%;
+  }
+
+  .api-search-bar-container .api-search-container {
+    height: 56px;
+    padding: 8px 16px;
+  }
+
+  .api-search-bar-container .api-search-input,
+  .api-search-bar-container .api-search-input::placeholder,
+  .api-search-bar-container .tab-subtitle,
+  .api-search-bar-container .tab-subtitle strong,
+  .api-search-bar-container .tab-card-text.active-text,
+  .api-search-bar-container .tab-card-text.no-active-text {
+    font-size: 16px;
+  }
+
+  .api-search-bar-container .api-search-icon {
+    width: 24px;
+    height: 24px;
+  }
+}

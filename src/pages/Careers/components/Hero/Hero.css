@@ -35,13 +35,13 @@
   z-index: 1;
 }
 
-/* Dark Gradient Vignette Overlay matching screenshot */
+/* Dark Gradient Vignette Overlay matching centered hero */
 .careers-hero-overlay {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, rgba(23, 73, 128, 0.95) 0%, rgba(23, 73, 128, 0.82) 42%, rgba(23, 73, 128, 0.45) 100%);
+  background: linear-gradient(180deg, rgba(10, 34, 64, 0.88) 0%, rgba(23, 73, 128, 0.75) 50%, rgba(10, 34, 64, 0.92) 100%);
   z-index: 2;
   pointer-events: none;
 }
@@ -52,20 +52,23 @@
   z-index: 3;
   width: 100%;
   max-width: 1440px;
-  padding: 80px clamp(24px, 5.5vw, 80px) 48px;
+  padding: 72px clamp(24px, 5.5vw, 80px) 48px;
   box-sizing: border-box;
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
 .careers-hero-content {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
-  max-width: 680px;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  max-width: 820px;
   box-sizing: border-box;
+  margin: 0 auto;
 }
 
 /* Hero Title */
@@ -78,6 +81,7 @@
   line-height: 52.8px; /* 110% */
   letter-spacing: -0.608px;
   text-transform: uppercase;
+  text-align: center;
 }
 
 .careers-title-white {
@@ -92,7 +96,7 @@
 
 /* Tag / Subheading */
 .careers-hero-tag {
-  margin: 12px 0 0 0;
+  margin: 4px 0 0 0;
   color: #FFF;
   font-family: 'Inter', sans-serif;
   font-size: 18px;
@@ -100,20 +104,22 @@
   font-weight: 600;
   line-height: 28px;
   letter-spacing: -0.2px;
+  text-align: center;
 }
 
 /* Description */
 .careers-hero-desc {
-  margin: 4px 0 0 0;
-  width: 485px;
-  max-width: 100%;
-  color: rgba(255, 255, 255, 0.55);
+  margin: 4px auto 0;
+  width: 100%;
+  max-width: 640px;
+  color: rgba(255, 255, 255, 0.75);
   font-family: 'Inter', sans-serif;
   font-size: 15.68px;
   font-style: normal;
   font-weight: 400;
   line-height: 25.48px; /* 162.5% */
   letter-spacing: -0.287px;
+  text-align: center;
   box-sizing: border-box;
 }
 

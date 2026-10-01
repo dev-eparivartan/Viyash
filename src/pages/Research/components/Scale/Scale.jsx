@@ -29,7 +29,7 @@ const Scale = () => {
       ),
     },
     {
-      num: '55+',
+      num: '60+',
       label: 'Patents Granted',
       sub: 'Active IP portfolio',
       icon: (

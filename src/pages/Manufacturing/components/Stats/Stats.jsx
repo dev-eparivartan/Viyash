@@ -18,7 +18,7 @@ const Stats = () => {
           {statsData.map((stat, idx) => (
             <div key={idx} className="stat-card">
               <span className="stat-value">{stat.value}</span>
-              <span className="stat-label">{stat.label}</span>
+              <span className="stat-label manufacturing-stat-label">{stat.label}</span>
             </div>
           ))}
         </div>

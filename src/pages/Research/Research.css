@@ -1,0 +1,15 @@
+/* Research Page Container Styles */
+
+.research-page {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  position: relative;
+  background-color: #FFFFFF;
+  box-sizing: border-box;
+}
+
+/* Ensure smooth image and box sizing across all research sections */
+.research-page * {
+  box-sizing: border-box;
+}

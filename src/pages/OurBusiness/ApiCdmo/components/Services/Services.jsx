@@ -74,17 +74,18 @@ const Services = () => {
             title="CDMO Services"
             align="center"
             descAlign="center"
-            maxWidth={780}
+            maxWidth={820}
+            descClassName="cdmo-services-desc"
           >
-            Viyash also provides end-to-end development and manufacturing services - from early-stage molecule to commercial scale, with backward integration facilities to leading global customers.
-            <br /><br />
-            We work with innovators, generics companies and virtual pharma teams across API development for both human and animal health.
+            <span className="cdmo-services-desc-lead">
+              Viyash also provides end-to-end development and manufacturing services - from early-stage molecule to commercial scale, with backward integration facilities to leading global customers.
+            </span>
+            <span className="cdmo-services-desc-sub">
+              We work with innovators, generics companies and virtual pharma teams across API development for both human and animal health.
+            </span>
           </SecHeading>
 
-          {/* Learn More Button */}
-          <button type="button" className="cdmo-learn-btn">
-            Learn more
-          </button>
+
 
           {/* 3 Stat Cards Row */}
           <div className="cdmo-stat-cards-grid">

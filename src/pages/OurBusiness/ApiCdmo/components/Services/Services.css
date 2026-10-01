@@ -26,30 +26,28 @@
   align-items: center;
 }
 
-/* Button CSS (Exact Specs) */
-.cdmo-learn-btn {
-  width: 163px;
-  height: 53px;
-  border-radius: 12px;
-  background: #01589B;
-  color: #FFF;
-  text-align: center;
-  font-family: 'Inter', sans-serif;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 600;
-  line-height: 24px; /* 150% */
-  border: none;
-  cursor: pointer;
-  margin-top: 32px;
-  margin-bottom: 48px;
-  box-shadow: 0 2px 6px rgba(1, 88, 155, 0.2);
-  transition: background 0.2s ease, transform 0.2s ease;
+/* Custom CDMO Services Description */
+.cdmo-services-desc {
+  margin-top: 36px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 18px !important;
+  max-width: 840px !important;
+  color: #4A5565 !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  text-align: center !important;
 }
 
-.cdmo-learn-btn:hover {
-  background: #00467c;
-  transform: translateY(-2px);
+.cdmo-services-desc-lead {
+  display: block;
+}
+
+.cdmo-services-desc-sub {
+  display: block;
+  color: #4A5565;
 }
 
 /* 3 Stat Cards Grid */
@@ -61,6 +59,7 @@
   width: 100%;
   max-width: 1200px;
   flex-wrap: wrap;
+  margin-top: 48px;
 }
 
 /* Stat Card CSS (Exact Specs) */
@@ -312,9 +311,16 @@
     padding: 50px 16px;
   }
 
+  .cdmo-services-desc {
+    margin-top: 24px !important;
+    gap: 12px !important;
+    font-size: 15px !important;
+  }
+
   .cdmo-stat-cards-grid {
     flex-direction: column;
     align-items: center;
+    margin-top: 32px;
   }
 
   .cdmo-stat-card {
