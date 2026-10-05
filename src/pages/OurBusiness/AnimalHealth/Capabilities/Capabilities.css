@@ -2,7 +2,7 @@
 
 .animal-capabilities-section {
   width: 100%;
-  padding: 48px 20px;
+  padding: 56px 20px 64px;
   background: #FFFFFF;
   box-sizing: border-box;
   display: flex;
@@ -15,78 +15,158 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 32px;
+  gap: 36px;
 }
 
-/* Coming Soon Card Container */
-.animal-capabilities-card {
-  display: inline-flex;
-  padding: 16px 28px;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  border-radius: 16px;
-  background: #F8FAFC;
-  border: 1px solid #EEF2F6;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+/* Description styling within SecHeading */
+.animal-capabilities-desc {
+  color: #5A6B82 !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  margin-top: 14px !important;
+  text-align: center;
+}
+
+/* 5 Capabilities Cards Grid */
+.animal-capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+  width: 100%;
   box-sizing: border-box;
-  margin-top: 8px;
 }
 
-/* SVG Card Box (Exact Specs) */
-.animal-capabilities-icon-box {
+/* Base Card Styling */
+.animal-capability-card {
+  grid-column: span 2;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 26px 24px;
   display: flex;
-  width: 56px;
-  height: 56px;
-  justify-content: center;
-  align-items: center;
-  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 16px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 18px rgba(0, 43, 85, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  position: relative;
+}
+
+.animal-capability-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 61, 122, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  border-color: #CBD5E1;
+}
+
+/* On Desktop (6-column grid):
+   Row 1: Card 1 (cols 1-2), Card 2 (cols 3-4), Card 3 (cols 5-6)
+   Row 2: Card 4 (cols 2-3), Card 5 (cols 4-5) -> symmetrically centered! */
+@media (min-width: 993px) {
+  .animal-capability-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .animal-capability-card:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
+}
+
+/* Icon Badge */
+.animal-capability-icon-badge {
+  width: 48px;
+  height: 48px;
   border-radius: 12px;
-  background: rgba(0, 61, 122, 0.05);
-}
-
-.animal-capabilities-icon-box svg {
-  width: 28px;
-  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
+  transition: transform 0.25s ease;
 }
 
-/* Text CSS (Exact Specs) */
-.animal-capabilities-text {
-  color: #000;
+.animal-capability-card:hover .animal-capability-icon-badge {
+  transform: scale(1.06);
+}
+
+.animal-capability-icon-badge svg {
+  display: block;
+}
+
+/* Card Title */
+.animal-capability-title {
+  margin: 0;
+  color: #002B49;
   font-family: 'Inter', sans-serif;
-  font-size: 24px;
-  font-style: normal;
+  font-size: 18px;
   font-weight: 700;
-  line-height: 32px; /* 133.333% */
-  letter-spacing: 0.07px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+/* Tablet Responsiveness */
+@media (max-width: 992px) {
+  .animal-capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .animal-capability-card {
+    grid-column: span 1;
+    padding: 22px 20px;
+  }
+
+  .animal-capability-card:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .animal-capability-card:nth-child(5) {
+    grid-column: 1 / span 2;
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .animal-capability-title {
+    font-size: 17px;
+  }
 }
 
 /* Mobile Responsiveness */
 @media (max-width: 640px) {
   .animal-capabilities-section {
-    padding: 40px 16px 60px;
+    padding: 36px 16px 44px;
   }
 
-  .animal-capabilities-card {
-    padding: 14px 20px;
+  .animal-capabilities-container {
+    gap: 24px;
+  }
+
+  .animal-capabilities-grid {
+    grid-template-columns: 1fr;
     gap: 14px;
-    width: 100%;
-    max-width: 320px;
   }
 
-  .animal-capabilities-icon-box {
-    width: 48px;
-    height: 48px;
+  .animal-capability-card {
+    grid-column: span 1;
+    padding: 20px 18px;
+    border-radius: 16px;
+    gap: 14px;
   }
 
-  .animal-capabilities-icon-box svg {
-    width: 24px;
-    height: 24px;
+  .animal-capability-card:nth-child(4),
+  .animal-capability-card:nth-child(5) {
+    grid-column: span 1;
+    max-width: 100%;
+    margin: 0;
   }
 
-  .animal-capabilities-text {
-    font-size: 20px;
-    line-height: 28px;
+  .animal-capability-icon-badge {
+    width: 44px;
+    height: 44px;
+  }
+
+  .animal-capability-title {
+    font-size: 16.5px;
   }
 }

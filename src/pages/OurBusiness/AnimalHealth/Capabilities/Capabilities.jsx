@@ -2,9 +2,132 @@ import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Capabilities.css';
 
+const capabilitiesList = [
+  {
+    id: 1,
+    title: 'High-Potency Liquid Delivery (Sterile & Injectables)',
+    themeColor: '#003D7A',
+    iconBg: '#EEF4FF',
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="m18 2 4 4" />
+        <path d="m17 7 3-3" />
+        <path d="M19 9 8.7 19.3c-.4.4-1 .4-1.4 0l-2.6-2.6c-.4-.4-.4-1 0-1.4L15 5" />
+        <path d="m9 11 4 4" />
+        <path d="m5 19-3 3" />
+        <path d="m14 4 6 6" />
+      </svg>
+    ),
+  },
+  {
+    id: 2,
+    title: 'High-Volume Farm Administrations (Orals & Soluble Powders)',
+    themeColor: '#00A651',
+    iconBg: '#EDFAF3',
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M10 2v7.31L4.69 18.5A2 2 0 0 0 6.41 21h11.18a2 2 0 0 0 1.72-2.5L14 9.31V2" />
+        <line x1="8.5" y1="2" x2="15.5" y2="2" />
+        <line x1="14" y1="9" x2="10" y2="9" />
+        <circle cx="10" cy="15" r="1" fill="currentColor" />
+        <circle cx="14" cy="17" r="1" fill="currentColor" />
+        <circle cx="11" cy="18" r="0.8" fill="currentColor" />
+      </svg>
+    ),
+  },
+  {
+    id: 3,
+    title: 'Specialized Companion products (Ectoparasitic, Topicals & Companion Orals)',
+    themeColor: '#7C3AED',
+    iconBg: '#F5F3FF',
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <circle cx="12" cy="16" r="3" />
+        <circle cx="6.5" cy="11.5" r="2" />
+        <circle cx="17.5" cy="11.5" r="2" />
+        <circle cx="9.5" cy="6.5" r="1.8" />
+        <circle cx="14.5" cy="6.5" r="1.8" />
+      </svg>
+    ),
+  },
+  {
+    id: 4,
+    title: 'Anaesthetic & Pain Management range',
+    themeColor: '#D97706',
+    iconBg: '#FEF3C7',
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </svg>
+    ),
+  },
+  {
+    id: 5,
+    title: 'Dermatology & Parasiticides range',
+    themeColor: '#0891B2',
+    iconBg: '#ECFEFF',
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="M12 8a3 3 0 0 1 3 3c0 2-3 5-3 5s-3-3-3-5a3 3 0 0 1 3-3z" />
+      </svg>
+    ),
+  },
+];
+
 const Capabilities = () => {
   return (
-    <section className="animal-capabilities-section" aria-label="Capabilities and Global Market Presence">
+    <section className="animal-capabilities-section" aria-label="Animal Health Capabilities">
       <div className="animal-capabilities-container">
         {/* Title using SecHeading */}
         <SecHeading
@@ -13,48 +136,20 @@ const Capabilities = () => {
           maxWidth={900}
         />
 
-        {/* Coming Soon Card Container */}
-        <div className="animal-capabilities-card">
-          <div className="animal-capabilities-icon-box">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="28"
-              height="28"
-              viewBox="0 0 28 28"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M25.13 17.5H19.8333C19.2145 17.5 18.621 17.7458 18.1834 18.1834C17.7458 18.621 17.5 19.2145 17.5 19.8333V25.13"
-                stroke="#003D7A"
-                strokeWidth="2.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M8.16797 3.89648V5.83315C8.16797 6.76141 8.53672 7.65165 9.1931 8.30802C9.84947 8.9644 10.7397 9.33315 11.668 9.33315C12.2868 9.33315 12.8803 9.57898 13.3179 10.0166C13.7555 10.4542 14.0013 11.0476 14.0013 11.6665C14.0013 12.9498 15.0513 13.9998 16.3346 13.9998C16.9535 13.9998 17.547 13.754 17.9846 13.3164C18.4221 12.8788 18.668 12.2853 18.668 11.6665C18.668 10.3832 19.718 9.33315 21.0013 9.33315H24.6996"
-                stroke="#003D7A"
-                strokeWidth="2.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M12.8323 25.609V21.0007C12.8323 20.3818 12.5865 19.7883 12.1489 19.3507C11.7113 18.9132 11.1178 18.6673 10.499 18.6673C9.88012 18.6673 9.28663 18.4215 8.84904 17.9839C8.41146 17.5463 8.16562 16.9528 8.16562 16.334V15.1673C8.16562 14.5485 7.91979 13.955 7.48221 13.5174C7.04462 13.0798 6.45113 12.834 5.83229 12.834H2.39062"
-                stroke="#003D7A"
-                strokeWidth="2.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M13.9987 25.6673C20.442 25.6673 25.6654 20.444 25.6654 14.0007C25.6654 7.55733 20.442 2.33398 13.9987 2.33398C7.55538 2.33398 2.33203 7.55733 2.33203 14.0007C2.33203 20.444 7.55538 25.6673 13.9987 25.6673Z"
-                stroke="#003D7A"
-                strokeWidth="2.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </div>
-          <span className="animal-capabilities-text">Coming Soon</span>
+        {/* 5 Capabilities Cards Grid */}
+        <div className="animal-capabilities-grid">
+          {capabilitiesList.map((card) => (
+            <article key={card.id} className="animal-capability-card">
+              <div
+                className="animal-capability-icon-badge"
+                style={{ backgroundColor: card.iconBg, color: card.themeColor }}
+                aria-hidden="true"
+              >
+                {card.icon}
+              </div>
+              <h3 className="animal-capability-title">{card.title}</h3>
+            </article>
+          ))}
         </div>
       </div>
     </section>
