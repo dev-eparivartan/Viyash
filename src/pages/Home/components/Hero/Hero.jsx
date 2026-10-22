@@ -10,7 +10,7 @@ const Hero = () => {
       <div className="hero-content">
         <h1 className="hero-title">
           <span className="hero-title-orange">
-            One<br />platform.
+            One<br />Platform.
           </span>
           <span className="hero-title-blue">
             From Molecule<br />to Market.

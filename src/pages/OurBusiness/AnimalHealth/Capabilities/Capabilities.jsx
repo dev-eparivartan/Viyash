@@ -131,7 +131,7 @@ const Capabilities = () => {
       <div className="animal-capabilities-container">
         {/* Title using SecHeading */}
         <SecHeading
-          title="Capabilities & redo the Global Market presence"
+          title="Capabilities"
           align="center"
           maxWidth={900}
         />

@@ -6,7 +6,6 @@ const Proper = () => {
     {
       id: 'intermediates',
       title: 'Intermediates',
-      tag: 'Batch synthesis',
       chipClass: 'chip-intermediates',
       iconClass: 'chip-icon-intermediates',
       icon: (
@@ -28,7 +27,6 @@ const Proper = () => {
     {
       id: 'api',
       title: 'API',
-      tag: 'Active Ingredients',
       chipClass: 'chip-api',
       iconClass: 'chip-icon-api',
       icon: (
@@ -50,7 +48,6 @@ const Proper = () => {
     {
       id: 'formulation',
       title: 'Formulation',
-      tag: 'Finished dose',
       chipClass: 'chip-formulation',
       iconClass: 'chip-icon-formulation',
       icon: (
@@ -72,7 +69,6 @@ const Proper = () => {
     {
       id: 'distribution',
       title: 'Distribution',
-      tag: 'Human + animal health',
       chipClass: 'chip-distribution',
       iconClass: 'chip-icon-distribution',
       icon: (
@@ -112,7 +108,6 @@ const Proper = () => {
               {item.icon}
             </div>
             <h3 className="chip-title">{item.title}</h3>
-            <p className="chip-tag">{item.tag}</p>
           </div>
         ))}
       </div>
