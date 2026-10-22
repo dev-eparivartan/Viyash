@@ -1,7 +1,7 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Engine.css';
-import mapImg from './assets/Map.webp';
+import mapImg from './assets/map-org.png';
 
 const Engine = () => {
   const capabilitiesList = [
@@ -133,7 +133,7 @@ const Engine = () => {
       {/* Full-Width Global Map Section with Seamless Arch Header */}
       <div className="engine-map-fullwidth-wrapper">
         {/* Floating Stat Arch */}
-        <div className="engine-stat-arch">
+        {/* <div className="engine-stat-arch">
           <div className="engine-stat-item">
             <div className="stat-top-row">
               <span className="engine-stat-icon">
@@ -188,7 +188,7 @@ const Engine = () => {
             </div>
             <span className="stat-label engine-arch-label">Quality standard.</span>
           </div>
-        </div>
+        </div> */}
 
         {/* Map Graphic Banner */}
         <div className="engine-map-banner">

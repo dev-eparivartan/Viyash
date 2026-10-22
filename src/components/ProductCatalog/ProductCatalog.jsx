@@ -808,27 +808,16 @@ const ProductCatalog = ({
         <div className="catalog-cards-grid">
           {displayedProducts.length > 0 ? (
             displayedProducts.map((product) => {
-              const isSelected = selectedProductIds.includes(product.id);
               const isCopied = copiedCas === product.cas;
 
               return (
                 <div
                   key={product.id}
-                  className={`catalog-product-card ${isSelected ? 'selected' : ''}`}
+                  className="catalog-product-card"
                 >
-                  {/* Card Header: Title & Checkbox */}
+                  {/* Card Header: Title */}
                   <div className="card-top-row">
                     <h3 className="card-product-title">{product.name}</h3>
-                    <label className="card-checkbox-label">
-                      <input
-                        type="checkbox"
-                        checked={isSelected}
-                        onChange={() => handleToggleSelect(product.id)}
-                        className="card-checkbox-input"
-                        aria-label={`Select ${product.name}`}
-                      />
-                      <span className="card-custom-checkbox" />
-                    </label>
                   </div>
 
                   {/* Chemical Structure Placeholder Diagram */}
@@ -885,7 +874,7 @@ const ProductCatalog = ({
                     <div className="card-view-details-placeholder" />
                   )}
 
-                  {/* Bottom Footer: CAS and Enquire Button */}
+                  {/* Bottom Footer: CAS */}
                   <div className="card-footer-row">
                     <div
                       className="card-cas-box"
@@ -898,14 +887,6 @@ const ProductCatalog = ({
                         {isCopied && <span className="cas-copied-badge">Copied!</span>}
                       </span>
                     </div>
-
-                    <button
-                      type="button"
-                      className="card-enquire-btn"
-                      onClick={() => handleOpenEnquire(product)}
-                    >
-                      Enquire
-                    </button>
                   </div>
                 </div>
               );

@@ -155,7 +155,7 @@ const FormulationCapabilities = () => {
       <div className="formulation-capabilities-container">
         {/* Section Heading */}
         <SecHeading
-          title="Formulation Technical Capabilities"
+          title="Formulation R&D Capabilities"
           description="Viyash formulation development spans across four R&D centres: India, Spain, Turkey, and Brazil. The work is grounded in Quality by Design — lifecycle management, data integrity, and a risk-based approach carried through supplier and material quality, with products developed for filing across the US, Europe, Canada, Australia, Mexico, Brazil, and Turkey."
           align="center"
           descAlign="center"

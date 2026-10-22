@@ -114,8 +114,7 @@
   max-width: 1746px;
   height: auto;
   max-height: 748px;
-  aspect-ratio: 873 / 374;
-  background: url('./assets/map.webp') transparent 50% / contain no-repeat;
+  aspect-ratio: 1920 / 828;
   user-select: none;
   margin: 0 auto;
 }

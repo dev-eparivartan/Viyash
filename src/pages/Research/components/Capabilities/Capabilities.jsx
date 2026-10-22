@@ -54,7 +54,7 @@ const Capabilities = () => {
     },
     {
       id: 4,
-      value: '225+',
+      value: '335+',
       title: 'Scientists',
       color: '#7C3AED',
       iconBg: '#F5F3FF',
@@ -97,38 +97,96 @@ const Capabilities = () => {
     {
       id: '01',
       title: 'Dedicated Cytotoxic Lab',
-      desc: 'Four isolators for actives that demand full containment.',
-      tags: ['4 Isolators'],
+      color: '#003D7A',
+      iconBg: '#EEF4FF',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#003D7A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect width="18" height="18" x="3" y="3" rx="4"/>
+          <circle cx="8.5" cy="12" r="2.5"/>
+          <circle cx="15.5" cy="12" r="2.5"/>
+          <path d="M8.5 9.5V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v2.5"/>
+        </svg>
+      ),
     },
     {
       id: '02',
       title: 'Analytical Suite',
-      desc: 'Fully equipped for advanced analysis and characterisation.',
-      tags: ['ICP-MS', 'XRD', 'Zeta Sizer', 'LCMS Triple Quad', 'GCMS Triple Quad'],
+      color: '#0284C7',
+      iconBg: '#E0F2FE',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0284C7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 18h8"/>
+          <path d="M3 22h18"/>
+          <path d="M14 22a7 7 0 1 0-14 0"/>
+          <path d="M9 14h2"/>
+          <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/>
+          <path d="M12 6V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3"/>
+        </svg>
+      ),
     },
     {
       id: '03',
       title: 'Advanced Purification',
-      desc: 'High-purity isolation via preparative chromatography.',
-      tags: ['Prep HPLC'],
+      color: '#0891B2',
+      iconBg: '#E0F7FA',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0891B2" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+          <path d="M10 13h4"/>
+        </svg>
+      ),
     },
     {
       id: '04',
       title: 'In-House Spray Drying',
-      desc: 'Addresses solubility challenges within our own facility.',
-      tags: [],
+      color: '#7C3AED',
+      iconBg: '#F5F3FF',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 3v3"/>
+          <path d="M18.5 5.5l-2.1 2.1"/>
+          <path d="M21 12h-3"/>
+          <path d="M18.5 18.5l-2.1-2.1"/>
+          <path d="M12 21v-3"/>
+          <path d="M5.5 18.5l2.1-2.1"/>
+          <path d="M3 12h3"/>
+          <path d="M5.5 5.5l2.1 2.1"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      ),
     },
     {
       id: '05',
       title: 'Process Safety Lab',
-      desc: 'Thermal stability and reaction hazard analysis.',
-      tags: ['ARC', 'DSC', 'MIE', 'MIT', 'BAM Fall Hammer'],
+      color: '#F8931D',
+      iconBg: '#FFF7ED',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F8931D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <line x1="12" y1="8" x2="12" y2="12"/>
+          <line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+      ),
     },
     {
       id: '06',
       title: 'Complex Molecules',
-      desc: 'Proven capability across demanding chemistries.',
-      tags: ['Iron complexes', 'Inorganic compounds', 'Other complex molecules'],
+      color: '#059669',
+      iconBg: '#ECFDF5',
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="3"/>
+          <circle cx="19" cy="6" r="2.5"/>
+          <circle cx="5" cy="6" r="2.5"/>
+          <circle cx="19" cy="18" r="2.5"/>
+          <circle cx="5" cy="18" r="2.5"/>
+          <line x1="12" y1="9" x2="12" y2="5"/>
+          <line x1="14.5" y1="13.5" x2="17" y2="16.5"/>
+          <line x1="9.5" y1="13.5" x2="7" y2="16.5"/>
+          <line x1="14.5" y1="10.5" x2="17" y2="7.5"/>
+          <line x1="9.5" y1="10.5" x2="7" y2="7.5"/>
+        </svg>
+      ),
     },
   ];
 
@@ -137,7 +195,7 @@ const Capabilities = () => {
       <div className="rd-capabilities-container">
         {/* Section Heading */}
         <SecHeading
-          title="API Technical Capabilities"
+          title="API R&D Capabilities"
           description="Viyash's API R&D is anchored in its strength in cytotoxics, iron complexes, inorganic compounds, and structurally complex actives. With advanced R&D and analytical instrumentation spanning multiple labs, the team develops molecules that are scientifically robust and commercially competitive, backed by rigorous stability and safety processes at every step."
           align="center"
           descAlign="center"
@@ -161,27 +219,16 @@ const Capabilities = () => {
           ))}
         </div>
 
-        {/* Subheading above cards */}
-        <h3 className="capabilities-subheading">Capabilities</h3>
-
-        {/* 6 Technical Capabilities Cards Grid (Reference Image UI) */}
+        {/* 6 Technical Capabilities Cards Grid */}
         <div className="technical-capabilities-grid">
           {technicalCapabilityCards.map((card) => (
             <div key={card.id} className="tech-cap-card">
-              <div className="tech-cap-top">
-                <span className="tech-cap-badge">{card.id}</span>
+              <div className="tech-cap-icon-box" style={{ background: card.iconBg }}>
+                {card.icon}
               </div>
-              <h3 className="tech-cap-title">{card.title}</h3>
-              <p className="tech-cap-desc">{card.desc}</p>
-              {card.tags && card.tags.length > 0 && (
-                <div className="tech-cap-tags">
-                  {card.tags.map((tag, idx) => (
-                    <span key={idx} className="tech-cap-tag">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              )}
+              <div className="tech-cap-content">
+                <h3 className="tech-cap-title">{card.title}</h3>
+              </div>
             </div>
           ))}
         </div>

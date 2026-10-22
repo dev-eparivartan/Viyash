@@ -6,7 +6,7 @@ const statCardsData = [
   {
     id: 1,
     badge: "API's",
-    value: '90+',
+    value: '110+',
     title: 'Commercial APIs',
     tag: 'Presence in 150+ Countries',
     color: '#0070E0',

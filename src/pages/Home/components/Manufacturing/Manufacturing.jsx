@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Manufacturing.css';
 
-import mapImg from './assets/map.webp';
+import mapImg from './assets/map-org.png';
 import flagBrazilI from './assets/flag-imgae-1.webp';
 import flagItaly from './assets/flag-imgae-2.webp';
 import flagTurkey from './assets/flag-imgae-3.webp';
@@ -136,7 +136,6 @@ const Manufacturing = ({
       {/* Top Metrics Pill Bar (Overlapping Map Top) */}
       <div className="mfg-metrics-wrapper" aria-label="Manufacturing Statistics">
         <div className="mfg-metrics-bar">
-          {/* Metric 1: Facilities */}
           <div className="mfg-metric-item">
             <div className="mfg-metric-top">
               <span className="mfg-metric-icon" aria-hidden="true">
@@ -208,21 +207,6 @@ const Manufacturing = ({
           />
         </div>
 
-        {/* Color Info Card / Legend */}
-        <div className="mfg-legend-card" aria-label="Map Legend">
-          <div className="mfg-legend-item">
-            <span className="mfg-legend-dot mfg-legend-dot--api" />
-            <span>API</span>
-          </div>
-          <div className="mfg-legend-item">
-            <span className="mfg-legend-dot mfg-legend-dot--formulations" />
-            <span>Formulations</span>
-          </div>
-          <div className="mfg-legend-item">
-            <span className="mfg-legend-dot mfg-legend-dot--sales" />
-            <span>Sales Office/Distributors</span>
-          </div>
-        </div>
       </div>
 
       {/* Action / Read More Button */}

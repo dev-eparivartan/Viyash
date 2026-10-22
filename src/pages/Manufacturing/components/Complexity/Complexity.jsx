@@ -117,12 +117,12 @@ const Complexity = () => {
   ];
 
   const card3Items = [
-    { logo: logo1, text: '10 USFDA approved units', alt: 'USFDA Approved' },
-    { logo: logo2, text: 'EU GMP certified facilities', alt: 'EU GMP Certified' },
-    { logo: logo3, text: 'WHO GMP approved', alt: 'WHO GMP Approved' },
-    { logo: logo4, text: 'PMDA & KFDA filings', alt: 'PMDA & KFDA Filings' },
-    { logo: logo5, text: 'COFEPRIS (Mexico) approved', alt: 'COFEPRIS Approved' },
-    { logo: logo6, text: 'ANVISA (Brazil) certified', alt: 'ANVISA Certified' },
+    { logo: logo1, alt: 'USFDA Approved' },
+    { logo: logo2, alt: 'EU GMP Certified' },
+    { logo: logo3, alt: 'WHO GMP Approved' },
+    { logo: logo4, alt: 'PMDA & KFDA Filings' },
+    { logo: logo5, alt: 'COFEPRIS Approved' },
+    { logo: logo6, alt: 'ANVISA Certified' },
   ];
 
   return (
@@ -195,15 +195,14 @@ const Complexity = () => {
               </div>
               <h3 className="card-header-title">Global Accreditations</h3>
             </div>
-            <div className="card-body">
-              {card3Items.map((item, idx) => (
-                <div key={idx} className="card-body-item logo-item">
-                  <div className="item-logo-wrapper">
+            <div className="card-body card-body--logos">
+              <div className="accreditation-logos-grid">
+                {card3Items.map((item, idx) => (
+                  <div key={idx} className="accreditation-logo-tile" title={item.alt}>
                     <img src={item.logo} alt={item.alt} className="accreditation-logo" />
                   </div>
-                  <span className="item-text">{item.text}</span>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>

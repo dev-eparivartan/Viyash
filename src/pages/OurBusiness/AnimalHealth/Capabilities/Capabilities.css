@@ -1,8 +1,8 @@
-/* AnimalHealth Capabilities Component Styles */
+/* AnimalHealth Capabilities - Bento Grid Layout */
 
 .animal-capabilities-section {
   width: 100%;
-  padding: 56px 20px 64px;
+  padding: 56px 20px 72px;
   background: #FFFFFF;
   box-sizing: border-box;
   display: flex;
@@ -11,162 +11,288 @@
 
 .animal-capabilities-container {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1240px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 36px;
-}
-
-/* Description styling within SecHeading */
-.animal-capabilities-desc {
-  color: #5A6B82 !important;
-  font-family: 'Inter', sans-serif !important;
-  font-size: 16px !important;
-  line-height: 1.6 !important;
-  margin-top: 14px !important;
-  text-align: center;
-}
-
-/* 5 Capabilities Cards Grid */
-.animal-capabilities-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 24px;
-  width: 100%;
   box-sizing: border-box;
 }
 
-/* Base Card Styling */
-.animal-capability-card {
-  grid-column: span 2;
-  background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-radius: 18px;
-  padding: 26px 24px;
+/* -----------------------------------------
+   Bento Grid Layout (3 Columns)
+----------------------------------------- */
+.animal-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  width: 100%;
+  height: 490px;
+  box-sizing: border-box;
+}
+
+/* Base Bento Column */
+.bento-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Left Column: 100% full height single card */
+.bento-col-left .bento-card-injectables {
+  height: 100%;
+}
+
+/* Middle Column: Top Farm (~63%) + Bottom Orange (~37%) */
+.bento-col-mid .bento-card-farm {
+  flex: 1.65;
+  min-height: 0;
+}
+
+.bento-col-mid .bento-card-orange {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Right Column: Top Navy (~32%) + Bottom Dermatology (~68%) */
+.bento-col-right .bento-card-navy {
+  flex: 0.95;
+  min-height: 0;
+}
+
+.bento-col-right .bento-card-dermatology {
+  flex: 2.05;
+  min-height: 0;
+}
+
+/* -----------------------------------------
+   Bento Cards Base Styles
+----------------------------------------- */
+.bento-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: 0 4px 16px rgba(0, 43, 85, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 43, 85, 0.12);
+}
+
+/* -----------------------------------------
+   Image Cards (Injectables, Farm, Dermatology)
+----------------------------------------- */
+.bento-card-image {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.bento-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+}
+
+.bento-card-image:hover .bento-bg-img {
+  transform: scale(1.04);
+}
+
+/* Dark Gradient Overlay for optimal legibility */
+.bento-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 45, 90, 0.04) 0%,
+    rgba(10, 45, 90, 0.2) 35%,
+    rgba(10, 52, 105, 0.78) 65%,
+    rgba(6, 42, 88, 0.96) 92%,
+    rgba(6, 42, 88, 0.99) 100%
+  );
+  z-index: 2;
+  transition: background 0.3s ease;
+}
+
+.bento-card-image:hover .bento-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 45, 90, 0.06) 0%,
+    rgba(10, 45, 90, 0.25) 30%,
+    rgba(10, 52, 105, 0.82) 60%,
+    rgba(6, 42, 88, 0.98) 90%,
+    rgba(6, 42, 88, 1) 100%
+  );
+}
+
+/* Image Card Content (At bottom-left) */
+.bento-content {
+  position: relative;
+  z-index: 3;
+  padding: 22px 22px 24px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  text-align: left;
-  gap: 16px;
+  gap: 12px;
   box-sizing: border-box;
-  box-shadow: 0 4px 18px rgba(0, 43, 85, 0.04);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  position: relative;
 }
 
-.animal-capability-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(0, 61, 122, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
-  border-color: #CBD5E1;
-}
-
-/* On Desktop (6-column grid):
-   Row 1: Card 1 (cols 1-2), Card 2 (cols 3-4), Card 3 (cols 5-6)
-   Row 2: Card 4 (cols 2-3), Card 5 (cols 4-5) -> symmetrically centered! */
-@media (min-width: 993px) {
-  .animal-capability-card:nth-child(4) {
-    grid-column: 2 / span 2;
-  }
-  .animal-capability-card:nth-child(5) {
-    grid-column: 4 / span 2;
-  }
-}
-
-/* Icon Badge */
-.animal-capability-icon-badge {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
+.bento-icon-wrap {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: transform 0.25s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
 }
 
-.animal-capability-card:hover .animal-capability-icon-badge {
-  transform: scale(1.06);
-}
-
-.animal-capability-icon-badge svg {
-  display: block;
-}
-
-/* Card Title */
-.animal-capability-title {
+.bento-title {
   margin: 0;
-  color: #002B49;
+  color: #FFFFFF;
   font-family: 'Inter', sans-serif;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.35;
   letter-spacing: -0.01em;
+  text-align: left;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 
-/* Tablet Responsiveness */
-@media (max-width: 992px) {
-  .animal-capabilities-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+/* -----------------------------------------
+   Solid Color Cards (Orange & Navy)
+----------------------------------------- */
+.bento-card-solid {
+  display: flex;
+  align-items: center;
+}
+
+.bento-card-orange {
+  background: #F58A07;
+}
+
+.bento-card-navy {
+  background: #145899;
+}
+
+.bento-solid-inner {
+  width: 100%;
+  height: 100%;
+  padding: 22px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+.bento-solid-inner .bento-icon-wrap {
+  flex-shrink: 0;
+}
+
+.bento-solid-inner .bento-title {
+  font-size: 15.5px;
+  line-height: 1.35;
+  text-shadow: none;
+  flex: 1;
+}
+
+/* -----------------------------------------
+   Responsive Breakpoints
+----------------------------------------- */
+@media (max-width: 1080px) {
+  .animal-bento-grid {
+    height: 460px;
+    gap: 14px;
   }
 
-  .animal-capability-card {
-    grid-column: span 1;
-    padding: 22px 20px;
+  .bento-col {
+    gap: 14px;
   }
 
-  .animal-capability-card:nth-child(4) {
-    grid-column: span 1;
+  .bento-title {
+    font-size: 15.5px;
   }
 
-  .animal-capability-card:nth-child(5) {
-    grid-column: 1 / span 2;
-    max-width: 520px;
-    width: 100%;
-    margin: 0 auto;
-  }
-
-  .animal-capability-title {
-    font-size: 17px;
+  .bento-solid-inner .bento-title {
+    font-size: 14.5px;
   }
 }
 
-/* Mobile Responsiveness */
+@media (max-width: 860px) {
+  .animal-bento-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 16px;
+  }
+
+  .bento-col {
+    gap: 16px;
+    height: auto;
+  }
+
+  .bento-col-left .bento-card-injectables {
+    min-height: 280px;
+  }
+
+  .bento-col-mid .bento-card-farm {
+    min-height: 260px;
+  }
+
+  .bento-col-mid .bento-card-orange {
+    min-height: 110px;
+  }
+
+  .bento-col-right .bento-card-navy {
+    min-height: 110px;
+  }
+
+  .bento-col-right .bento-card-dermatology {
+    min-height: 280px;
+  }
+
+  .bento-content {
+    padding: 20px 20px 22px;
+  }
+
+  .bento-solid-inner {
+    padding: 20px;
+  }
+}
+
 @media (max-width: 640px) {
   .animal-capabilities-section {
-    padding: 36px 16px 44px;
+    padding: 40px 16px 52px;
   }
 
   .animal-capabilities-container {
-    gap: 24px;
+    gap: 26px;
   }
 
-  .animal-capabilities-grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .animal-capability-card {
-    grid-column: span 1;
-    padding: 20px 18px;
+  .bento-card {
     border-radius: 16px;
+  }
+
+  .bento-title {
+    font-size: 16px;
+  }
+
+  .bento-solid-inner .bento-title {
+    font-size: 15px;
+  }
+
+  .bento-solid-inner {
     gap: 14px;
-  }
-
-  .animal-capability-card:nth-child(4),
-  .animal-capability-card:nth-child(5) {
-    grid-column: span 1;
-    max-width: 100%;
-    margin: 0;
-  }
-
-  .animal-capability-icon-badge {
-    width: 44px;
-    height: 44px;
-  }
-
-  .animal-capability-title {
-    font-size: 16.5px;
   }
 }

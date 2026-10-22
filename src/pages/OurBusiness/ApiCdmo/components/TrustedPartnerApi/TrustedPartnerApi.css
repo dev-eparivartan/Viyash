@@ -31,10 +31,10 @@
 .stat-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
   text-align: left;
-  min-height: 172px;
+  min-height: 176px;
   padding: 20px 20px 22px 20px;
   border-radius: 16px;
   border: 1px solid #E2E8F0;
@@ -54,7 +54,7 @@
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 /* Chamfered Ribbon Badge (diagonal top-left & bottom-right cut) */
@@ -94,21 +94,25 @@
   align-items: flex-start;
   text-align: left;
   width: 100%;
+  flex: 1;
 }
 
 /* Card Value (Large Metric / Number) */
 .stat-card-value {
   font-family: 'Inter', sans-serif;
-  font-size: clamp(28px, 2.2vw, 34px);
+  font-size: clamp(26px, 2.1vw, 32px);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.1;
   letter-spacing: -0.02em;
   text-align: left;
   margin-bottom: 8px;
+  height: 38px;
+  display: flex;
+  align-items: center;
 }
 
 .stat-card-value--long {
-  font-size: clamp(19px, 1.45vw, 23px);
+  font-size: clamp(18px, 1.35vw, 22px);
   white-space: nowrap;
 }
 
@@ -121,6 +125,9 @@
   line-height: 1.35;
   text-align: left;
   margin: 0;
+  min-height: 37px;
+  display: flex;
+  align-items: flex-start;
 }
 
 /* Tag Row with Caret Bullet */
@@ -129,6 +136,7 @@
   align-items: center;
   gap: 6px;
   margin-top: 8px;
+  min-height: 18px;
 }
 
 .stat-card-bullet {

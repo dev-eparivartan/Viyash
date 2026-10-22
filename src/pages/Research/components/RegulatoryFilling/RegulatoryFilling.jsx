@@ -142,87 +142,10 @@ const RegulatoryFilling = () => {
   };
 
   return (
-    <section className="regulatory-filling-section" aria-label="Regulatory Filings">
+    <section className="regulatory-filling-section" aria-label="Network Capabilities and Regulatory Filings">
       <div className="regulatory-filling-container">
-        {/* Section Heading */}
-        <SecHeading
-          title="Regulatory Filings"
-          align="center"
-          maxWidth={880}
-        />
-
-        {/* Top 2 IP Patent Highlights Cards */}
-        <div className="regulatory-patents-grid">
-          {patentStats.map((item) => (
-            <div key={item.id} className="regulatory-patent-card">
-              <div className="regulatory-patent-icon-box" style={{ background: item.iconBg }}>
-                {item.icon}
-              </div>
-              <div className="regulatory-patent-content">
-                <div className="regulatory-patent-value" style={{ color: item.color }}>
-                  {item.value}
-                </div>
-                <div className="regulatory-patent-label">{item.label}</div>
-                <p className="regulatory-patent-desc">{item.desc}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Regulatory Filings Table Card */}
-        <div className="regulatory-table-wrapper">
-          <div className="regulatory-table-header">
-            <div className="regulatory-table-title-group">
-              <span className="regulatory-table-badge">Global Approvals</span>
-              <h3 className="regulatory-table-title">Filing Portfolio Breakdown</h3>
-            </div>
-            <div className="regulatory-total-badge">
-              Total Filings: <span className="regulatory-total-count">{totalFilings}</span>
-            </div>
-          </div>
-
-          {/* Quick-glance Grid of Filing Pills */}
-          <div className="regulatory-pills-grid">
-            {filingsTableData.map((filing, idx) => (
-              <div key={idx} className="regulatory-filing-pill">
-                <span className="regulatory-pill-count">{filing.count}</span>
-                <span className="regulatory-pill-code">{filing.type}</span>
-              </div>
-            ))}
-          </div>
-
-          {/* Detailed Table */}
-          <div className="regulatory-table-scroll">
-            <table className="regulatory-table">
-              <thead>
-                <tr>
-                  <th className="col-type">Filing type</th>
-                  <th className="col-desc">Description / Jurisdiction</th>
-                  <th className="col-count">Count</th>
-                </tr>
-              </thead>
-              <tbody>
-                {filingsTableData.map((row, idx) => (
-                  <tr key={idx}>
-                    <td className="cell-type">
-                      <span className="filing-type-chip">{row.type}</span>
-                    </td>
-                    <td className="cell-desc">
-                      <span className="filing-full-desc">{row.desc}</span>
-                      <span className="filing-region-tag">{row.region}</span>
-                    </td>
-                    <td className="cell-count">
-                      <span className="filing-count-badge">{row.count}</span>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-
         {/* -----------------------------------------
-            By Centre Capabilities & Global Footprint
+            1. Network Capabilities & Global Footprint
         ----------------------------------------- */}
         <div className="regulatory-centres-wrapper">
           <div className="regulatory-section-subhead">
@@ -288,7 +211,7 @@ const RegulatoryFilling = () => {
         </div>
 
         {/* -----------------------------------------
-            Dosage Forms Matrix Table (Senior Designer Redesign)
+            Dosage Forms Matrix Table
         ----------------------------------------- */}
         <div className="dosage-forms-matrix-wrapper">
           {/* Top Header Card */}
@@ -436,7 +359,87 @@ const RegulatoryFilling = () => {
               </tbody>
             </table>
           </div>
+        </div>
 
+        {/* -----------------------------------------
+            2. Regulatory Filings (Patents & Global Portfolio)
+        ----------------------------------------- */}
+        <div className="regulatory-filings-main-group">
+          <SecHeading
+            title="Regulatory Filings"
+            align="center"
+            maxWidth={880}
+          />
+
+          {/* Top 2 IP Patent Highlights Cards */}
+          <div className="regulatory-patents-grid">
+            {patentStats.map((item) => (
+              <div key={item.id} className="regulatory-patent-card">
+                <div className="regulatory-patent-icon-box" style={{ background: item.iconBg }}>
+                  {item.icon}
+                </div>
+                <div className="regulatory-patent-content">
+                  <div className="regulatory-patent-value" style={{ color: item.color }}>
+                    {item.value}
+                  </div>
+                  <div className="regulatory-patent-label">{item.label}</div>
+                  <p className="regulatory-patent-desc">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Regulatory Filings Table Card */}
+          <div className="regulatory-table-wrapper">
+            <div className="regulatory-table-header">
+              <div className="regulatory-table-title-group">
+                <span className="regulatory-table-badge">Global Approvals</span>
+                <h3 className="regulatory-table-title">Filing Portfolio Breakdown</h3>
+              </div>
+              <div className="regulatory-total-badge">
+                Total Filings: <span className="regulatory-total-count">{totalFilings}</span>
+              </div>
+            </div>
+
+            {/* Quick-glance Grid of Filing Pills */}
+            <div className="regulatory-pills-grid">
+              {filingsTableData.map((filing, idx) => (
+                <div key={idx} className="regulatory-filing-pill">
+                  <span className="regulatory-pill-count">{filing.count}</span>
+                  <span className="regulatory-pill-code">{filing.type}</span>
+                </div>
+              ))}
+            </div>
+
+            {/* Detailed Table */}
+            <div className="regulatory-table-scroll">
+              <table className="regulatory-table">
+                <thead>
+                  <tr>
+                    <th className="col-type">Filing type</th>
+                    <th className="col-desc">Description / Jurisdiction</th>
+                    <th className="col-count">Count</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {filingsTableData.map((row, idx) => (
+                    <tr key={idx}>
+                      <td className="cell-type">
+                        <span className="filing-type-chip">{row.type}</span>
+                      </td>
+                      <td className="cell-desc">
+                        <span className="filing-full-desc">{row.desc}</span>
+                        <span className="filing-region-tag">{row.region}</span>
+                      </td>
+                      <td className="cell-count">
+                        <span className="filing-count-badge">{row.count}</span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
     </section>

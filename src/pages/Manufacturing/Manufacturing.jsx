@@ -10,8 +10,8 @@ const Manufacturing = () => {
     <div className="manufacturing-page">
       <Hero />
       <Stats />
-      <Facilities />
       <Complexity />
+      <Facilities />
     </div>
   );
 };
