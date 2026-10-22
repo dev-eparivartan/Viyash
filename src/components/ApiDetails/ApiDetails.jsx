@@ -338,8 +338,18 @@ const ApiDetails = () => {
           {/* Right Column: Chemical Structure & Enquiry CTA */}
           <div className="api-structure-col">
             <div className="chemical-structure-box">
-              {/* Exact High-Precision SVG Diagram of Apixaban Chemical Structure */}
-              <svg className="chemical-structure-svg" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <img
+                src={`/images/structures/${currentKey}.png`}
+                alt={`${product.name} Chemical Structure`}
+                className="api-details-structure-img"
+                onError={(e) => {
+                  e.currentTarget.style.display = 'none';
+                  const fallback = e.currentTarget.parentElement.querySelector('.chemical-structure-svg');
+                  if (fallback) fallback.style.display = 'block';
+                }}
+              />
+              {/* Fallback SVG Diagram if image is unavailable */}
+              <svg className="chemical-structure-svg" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ display: 'none' }}>
                 {/* H2N-C(=O) Group */}
                 <text x="35" y="68" fill="#111827" fontFamily="Inter, sans-serif" fontSize="16" fontWeight="600">H<tspan dy="3" fontSize="12">2</tspan><tspan dy="-3" fontSize="16">N</tspan></text>
                 <line x1="75" y1="64" x2="98" y2="76" stroke="#111827" strokeWidth="2" />

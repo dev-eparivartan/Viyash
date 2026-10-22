@@ -231,6 +231,15 @@
   height: auto;
 }
 
+.api-details-structure-img {
+  max-width: 85%;
+  max-height: 200px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: contrast(1.05);
+}
+
 .enquiry-btn-wrapper {
   display: flex;
   justify-content: flex-end;

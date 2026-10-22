@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './ApiSearchBar.css';
+import { PRODUCT_FORMULAS, formatFormula } from '../../../../../data/productFormulas';
 
 // Filings tooltip definitions
 const FILING_DEFINITIONS = {
@@ -858,13 +859,37 @@ const ApiSearchBar = () => {
                     <h3 className="card-product-title">{product.name}</h3>
                   </div>
 
-                  {/* Chemical Structure Placeholder Diagram */}
+                  {/* Chemical Structure Diagram & Formula */}
                   <div className="card-structure-container">
-                    <ChemicalStructureSvg />
+                    <img
+                      src={`/images/structures/${product.id}.png`}
+                      alt={`${product.name} chemical structure`}
+                      className="chemical-structure-img"
+                      loading="lazy"
+                      onError={(e) => {
+                        e.currentTarget.style.display = 'none';
+                        const fallback = e.currentTarget.parentElement.querySelector('.chemical-structure-fallback');
+                        if (fallback) fallback.style.display = 'block';
+                      }}
+                    />
+                    <div className="chemical-structure-fallback" style={{ display: 'none' }}>
+                      <ChemicalStructureSvg />
+                    </div>
+                    {PRODUCT_FORMULAS[product.id] && (
+                      <span className="card-formula-badge" title={`Molecular Formula: ${PRODUCT_FORMULAS[product.id]}`}>
+                        {formatFormula(PRODUCT_FORMULAS[product.id])}
+                      </span>
+                    )}
                   </div>
 
                   {/* Product Metadata List */}
                   <div className="card-metadata-list">
+                    {PRODUCT_FORMULAS[product.id] && (
+                      <div className="card-meta-row">
+                        <span className="meta-key">Formula</span>
+                        <span className="meta-value formula-text">{formatFormula(PRODUCT_FORMULAS[product.id])}</span>
+                      </div>
+                    )}
                     <div className="card-meta-row">
                       <span className="meta-key">Technology</span>
                       <span className="meta-value">{product.technology}</span>
