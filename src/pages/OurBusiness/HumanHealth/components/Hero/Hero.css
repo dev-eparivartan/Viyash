@@ -13,7 +13,7 @@
 .human-health-hero-banner {
   width: 100%;
   max-width: 1931px;
-  height: 488px;
+  height: 280px;
   position: relative;
   background: linear-gradient(90deg, #015496 0%, #066b9d 50%, #008462 100%);
   display: flex;
@@ -48,7 +48,7 @@
   color: #FFF;
   text-align: center;
   font-family: 'Inter', sans-serif;
-  font-size: 48px;
+  font-size: clamp(30px, 3.8vw, 44px);
   font-style: normal;
   font-weight: 700;
   line-height: normal;
@@ -127,11 +127,11 @@
 /* Responsive adjustments */
 @media (max-width: 991px) {
   .human-health-hero-banner {
-    height: 380px;
+    height: 220px;
   }
 
   .human-health-hero-title {
-    font-size: 36px;
+    font-size: 30px;
   }
 
   .human-health-hero-bottom-bar {
@@ -141,12 +141,12 @@
 
 @media (max-width: 576px) {
   .human-health-hero-banner {
-    height: 280px;
+    height: 180px;
     padding: 0 16px;
   }
 
   .human-health-hero-title {
-    font-size: clamp(22px, 6vw, 28px);
+    font-size: clamp(20px, 5.5vw, 24px);
   }
 
   .human-health-hero-bottom-bar {

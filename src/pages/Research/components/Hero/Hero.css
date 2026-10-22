@@ -13,7 +13,7 @@
 .research-hero-banner {
   width: 100%;
   max-width: 1931px;
-  height: 488px;
+  height: 280px;
   position: relative;
   background: linear-gradient(90deg, #015496 0%, #066b9d 50%, #008462 100%);
   display: flex;
@@ -63,7 +63,7 @@
   color: #FFF;
   text-align: center;
   font-family: 'Inter', sans-serif;
-  font-size: 48px;
+  font-size: clamp(28px, 3.8vw, 42px);
   font-style: normal;
   font-weight: 700;
   line-height: 1.2;
@@ -157,12 +157,12 @@
 @media (max-width: 991px) {
   .research-hero-banner {
     height: auto;
-    min-height: 320px;
-    padding: 40px 24px;
+    min-height: 220px;
+    padding: 28px 20px;
   }
 
   .research-hero-title {
-    font-size: 36px;
+    font-size: 32px;
   }
 
   .research-hero-subtitle {
@@ -178,8 +178,8 @@
 @media (max-width: 576px) {
   .research-hero-banner {
     height: auto;
-    min-height: 240px;
-    padding: 36px 16px;
+    min-height: 180px;
+    padding: 24px 16px;
   }
 
   .research-hero-title {

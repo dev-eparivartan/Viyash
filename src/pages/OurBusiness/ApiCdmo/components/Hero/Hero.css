@@ -13,7 +13,7 @@
 .business-hero-banner {
   width: 100%;
   max-width: 1931px;
-  height: 488px;
+  height: 280px;
   position: relative;
   background: linear-gradient(90deg, #015496 0%, #066b9d 50%, #008462 100%);
   display: flex;
@@ -45,7 +45,7 @@
   color: #FFF;
   text-align: center;
   font-family: 'Inter', sans-serif;
-  font-size: 48px;
+  font-size: clamp(28px, 3.4vw, 40px);
   font-style: normal;
   font-weight: 700;
   line-height: normal;
@@ -123,11 +123,11 @@
 /* Responsive adjustments */
 @media (max-width: 991px) {
   .business-hero-banner {
-    height: 380px;
+    height: 220px;
   }
 
   .business-hero-title {
-    font-size: 36px;
+    font-size: 30px;
   }
 
   .business-hero-bottom-bar {
@@ -137,12 +137,12 @@
 
 @media (max-width: 576px) {
   .business-hero-banner {
-    height: 280px;
+    height: 180px;
     padding: 0 16px;
   }
 
   .business-hero-title {
-    font-size: clamp(22px, 6vw, 28px);
+    font-size: clamp(20px, 5.5vw, 24px);
   }
 
   .business-hero-bottom-bar {

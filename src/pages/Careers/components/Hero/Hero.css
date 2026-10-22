@@ -13,7 +13,7 @@
 .careers-hero-banner {
   position: relative;
   width: 100%;
-  min-height: 520px;
+  min-height: 380px;
   background: #0A2240;
   display: flex;
   flex-direction: column;
@@ -52,7 +52,7 @@
   z-index: 3;
   width: 100%;
   max-width: 1440px;
-  padding: 72px clamp(24px, 5.5vw, 80px) 48px;
+  padding: 40px clamp(24px, 5.5vw, 80px) 24px;
   box-sizing: border-box;
   display: flex;
   justify-content: center;
@@ -65,7 +65,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 14px;
+  gap: 10px;
   max-width: 820px;
   box-sizing: border-box;
   margin: 0 auto;
@@ -75,10 +75,10 @@
 .careers-hero-title {
   margin: 0;
   font-family: 'Inter', sans-serif;
-  font-size: 48px;
+  font-size: clamp(30px, 3.8vw, 42px);
   font-style: normal;
   font-weight: 700;
-  line-height: 52.8px; /* 110% */
+  line-height: 1.15;
   letter-spacing: -0.608px;
   text-transform: uppercase;
   text-align: center;
@@ -149,7 +149,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 20px 16px;
+  padding: 12px 16px;
   gap: 4px;
   box-sizing: border-box;
   border-right: 1px solid rgba(255, 255, 255, 0.10);
@@ -245,13 +245,17 @@
 
 /* Responsive Styles */
 @media (max-width: 991px) {
+  .careers-hero-banner {
+    min-height: 340px;
+  }
+
   .careers-hero-title {
-    font-size: 38px;
-    line-height: 44px;
+    font-size: 32px;
+    line-height: 38px;
   }
 
   .careers-hero-container {
-    padding: 60px 32px 36px;
+    padding: 32px 24px 20px;
   }
 
   .careers-hero-desc {
