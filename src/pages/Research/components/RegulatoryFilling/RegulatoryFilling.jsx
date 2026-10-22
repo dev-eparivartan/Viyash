@@ -95,34 +95,17 @@ const RegulatoryFilling = () => {
     { name: 'Oral Suspension', category: 'oral', isCategory: false, spain: 'blue', turkey: 'blue', brazil: 'blue', indiaAH: 'blue', indiaHH: 'orange' },
     { name: 'Water Soluble Powder', category: 'oral', isCategory: false, spain: 'blue', turkey: null, brazil: 'blue', indiaAH: 'blue', indiaHH: 'orange' },
     { name: 'Drug Premix', category: 'oral', isCategory: false, spain: 'blue', turkey: null, brazil: null, indiaAH: null, indiaHH: null },
-    { name: 'Nutritional Feed Add.', category: 'oral', isCategory: false, spain: null, turkey: null, brazil: null, indiaAH: null, indiaHH: null },
     { name: 'Injectable', category: 'injectable', isCategory: true, spain: null, turkey: null, brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Inj. Solution', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Inj. Suspension', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Pre-Filled Syringes', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Granules for Injection', category: 'injectable', isCategory: false, spain: null, turkey: null, brazil: null, indiaAH: 'blue', indiaHH: null },
-    { name: 'Gases', category: 'topical', isCategory: true, spain: null, turkey: null, brazil: null, indiaAH: null, indiaHH: null },
     { name: 'Aerosols', category: 'topical', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: null, indiaHH: null },
     { name: 'Pour On / Spot On', category: 'topical', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Disinfectants', category: 'topical', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Tablets', category: 'specialty', isCategory: false, spain: null, turkey: null, brazil: null, indiaAH: 'grey', indiaHH: 'orange' },
     { name: 'High potent formulations', category: 'specialty', isCategory: true, spain: null, turkey: null, brazil: null, indiaAH: null, indiaHH: 'grey' },
   ];
-
-  // Active Category State
-  const [selectedCategory, setSelectedCategory] = React.useState('all');
-
-  const categories = [
-    { id: 'all', label: 'All Forms', count: 18 },
-    { id: 'oral', label: 'Oral & Solutions', count: 7 },
-    { id: 'injectable', label: 'Injectables & Sterile', count: 5 },
-    { id: 'topical', label: 'Inhalation & Topical', count: 4 },
-    { id: 'specialty', label: 'Tablets & High Potent', count: 2 },
-  ];
-
-  const filteredDosageForms = selectedCategory === 'all'
-    ? dosageFormData
-    : dosageFormData.filter((item) => item.category === selectedCategory);
 
   // Senior Designer Checkmark / Status Badge Renderer
   const renderCheck = (type) => {
@@ -164,9 +147,7 @@ const RegulatoryFilling = () => {
         {/* Section Heading */}
         <SecHeading
           title="Regulatory Filings"
-          description="Ring-fencing the R&D"
           align="center"
-          descAlign="center"
           maxWidth={880}
         />
 
@@ -312,18 +293,6 @@ const RegulatoryFilling = () => {
         <div className="dosage-forms-matrix-wrapper">
           {/* Top Header Card */}
           <div className="dosage-matrix-header">
-            <div className="dosage-matrix-title-group">
-              <div className="dosage-matrix-badge-row">
-                <span className="dosage-matrix-badge">Global Capabilities</span>
-                <span className="dosage-matrix-badge-divider" />
-                <span className="dosage-matrix-stat-text">18 Formulations across 4 Countries</span>
-              </div>
-              <h3 className="dosage-matrix-title">Dosage Forms Matrix</h3>
-              <p className="dosage-matrix-desc">
-                Cross-facility dosage form manufacturing and development capabilities across our European, Latin American, and Indian R&amp;D hubs.
-              </p>
-            </div>
-
             {/* Interactive Status Legend */}
             <div className="dosage-matrix-legend">
               <div className="matrix-legend-item">
@@ -344,23 +313,6 @@ const RegulatoryFilling = () => {
                 </span>
                 <span>Under development</span>
               </div>
-            </div>
-          </div>
-
-          {/* Interactive Category Filter Bar */}
-          <div className="dosage-matrix-filter-bar">
-            <div className="matrix-filter-tabs">
-              {categories.map((cat) => (
-                <button
-                  key={cat.id}
-                  type="button"
-                  onClick={() => setSelectedCategory(cat.id)}
-                  className={`matrix-filter-btn ${selectedCategory === cat.id ? 'active' : ''}`}
-                >
-                  <span className="filter-label">{cat.label}</span>
-                  <span className="filter-count">{cat.count}</span>
-                </button>
-              ))}
             </div>
           </div>
 
@@ -461,7 +413,7 @@ const RegulatoryFilling = () => {
                 </tr>
               </thead>
               <tbody>
-                {filteredDosageForms.map((row, idx) => (
+                {dosageFormData.map((row, idx) => (
                   <tr
                     key={idx}
                     className={`matrix-row ${row.isCategory ? 'matrix-row-highlight' : ''}`}

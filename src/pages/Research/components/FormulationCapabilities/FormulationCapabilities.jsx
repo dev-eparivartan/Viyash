@@ -185,9 +185,6 @@ const FormulationCapabilities = () => {
           ))}
         </div>
 
-        {/* Subheading for Approach */}
-        <h3 className="formulation-subheading">Approach</h3>
-
         {/* Approach Cards Grid */}
         <div className="formulation-approach-grid">
           {approachList.map((item) => (

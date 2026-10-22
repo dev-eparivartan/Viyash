@@ -15,10 +15,10 @@
   align-items: center;
 }
 
-/* 5 Cards Grid */
+/* 4 Cards Grid */
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   width: 100%;
   margin-bottom: 32px;
@@ -115,7 +115,7 @@
 /* Responsive Media Queries */
 @media (max-width: 1024px) {
   .stats-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
 }
@@ -126,22 +126,12 @@
     gap: 12px;
   }
 
-  .stat-card:nth-child(5) {
-    grid-column: span 2;
-  }
-
   .stat-card {
     padding: 20px 12px;
   }
 
   .manufacturing-stats-section {
     padding: 36px 16px;
-  }
-
-  .btn-explore-facilities {
-    width: 100%;
-    justify-content: center;
-    padding: 12px 20px;
   }
 
   .stats-description {

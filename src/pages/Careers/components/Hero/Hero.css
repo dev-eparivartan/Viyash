@@ -137,7 +137,7 @@
 
 .careers-hero-stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
@@ -270,26 +270,32 @@
 
 @media (max-width: 768px) {
   .careers-hero-stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .careers-stat-col:nth-child(2) {
-    border-right: none;
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .careers-stat-col {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
-    padding: 16px 12px;
-  }
-
-  .careers-stat-col:nth-child(3),
-  .careers-stat-col:nth-child(4) {
-    border-bottom: none;
+    padding: 14px 8px;
   }
 
   .careers-hero-title {
     font-size: 32px;
     line-height: 38px;
+  }
+}
+
+@media (max-width: 576px) {
+  .careers-hero-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-stat-col {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    padding: 12px 16px;
+  }
+
+  .careers-stat-col:last-child {
+    border-bottom: none;
   }
 }
 

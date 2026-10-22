@@ -1,42 +1,9 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
-import SearchSuggestionsMenu from '../../../../../components/SearchSuggestionsMenu/SearchSuggestionsMenu';
+import ProductCatalog from '../../../../../components/ProductCatalog/ProductCatalog';
 import './SearchCard.css';
 
-const SearchCard = ({ onSearch }) => {
-  const [searchTerm, setSearchTerm] = useState('');
-  const [showSuggestions, setShowSuggestions] = useState(false);
-  const searchContainerRef = useRef(null);
-
-  const handleSearchChange = (e) => {
-    const value = e.target.value;
-    setSearchTerm(value);
-    setShowSuggestions(true);
-    if (onSearch) {
-      onSearch(value);
-    }
-  };
-
-  const handleSelectSuggestion = (productName) => {
-    setSearchTerm(productName);
-    setShowSuggestions(false);
-    if (onSearch) {
-      onSearch(productName);
-    }
-  };
-
-  // Close suggestions menu on click outside
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
-        setShowSuggestions(false);
-      }
-    };
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
-    };
-  }, []);
+const SearchCard = () => {
 
   const statCardsData = [
     {
@@ -167,57 +134,8 @@ const SearchCard = ({ onSearch }) => {
           ))}
         </div>
 
-        {/* Bottom Part: Search Bar & Subtitle */}
-        <div className="human-health-search-wrapper" ref={searchContainerRef}>
-          <p className="human-health-search-tagline">
-            Search for high-quality Active Pharmaceutical Ingredients through our extensive{' '}
-            <strong>Human portfolio.</strong>
-          </p>
-
-          <div className="human-health-search-bar">
-            <input
-              type="text"
-              className="human-health-search-input"
-              placeholder="Search by Product or therapeutic category"
-              value={searchTerm}
-              onChange={handleSearchChange}
-              onFocus={() => setShowSuggestions(true)}
-              aria-label="Search by Product or therapeutic category"
-            />
-            <svg
-              className="human-health-search-icon"
-              xmlns="http://www.w3.org/2000/svg"
-              width="30"
-              height="30"
-              viewBox="0 0 30 30"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M13.75 23.75C19.2728 23.75 23.75 19.2728 23.75 13.75C23.75 8.22715 19.2728 3.75 13.75 3.75C8.22715 3.75 3.75 8.22715 3.75 13.75C3.75 19.2728 8.22715 23.75 13.75 23.75Z"
-                stroke="#003D7A"
-                strokeWidth="1.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M26.25 26.25L20.875 20.875"
-                stroke="#003D7A"
-                strokeWidth="1.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-
-            {/* Suggestions Dropdown Menu */}
-            <SearchSuggestionsMenu
-              searchQuery={searchTerm}
-              onSelectSuggestion={handleSelectSuggestion}
-              onClose={() => setShowSuggestions(false)}
-              visible={showSuggestions}
-            />
-          </div>
-        </div>
+        {/* Bottom Part: Human Product Catalog Listing */}
+        <ProductCatalog portfolio="human" />
       </div>
     </section>
   );

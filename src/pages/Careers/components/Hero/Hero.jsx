@@ -5,10 +5,9 @@ import heroBg from './assets/hero-bg.webp';
 
 const Hero = () => {
   const stats = [
-    { value: '3000+', label: 'Global Employees' },
+    { value: '3300+', label: 'Global Employees' },
     { value: '15', label: 'Manufacturing Sites' },
     { value: '150+', label: 'Countries Served' },
-    { value: '10', label: 'USFDA Approved Units' },
   ];
 
   return (

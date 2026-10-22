@@ -6,8 +6,7 @@ const Stats = () => {
     { value: '16', label: 'Manufacturing Sites' },
     { value: '10', label: 'API Facilities' },
     { value: '6', label: 'FDF Facilities' },
-    { value: '85%+', label: 'Backward Integrated' },
-    { value: '3000+', label: 'Skilled Employees' },
+    { value: '3300+', label: 'Skilled Employees' },
   ];
 
   return (
@@ -21,37 +20,6 @@ const Stats = () => {
               <span className="stat-label manufacturing-stat-label">{stat.label}</span>
             </div>
           ))}
-        </div>
-
-        {/* Explore Our Facilities CTA Button */}
-        <div className="stats-cta-wrapper">
-          <button
-            type="button"
-            className="btn-explore-facilities"
-            onClick={() => {
-              const facilitiesEl = document.getElementById('facilities-section');
-              if (facilitiesEl) {
-                facilitiesEl.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-          >
-            <span>Explore Our Facilities</span>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="cta-arrow"
-            >
-              <line x1="5" y1="12" x2="19" y2="12" />
-              <polyline points="12 5 19 12 12 19" />
-            </svg>
-          </button>
         </div>
 
         {/* Description Paragraph */}

@@ -31,7 +31,7 @@ const defaultGlanceData = [
   },
   {
     id: 'skilled-employees',
-    title: '3,000+',
+    title: '3,300+',
     tag: 'Skilled Employees',
   },
   {
@@ -54,7 +54,8 @@ const defaultGlanceData = [
 // Helper to separate number and '+' sign (rendered in orange)
 const parseStatTitle = (title = '') => {
   let str = String(title).trim();
-  // Ensure thousands formatting with comma if missing (e.g. 3000 -> 3,000, 1000 -> 1,000)
+  // Ensure thousands formatting with comma if missing (e.g. 3300 -> 3,300, 1000 -> 1,000)
+  if (str.startsWith('3300')) str = str.replace('3300', '3,300');
   if (str.startsWith('3000')) str = str.replace('3000', '3,000');
   if (str.startsWith('1000')) str = str.replace('1000', '1,000');
 

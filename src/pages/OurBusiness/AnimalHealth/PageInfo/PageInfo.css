@@ -43,85 +43,115 @@
 .animal-stat-cards-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  gap: 20px;
   width: 100%;
-  align-items: center;
+  align-items: stretch;
 }
 
-/* Stat Card (Exact Specs) */
+/* Stat Card (Vertical card layout matching exact reference design) */
 .animal-stat-card {
   display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   width: 100%;
-  height: 116px;
-  padding: 16px;
-  align-items: center;
-  gap: 12px;
-  border-radius: 12px;
-  background: #FFF;
-  box-shadow: 0 0 4px 2px rgba(0, 0, 0, 0.10);
+  min-height: 168px;
+  padding: 22px 20px 20px;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
   box-sizing: border-box;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+  position: relative;
 }
 
 .animal-stat-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
-/* SVG Card Box (Exact Specs) */
-.animal-stat-svg-card {
+/* Top Row: Ribbon Badge (left) & Icon Box (right) */
+.animal-stat-card-header {
   display: flex;
-  width: 64.842px;
-  height: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+/* Ribbon Tag Badge */
+.animal-stat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 12px 3px 8px;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  border-radius: 4px 0 0 4px;
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 0 100%);
+  line-height: 1.2;
+}
+
+/* Top-Right Icon Box */
+.animal-stat-icon-wrapper {
+  display: flex;
+  width: 34px;
+  height: 34px;
   justify-content: center;
   align-items: center;
+  border-radius: 8px;
+  background: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.04);
   flex-shrink: 0;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #EEF4FF 0%, #EDFAF3 100%);
 }
 
-.animal-stat-text-box {
+.animal-stat-icon-wrapper svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+/* Card Body */
+.animal-stat-card-body {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: flex-start;
-  gap: 2px;
-  flex: 1;
-  min-width: 0;
+  gap: 8px;
+  width: 100%;
 }
 
-/* Stat Card Number (Exact Specs) */
+/* Number */
 .animal-stat-number {
-  color: #003D7A;
-  font-family: 'Inter', sans-serif;
-  font-size: 22.4px;
-  font-style: normal;
-  font-weight: 800;
-  line-height: 22.4px; /* 100% */
-  letter-spacing: -0.197px;
+  font-family: var(--font-primary, 'Plus Jakarta Sans', 'Inter', sans-serif);
+  font-size: clamp(28px, 2.2vw, 36px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
-/* Stat Card Tag (Exact Specs) */
+/* Tag */
 .animal-stat-tag {
-  color: #6A7282;
+  color: #1F2937;
   font-family: 'Inter', sans-serif;
-  font-size: 11.52px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 15.84px; /* 137.5% */
-  letter-spacing: 0.032px;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: pre-line;
 }
 
 /* Visit Alivira Button (Exact Specs) */
 .animal-alivira-btn {
   display: inline-flex;
   width: auto;
-  min-width: 138px;
-  height: 51px;
-  padding: 13px 28px;
+  min-width: 148px;
+  height: 52px;
+  padding: 10px 24px 10px 18px;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   white-space: nowrap;
   border-radius: 12px;
   background: #01589B;
@@ -134,13 +164,23 @@
   line-height: 24px; /* 150% */
   text-decoration: none;
   box-sizing: border-box;
-  box-shadow: 0 2px 6px rgba(1, 88, 155, 0.25);
-  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(1, 88, 155, 0.25);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .animal-alivira-btn:hover {
   background: #00467c;
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(1, 88, 155, 0.35);
+}
+
+.animal-alivira-btn-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
 }
 
 /* Bottom Category Cards Grid */

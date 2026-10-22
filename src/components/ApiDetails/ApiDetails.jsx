@@ -53,6 +53,45 @@ const API_PRODUCTS_DATA = {
         answer: 'Apixaban can be taken with or without food. Routine dietary restrictions regarding Vitamin K are not required.'
       }
     ]
+  },
+  albendazole: {
+    name: 'Albendazole',
+    type: 'API',
+    therapeuticCategory: 'Antihelmentic',
+    casNumber: '54965-21-8',
+    apiTechnology: 'Synthetic',
+    doseForm: 'Powder / Suspension / Tablets',
+    developmentStatus: 'Available',
+    regulatoryFilings: 'USVMF, USDMF, CEP, WHO-PQ, EDQM, ASMF',
+    mechanismOfAction:
+      'Albendazole causes degenerative alterations in the tegument and intestinal cells of the worm by binding to the colchicine-sensitive site of tubulin, thereby inhibiting its polymerization or assembly into microtubules. The loss of cytoplasmic microtubules leads to impaired uptake of glucose by the larval and adult stages of susceptible parasites, and depletes their glycogen reserves.',
+    indicationIntro: 'Albendazole is a broad-spectrum anthelmintic agent indicated for:',
+    indicationBullets: [
+      'Treatment of parenchymal neurocysticercosis due to active lesions caused by larval forms of pork tapeworm (Taenia solium).',
+      'Treatment of cystic hydatid disease of the liver, lung, and peritoneum, caused by the larval form of dog tapeworm (Echinococcus granulosus).',
+      'Veterinary management of gastrointestinal roundworms, lungworms, tapeworms, and adult liver flukes across livestock.'
+    ],
+    relatedApis: [
+      { name: 'Clorsulon', category: 'Antihelmentic', slug: 'clorsulon' },
+      { name: 'Closantel Sodium', category: 'Antihelmentic', slug: 'closantel-sodium' },
+      { name: 'Fenbendazole', category: 'Antihelmentic', slug: 'fenbendazole' },
+      { name: 'Triclabendazole', category: 'Antihelmentic', slug: 'triclabendazole' },
+      { name: 'Ivermectin', category: 'Antihelmentic', slug: 'ivermectin' }
+    ],
+    faqs: [
+      {
+        question: 'What regulatory filings are available for Albendazole API?',
+        answer: 'Albendazole API is supported with USVMF, USDMF, and CEP documentation with complete regulatory dossier packages.'
+      },
+      {
+        question: 'What is the physical appearance of Albendazole API?',
+        answer: 'Albendazole API is supplied as a white to faint yellowish crystalline powder with high chemical purity.'
+      },
+      {
+        question: 'What are the recommended storage conditions for Albendazole API?',
+        answer: 'Store in tightly closed containers protected from light and moisture at controlled room temperature (20°C to 25°C).'
+      }
+    ]
   }
 };
 
