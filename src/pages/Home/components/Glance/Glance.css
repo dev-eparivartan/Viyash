@@ -159,49 +159,63 @@
    - Elevation & smooth deep shadow
    ======================================================== */
 
+/* ========================================================
+   HOVER & HIGHLIGHTED STATE (Exact match to reference image)
+   - Solid Deep Navy Blue fill
+   - White number and tag text
+   - Vibrant Orange '+' symbol stays highlighted
+   - Elevation & smooth deep shadow
+   ======================================================== */
+
 .glance-hex-card:hover,
+.glance-hex-card:active,
 .glance-hex-card.highlighted {
-  transform: translateY(-6px);
-  filter: drop-shadow(0 14px 28px rgba(0, 61, 122, 0.26));
+  transform: translateY(-5px);
+  filter: drop-shadow(0 14px 28px rgba(0, 61, 122, 0.24));
   z-index: 10;
 }
 
 .glance-hex-card:hover .glance-hex-polygon,
+.glance-hex-card:active .glance-hex-polygon,
 .glance-hex-card.highlighted .glance-hex-polygon {
-  fill: #003D7A; /* Exact deep corporate navy blue from highlighted card in image */
+  fill: #003D7A;
   stroke: #003D7A;
   stroke-width: 2;
 }
 
 .glance-hex-card:hover .glance-hex-number,
+.glance-hex-card:active .glance-hex-number,
 .glance-hex-card.highlighted .glance-hex-number {
-  color: #FFFFFF; /* Pure white digits */
+  color: #FFFFFF;
 }
 
 .glance-hex-card:hover .glance-hex-plus,
+.glance-hex-card:active .glance-hex-plus,
 .glance-hex-card.highlighted .glance-hex-plus {
-  color: #FF7A00; /* Vibrant orange plus symbol stays sharp and clear */
+  color: #FF7A00;
 }
 
 .glance-hex-card:hover .glance-hex-tag,
+.glance-hex-card:active .glance-hex-tag,
 .glance-hex-card.highlighted .glance-hex-tag {
-  color: #FFFFFF; /* Pure white label text */
+  color: #FFFFFF;
 }
 
 /* ========================================================
    RESPONSIVE BREAKPOINTS
    ======================================================== */
 
-@media (max-width: 1040px) {
+/* Tablet & Mid-width (769px to 1040px): Fluid Honeycomb Tier */
+@media (max-width: 1040px) and (min-width: 769px) {
   .glance-section {
     padding: 64px 20px 80px;
-    --hex-w: 196px;
-    --hex-h: 226px;
-    --hex-gap: 10px;
-    --hex-row-margin: -48px;
-    --hex-num-size: 36px;
-    --hex-plus-size: 24px;
-    --hex-tag-size: 13px;
+    --hex-w: clamp(160px, 18.5vw, 205px);
+    --hex-h: calc(var(--hex-w) * 1.155);
+    --hex-gap: clamp(8px, 1vw, 11px);
+    --hex-row-margin: calc(var(--hex-h) * -0.21);
+    --hex-num-size: clamp(30px, 3.6vw, 38px);
+    --hex-plus-size: clamp(20px, 2.3vw, 25px);
+    --hex-tag-size: clamp(12px, 1.3vw, 13.5px);
   }
 
   .glance-header {
@@ -209,62 +223,107 @@
   }
 
   .glance-hex-tag {
-    max-width: 150px;
+    max-width: calc(var(--hex-w) * 0.76);
     margin-top: 8px;
   }
 }
 
-@media (max-width: 860px) {
+/* -------------------------------------------------------
+   Desktop-only / Mobile-only visibility toggles
+   ------------------------------------------------------- */
+.glance-desktop-only { display: flex; }
+.glance-mobile-only  { display: none; }
+
+/* -------------------------------------------------------
+   Mobile & Small Tablet (≤ 768px): True Honeycomb Style
+   2 hexes → 1 hex (offset) → 2 hexes → 1 hex → 2 hexes → 1 hex
+   ------------------------------------------------------- */
+@media (max-width: 768px) {
   .glance-section {
-    padding: 56px 16px 72px;
-    --hex-w: 160px;
-    --hex-h: 185px;
-    --hex-gap: 8px;
-    --hex-row-margin: -39px;
-    --hex-num-size: 28px;
-    --hex-plus-size: 19px;
-    --hex-tag-size: 11.5px;
+    padding: 48px 16px 64px;
+    /* Hex size: fits 2 side-by-side with gap, capped at 170px */
+    --hex-w: clamp(130px, 40vw, 170px);
+    --hex-h: calc(var(--hex-w) * 1.155);
+    --hex-gap: clamp(6px, 2vw, 12px);
+    /* Vertical overlap: ~25% of hex height gives honeycomb interlocking */
+    --hex-overlap: calc(var(--hex-h) * -0.25);
+    --hex-num-size: clamp(24px, 6.5vw, 32px);
+    --hex-plus-size: clamp(15px, 4vw, 21px);
+    --hex-tag-size: clamp(11px, 3vw, 13px);
   }
 
   .glance-header {
-    margin-bottom: 36px;
+    margin-bottom: 32px;
+  }
+
+  /* Hide desktop 3-tier honeycomb, show mobile version */
+  .glance-desktop-only { display: none; }
+  .glance-mobile-only  { display: block; }
+
+  /* Mobile honeycomb wrapper */
+  .glance-mobile-honeycomb {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  /* Each row in the mobile honeycomb */
+  .glance-mobile-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--hex-gap);
+    margin-top: var(--hex-overlap);
+    position: relative;
+    z-index: 1;
+  }
+
+  /* First row has no negative top margin */
+  .glance-mobile-row:first-child {
+    margin-top: 0;
+  }
+
+  /* Single hex row (the "offset" rows): visually centered between the 2-hex rows */
+  .glance-mobile-row-single {
+    /* No extra offset needed — centering handles the honeycomb position */
+    z-index: 2;
+  }
+
+  /* Hexagon card sizing on mobile */
+  .glance-hex-card {
+    width: var(--hex-w);
+    height: var(--hex-h);
+    flex-shrink: 0;
   }
 
   .glance-hex-tag {
-    max-width: 130px;
+    max-width: calc(var(--hex-w) * 0.76);
     margin-top: 6px;
+    line-height: 1.3;
   }
 }
 
-@media (max-width: 700px) {
+/* Very Small Phones (≤ 380px) */
+@media (max-width: 380px) {
   .glance-section {
-    padding: 48px 12px 64px;
-    --hex-w: 132px;
-    --hex-h: 153px;
-    --hex-gap: 6px;
-    --hex-row-margin: -32px;
-    --hex-num-size: 23px;
-    --hex-plus-size: 15px;
-    --hex-tag-size: 10px;
+    padding: 36px 10px 50px;
+    --hex-w: 128px;
+    --hex-h: 148px;
+    --hex-gap: 5px;
+    --hex-overlap: calc(var(--hex-h) * -0.23);
+    --hex-num-size: 22px;
+    --hex-plus-size: 14px;
+    --hex-tag-size: 10.5px;
+  }
+
+  .glance-header {
+    margin-bottom: 24px;
   }
 
   .glance-hex-tag {
-    max-width: 105px;
+    max-width: 94px;
     margin-top: 4px;
     line-height: 1.25;
-  }
-}
-
-@media (max-width: 580px) {
-  .glance-honeycomb-wrapper {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    padding: 8px 16px 20px;
-    justify-content: flex-start;
-  }
-
-  .glance-honeycomb {
-    min-width: 550px;
-    margin: 0 auto;
   }
 }

@@ -62,18 +62,13 @@ const Impact = () => {
         {/* Green Card: CSR Investment Banner */}
         <div className="csr-investment-banner">
           <div className="csr-investment-left">
-            <h3 className="csr-investment-title">CSR Investment FY 2024–25</h3>
+            <h3 className="csr-investment-title">CSR Investment</h3>
             <p className="csr-investment-tagline">
               Statutory 2% mandate + voluntary contributions across focus areas
             </p>
           </div>
 
           <div className="csr-investment-metrics">
-            <div className="csr-metric-item">
-              <span className="csr-metric-value">₹12 Cr</span>
-              <span className="csr-metric-label">CSR Spend FY25</span>
-            </div>
-
             <div className="csr-metric-item">
               <span className="csr-metric-value">4</span>
               <span className="csr-metric-label">Focus Areas</span>

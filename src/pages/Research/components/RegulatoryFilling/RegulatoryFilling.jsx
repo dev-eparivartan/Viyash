@@ -95,7 +95,6 @@ const RegulatoryFilling = () => {
     { name: 'Oral Suspension', category: 'oral', isCategory: false, spain: 'blue', turkey: 'blue', brazil: 'blue', indiaAH: 'blue', indiaHH: 'orange' },
     { name: 'Water Soluble Powder', category: 'oral', isCategory: false, spain: 'blue', turkey: null, brazil: 'blue', indiaAH: 'blue', indiaHH: 'orange' },
     { name: 'Drug Premix', category: 'oral', isCategory: false, spain: 'blue', turkey: null, brazil: null, indiaAH: null, indiaHH: null },
-    { name: 'Injectable', category: 'injectable', isCategory: true, spain: null, turkey: null, brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Inj. Solution', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Inj. Suspension', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
     { name: 'Pre-Filled Syringes', category: 'injectable', isCategory: false, spain: null, turkey: 'blue', brazil: null, indiaAH: 'blue', indiaHH: null },
@@ -409,35 +408,6 @@ const RegulatoryFilling = () => {
                   <span className="regulatory-pill-code">{filing.type}</span>
                 </div>
               ))}
-            </div>
-
-            {/* Detailed Table */}
-            <div className="regulatory-table-scroll">
-              <table className="regulatory-table">
-                <thead>
-                  <tr>
-                    <th className="col-type">Filing type</th>
-                    <th className="col-desc">Description / Jurisdiction</th>
-                    <th className="col-count">Count</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {filingsTableData.map((row, idx) => (
-                    <tr key={idx}>
-                      <td className="cell-type">
-                        <span className="filing-type-chip">{row.type}</span>
-                      </td>
-                      <td className="cell-desc">
-                        <span className="filing-full-desc">{row.desc}</span>
-                        <span className="filing-region-tag">{row.region}</span>
-                      </td>
-                      <td className="cell-count">
-                        <span className="filing-count-badge">{row.count}</span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
             </div>
           </div>
         </div>

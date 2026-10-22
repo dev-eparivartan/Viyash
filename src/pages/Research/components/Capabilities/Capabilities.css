@@ -1,8 +1,8 @@
-/* Research Capabilities Component Styles */
+/* API R&D Capabilities - Bento Grid (Frame 682 Exact Design System) */
 
 .rd-capabilities-section {
   width: 100%;
-  padding: 64px 20px;
+  padding: 64px 20px 84px;
   background: #FFFFFF;
   box-sizing: border-box;
   display: flex;
@@ -11,258 +11,516 @@
 
 .rd-capabilities-container {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1240px;
   display: flex;
   flex-direction: column;
   align-items: center;
   box-sizing: border-box;
+  gap: 32px;
+}
+
+/* =========================================
+   Top Bento Grid (3 Columns)
+========================================= */
+.api-bento-top {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 0.95fr;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+/* Common Card Base */
+.api-bento-card {
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.api-bento-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(1, 74, 129, 0.15);
 }
 
 /* -----------------------------------------
-   Infrastructure Stats Cards Grid
+   Left Card: 30+ APIs (Navy/Blue #014E84)
 ----------------------------------------- */
-.rd-infra-stats-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
-  width: 100%;
-  max-width: 1240px;
-  margin-top: 36px;
-  box-sizing: border-box;
+.api-card-apis {
+  background: #014E84;
+  color: #FFFFFF;
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 430px;
 }
 
-/* Individual Stat Card - Matches Engine Stat Cards Aesthetic */
-.rd-infra-stat-card {
+.api-card-apis .api-bento-number {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 18px;
+}
+
+.api-card-apis .api-bento-title {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 6px 0;
+}
+
+.api-card-apis .api-bento-subtitle {
+  color: rgba(255, 255, 255, 0.78);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.api-bento-card-content {
+  position: relative;
+  z-index: 2;
+  max-width: 90%;
+}
+
+/* Chemical Synthesis Apparatus Image Wrapper & Image */
+.api-flask-wrap {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 220px;
+  height: 280px;
+  pointer-events: none;
+  z-index: 1;
   display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 20px 18px;
-  border-radius: 14px;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.api-flask-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right bottom;
+  border-top-left-radius: 20px;
+  mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+  -webkit-mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+}
+
+/* -----------------------------------------
+   Middle Column (3 Stacked White Cards)
+----------------------------------------- */
+.api-bento-middle-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.api-card-white {
+  flex: 1;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-  box-sizing: border-box;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-}
-
-.rd-infra-stat-card:hover {
-  transform: translateY(-2px);
-  border-color: #CBD5E1;
-  box-shadow: 0 8px 20px rgba(0, 61, 122, 0.08);
-}
-
-/* Icon Box */
-.rd-infra-stat-icon-box {
-  display: flex;
-  width: 44px;
-  height: 44px;
-  justify-content: center;
-  align-items: center;
-  border-radius: 12px;
-  flex-shrink: 0;
-}
-
-/* Card Content Layout */
-.rd-infra-stat-content {
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  padding: 20px 28px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 2px;
-  flex: 1;
-  min-width: 0;
+  text-align: left;
 }
 
-/* Card Value */
-.rd-infra-stat-value {
-  font-family: 'Inter', sans-serif !important;
-  font-size: 24px !important;
-  font-style: normal !important;
-  font-weight: 700 !important;
-  line-height: 1.15 !important;
-  letter-spacing: -0.02em;
-  margin: 0 !important;
-}
-
-/* Card Title */
-.rd-infra-stat-title {
-  align-self: stretch;
-  color: #1E293B;
-  font-family: 'Inter', sans-serif;
-  font-size: 14px;
-  font-style: normal;
-  font-weight: 600;
-  line-height: 18px;
-  margin: 0;
-}
-
-/* -----------------------------------------
-   6 Technical Capabilities Cards Grid
-   (Reference Image UI Specs)
------------------------------------------ */
-/* Capabilities Subheading above cards - Exact match with scale-subheading */
-.capabilities-subheading {
-  color: #101828;
-  text-align: center;
-  font-family: 'Inter', sans-serif;
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: normal;
-  margin: 56px 0 32px;
-}
-
-.technical-capabilities-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  width: 100%;
-  max-width: 1240px;
-  margin-top: 36px;
-  box-sizing: border-box;
-}
-
-/* Technical Capability Card with Icon */
-.tech-cap-card {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-radius: 16px;
-  padding: 18px 22px;
-  min-height: 84px;
-  box-sizing: border-box;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-}
-
-.tech-cap-card:hover {
-  transform: translateY(-2px);
+.api-card-white:hover {
   border-color: #CBD5E1;
   box-shadow: 0 10px 24px rgba(0, 61, 122, 0.08);
 }
 
-.tech-cap-icon-box {
-  display: flex;
-  width: 44px;
-  height: 44px;
-  justify-content: center;
-  align-items: center;
-  border-radius: 12px;
-  flex-shrink: 0;
+.api-num-navy {
+  color: #003D7A;
+  font-family: 'Inter', sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
 }
 
-.tech-cap-content {
-  display: flex;
-  align-items: center;
-  flex: 1;
+.api-num-sky {
+  color: #0284C7;
+  font-family: 'Inter', sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
 }
 
-/* Card Heading Title */
-.tech-cap-title {
-  margin: 0;
+.api-num-cyan {
+  color: #0891B2;
+  font-family: 'Inter', sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.api-title-dark {
   color: #0F172A;
   font-family: 'Inter', sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.4;
-  text-align: left;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
 }
 
 /* -----------------------------------------
-   Responsive Media Queries
+   Right Card: Scientists (Deep Navy #012849)
 ----------------------------------------- */
-@media (max-width: 1100px) {
-  .rd-infra-stats-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
+.api-card-scientists {
+  background: #012849;
+  color: #FFFFFF;
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 430px;
+}
+
+.api-card-scientists .api-bento-number {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 18px;
+}
+
+.api-card-scientists .api-bento-title {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 6px 0;
+}
+
+.api-card-scientists .api-bento-subtitle {
+  color: rgba(255, 255, 255, 0.78);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Chemist Image Wrapper & Image */
+.api-chemist-wrap {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 220px;
+  height: 295px;
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.api-chemist-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  border-top-left-radius: 20px;
+  mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
+  -webkit-mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
+}
+
+/* =========================================
+   Bottom Bento Grid (6 Pastel Colored Cards)
+========================================= */
+.api-bento-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.api-bento-row {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+/* Row 1 Proportions (42% / 25% / 33%) */
+.api-pill-card-1 {
+  flex: 42;
+}
+
+.api-pill-card-2 {
+  flex: 25;
+}
+
+.api-pill-card-3 {
+  flex: 33;
+}
+
+/* Row 2 Proportions (25% / 33% / 42%) */
+.api-pill-card-4 {
+  flex: 25;
+}
+
+.api-pill-card-5 {
+  flex: 33;
+}
+
+.api-pill-card-6 {
+  flex: 42;
+}
+
+/* Individual Pastel Card */
+.api-bento-pill-card {
+  border-radius: 20px;
+  padding: 24px 26px;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.api-bento-pill-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.api-pill-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: auto;
+}
+
+.api-pill-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+  margin-top: 24px;
+}
+
+/* =========================================
+   Responsive Breakpoints
+========================================= */
+/* =========================================
+   Responsive Breakpoints
+========================================= */
+@media (max-width: 1024px) {
+  .api-bento-top {
+    grid-template-columns: 1fr 1fr;
   }
 
-  .technical-capabilities-grid {
+  .api-card-scientists {
+    grid-column: span 2;
+    min-height: 320px;
+  }
+
+  /* Transform bottom rows into a responsive 2-column grid on tablet */
+  .api-bento-bottom {
+    display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    margin-top: 40px;
+    gap: 14px;
+    width: 100%;
   }
 
-  .tech-cap-card {
+  .api-bento-row {
+    display: contents;
+  }
+
+  .api-bento-pill-card {
+    min-height: 120px;
     padding: 20px 22px;
+    width: 100%;
+    box-sizing: border-box;
   }
 
-  .tech-cap-title {
-    font-size: 15.5px;
+  .api-pill-card-1,
+  .api-pill-card-2,
+  .api-pill-card-3,
+  .api-pill-card-4,
+  .api-pill-card-5,
+  .api-pill-card-6 {
+    flex: unset;
+    width: 100%;
   }
 }
 
 @media (max-width: 768px) {
   .rd-capabilities-section {
-    padding: 44px 16px;
+    padding: 44px 16px 56px;
   }
 
-  .rd-infra-stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-top: 28px;
-  }
-
-  .rd-infra-stat-card:nth-child(5) {
-    grid-column: span 2;
-  }
-
-  .rd-infra-stat-card {
-    padding: 16px 14px;
-    gap: 12px;
-  }
-
-  .rd-infra-stat-icon-box {
-    width: 40px;
-    height: 40px;
-  }
-
-  .rd-infra-stat-value {
-    font-size: 22px !important;
-  }
-
-  .rd-infra-stat-title {
-    font-size: 13px;
-    line-height: 16px;
-  }
-
-  .technical-capabilities-grid {
+  .api-bento-top {
     grid-template-columns: 1fr;
     gap: 14px;
-    margin-top: 28px;
   }
 
-  .tech-cap-card {
-    padding: 16px 18px;
-    border-radius: 14px;
-    min-height: 72px;
-    gap: 14px;
+  .api-card-scientists {
+    grid-column: span 1;
+    min-height: 290px;
+    padding: 24px 20px;
   }
 
-  .tech-cap-icon-box {
-    width: 40px;
-    height: 40px;
+  .api-card-apis {
+    min-height: 290px;
+    padding: 24px 20px;
   }
 
-  .tech-cap-title {
-    font-size: 14.5px;
+  .api-bento-card-content {
+    max-width: 70%;
+  }
+
+  .api-flask-wrap {
+    width: 150px;
+    height: 190px;
+  }
+
+  .api-chemist-wrap {
+    width: 150px;
+    height: 200px;
+  }
+
+  .api-card-apis .api-bento-number,
+  .api-card-scientists .api-bento-number {
+    font-size: 52px;
+    margin-bottom: 10px;
+  }
+
+  .api-num-navy,
+  .api-num-sky,
+  .api-num-cyan {
+    font-size: 42px;
+    margin-bottom: 6px;
+  }
+
+  .api-card-white {
+    padding: 16px 20px;
+    min-height: 95px;
+    border-radius: 16px;
+  }
+
+  .api-bento-title,
+  .api-title-dark {
+    font-size: 17px;
+  }
+
+  .api-bento-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 100%;
+  }
+
+  .api-bento-row {
+    display: contents;
+  }
+
+  .api-bento-pill-card {
+    min-height: 110px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    width: 100%;
+  }
+
+  .api-pill-title {
+    font-size: 15px;
+    margin-top: 14px;
   }
 }
 
-@media (max-width: 540px) {
-  .rd-infra-stats-grid {
+@media (max-width: 600px) {
+  .rd-capabilities-section {
+    padding: 36px 12px 48px;
+  }
+
+  .api-bento-bottom {
     grid-template-columns: 1fr;
     gap: 10px;
-  }
-
-  .rd-infra-stat-card:nth-child(5) {
-    grid-column: span 1;
-  }
-
-  .rd-infra-stat-card {
     width: 100%;
-    padding: 14px 14px;
+  }
+
+  .api-card-apis,
+  .api-card-scientists {
+    min-height: 260px;
+    padding: 20px 16px;
+  }
+
+  .api-bento-card-content {
+    max-width: 68%;
+  }
+
+  .api-flask-wrap {
+    width: 130px;
+    height: 170px;
+  }
+
+  .api-chemist-wrap {
+    width: 130px;
+    height: 180px;
+  }
+
+  .api-card-apis .api-bento-number,
+  .api-card-scientists .api-bento-number {
+    font-size: 44px;
+    margin-bottom: 8px;
+  }
+
+  .api-num-navy,
+  .api-num-sky,
+  .api-num-cyan {
+    font-size: 36px;
+    margin-bottom: 4px;
+  }
+
+  .api-card-white {
+    padding: 14px 16px;
+    min-height: 85px;
+    border-radius: 14px;
+  }
+
+  .api-bento-title,
+  .api-title-dark {
+    font-size: 15.5px;
+  }
+
+  .api-bento-pill-card {
+    padding: 16px 18px;
+    min-height: 90px;
+    border-radius: 14px;
+    width: 100%;
+  }
+
+  .api-pill-title {
+    font-size: 14.5px;
+    margin-top: 12px;
   }
 }

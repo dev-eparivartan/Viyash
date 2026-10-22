@@ -26,13 +26,16 @@ const Engine = () => {
   const rdStatCardsData = [
     {
       id: 1,
+      badge: 'CENTRES',
       value: '5',
       title: 'R&D Centres',
       tag: '1 API + 4 Formulation',
-      color: '#003D7A',
-      iconBg: '#EEF4FF',
+      color: '#0070E0',
+      badgeBg: '#0070E0',
+      cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #EFF6FF 100%)',
+      borderColor: '#DBEAFE',
       icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#003D7A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="19" viewBox="0 0 24 24" fill="none" stroke="#0070E0" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M10 2v7.31L4.69 18.5A2 2 0 0 0 6.41 21h11.18a2 2 0 0 0 1.72-2.5L14 9.31V2"/>
           <line x1="8.5" y1="2" x2="15.5" y2="2"/>
           <line x1="14" y1="9" x2="10" y2="9"/>
@@ -41,13 +44,16 @@ const Engine = () => {
     },
     {
       id: 2,
+      badge: 'SCIENTISTS',
       value: '335+',
       title: 'Scientists',
       tag: 'Multi-disciplinary scientific team',
-      color: '#259AD0',
-      iconBg: '#E0F2FE',
+      color: '#9333EA',
+      badgeBg: '#9333EA',
+      cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #FAF5FF 100%)',
+      borderColor: '#EDE9FE',
       icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#259AD0" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9333EA" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
           <circle cx="9" cy="7" r="4"/>
           <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
@@ -57,13 +63,16 @@ const Engine = () => {
     },
     {
       id: 3,
+      badge: 'PATENTS',
       value: '190+',
       title: 'Patents filed',
       tag: 'Global patent applications',
-      color: '#0891B2',
-      iconBg: '#E0F7FA',
+      color: '#0284C7',
+      badgeBg: '#0284C7',
+      cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDFA 100%)',
+      borderColor: '#CCFBF1',
       icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0891B2" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="19" viewBox="0 0 24 24" fill="none" stroke="#0284C7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
           <polyline points="14 2 14 8 20 8"/>
           <line x1="16" y1="13" x2="8" y2="13"/>
@@ -73,13 +82,16 @@ const Engine = () => {
     },
     {
       id: 4,
+      badge: 'PORTFOLIO',
       value: '60+',
       title: 'Patents granted',
       tag: 'Active IP portfolio',
-      color: '#F8931D',
-      iconBg: '#FFF7ED',
+      color: '#16A34A',
+      badgeBg: '#16A34A',
+      cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDF4 100%)',
+      borderColor: '#DCFCE7',
       icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F8931D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="8" r="7"/>
           <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
         </svg>
@@ -111,19 +123,53 @@ const Engine = () => {
           }
         />
 
-        {/* 4 Stat Cards Grid (Reference Image UI) */}
+        {/* 4 Stat Cards Grid (Matching Reference UI) */}
         <div className="engine-stat-cards-grid">
           {rdStatCardsData.map((card) => (
-            <div key={card.id} className="engine-stat-card">
-              <div className="engine-stat-icon-box" style={{ background: card.iconBg }}>
-                {card.icon}
+            <div
+              key={card.id}
+              className={`engine-stat-card engine-stat-card--${card.badge.toLowerCase()}`}
+              style={{
+                background: card.cardBg,
+                borderColor: card.borderColor,
+              }}
+            >
+              {/* Top Row: Ribbon Badge (left) & Icon Box (right) */}
+              <div className="engine-stat-card-header">
+                <span
+                  className="engine-stat-card-badge"
+                  style={{ backgroundColor: card.badgeBg }}
+                >
+                  {card.badge}
+                </span>
+                <div
+                  className="engine-stat-card-svg-box"
+                  style={{ color: card.color }}
+                  aria-hidden="true"
+                >
+                  {card.icon}
+                </div>
               </div>
-              <div className="engine-stat-content">
-                <div className="engine-stat-value" style={{ color: card.color }}>
+
+              {/* Card Body: Number, Title, Bullet Tag */}
+              <div className="engine-stat-card-body">
+                <div
+                  className="engine-stat-card-value"
+                  style={{ color: card.color }}
+                >
                   {card.value}
                 </div>
-                <div className="engine-stat-title">{card.title}</div>
-                <div className="engine-stat-tag">{card.tag}</div>
+                <h4 className="engine-stat-card-title">{card.title}</h4>
+                {card.tag && (
+                  <div className="engine-stat-card-tag-row">
+                    <span className="engine-stat-card-bullet" style={{ color: card.color }} aria-hidden="true">
+                      <svg width="6" height="7" viewBox="0 0 6 7" fill="currentColor">
+                        <path d="M0.5 0.5L5.5 3.5L0.5 6.5V0.5Z" />
+                      </svg>
+                    </span>
+                    <span className="engine-stat-card-tag-text">{card.tag}</span>
+                  </div>
+                )}
               </div>
             </div>
           ))}

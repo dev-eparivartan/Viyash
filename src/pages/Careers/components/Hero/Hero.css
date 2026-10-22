@@ -285,17 +285,27 @@
 
 @media (max-width: 576px) {
   .careers-hero-stats-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .careers-stat-col {
-    border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
-    padding: 12px 16px;
+    border-right: 1px solid rgba(255, 255, 255, 0.10);
+    border-bottom: none;
+    padding: 10px 6px;
   }
 
   .careers-stat-col:last-child {
-    border-bottom: none;
+    border-right: none;
+  }
+
+  .careers-stat-value {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .careers-stat-tag {
+    font-size: 11px;
+    line-height: 14px;
   }
 }
 
