@@ -102,28 +102,18 @@ const HexCard = ({ card }) => {
 };
 
 const Glance = ({ cards = defaultGlanceData, title = 'Viyash at a glance' }) => {
-  // Desktop: Split 9 cards into 3 honeycomb tiers: 2 on top, 3 in middle, 4 on bottom
+  // Split 9 cards into 3 honeycomb tiers: 2 on top, 3 in middle, 4 on bottom
   const row1 = cards.slice(0, 2);
   const row2 = cards.slice(2, 5);
   const row3 = cards.slice(5, 9);
-
-  // Mobile: Split 9 cards into alternating 2-1-2-1-2-1 rows for true honeycomb
-  const mobileRows = [
-    { cards: cards.slice(0, 2), offset: false },  // 2 hexes
-    { cards: cards.slice(2, 3), offset: true },   // 1 hex (centered between the 2 above)
-    { cards: cards.slice(3, 5), offset: false },  // 2 hexes
-    { cards: cards.slice(5, 6), offset: true },   // 1 hex
-    { cards: cards.slice(6, 8), offset: false },  // 2 hexes
-    { cards: cards.slice(8, 9), offset: true },   // 1 hex
-  ];
 
   return (
     <section className="glance-section" aria-label="Viyash at a glance">
       {/* Reusable Section Heading */}
       {title && <SecHeading title={title} className="glance-header" />}
 
-      {/* Desktop Honeycomb Grid Container */}
-      <div className="glance-honeycomb-wrapper glance-desktop-only">
+      {/* Honeycomb Grid Container (2 - 3 - 4 tiers) */}
+      <div className="glance-honeycomb-wrapper">
         <div className="glance-honeycomb">
           {/* Row 1: 2 Hexagons */}
           <div className="glance-hex-row glance-hex-row-1">
@@ -146,20 +136,6 @@ const Glance = ({ cards = defaultGlanceData, title = 'Viyash at a glance' }) => 
             ))}
           </div>
         </div>
-      </div>
-
-      {/* Mobile Honeycomb — True 2-1-2-1-2-1 interlocking pattern */}
-      <div className="glance-mobile-honeycomb glance-mobile-only">
-        {mobileRows.map((row, rowIdx) => (
-          <div
-            key={rowIdx}
-            className={`glance-mobile-row${row.offset ? ' glance-mobile-row-single' : ''}`}
-          >
-            {row.cards.map((card) => (
-              <HexCard key={card.id} card={card} />
-            ))}
-          </div>
-        ))}
       </div>
     </section>
   );

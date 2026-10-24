@@ -107,13 +107,12 @@
 }
 
 .api-flask-img {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
+  max-width: 100%;
+  object-fit: contain;
   object-position: right bottom;
-  border-top-left-radius: 20px;
-  mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
-  -webkit-mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
 }
 
 /* -----------------------------------------
@@ -240,13 +239,12 @@
 }
 
 .api-chemist-img {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
-  object-position: center bottom;
-  border-top-left-radius: 20px;
-  mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
-  -webkit-mask-image: radial-gradient(circle at bottom right, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
+  max-width: 100%;
+  object-fit: contain;
+  object-position: right bottom;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.25));
 }
 
 /* =========================================

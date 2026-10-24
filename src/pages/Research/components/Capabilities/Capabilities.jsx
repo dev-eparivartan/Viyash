@@ -1,8 +1,8 @@
 import React from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Capabilities.css';
-import apiFlaskImg from './assets/api_flask.jpg';
-import apiChemistImg from './assets/api_chemist.jpg';
+import apiFlaskImg from './assets/api_flask.png';
+import apiChemistImg from './assets/api_chemist.png';
 
 const Capabilities = () => {
   const technicalCards = [

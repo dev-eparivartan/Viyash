@@ -25,13 +25,20 @@
   justify-content: center;
 }
 
+.search-sec-heading-wrapper .sec-heading-desc {
+  margin-top: 0;
+}
+
 .search-top-paragraph {
+  display: block;
   margin: 0 0 16px 0;
   color: #4A5565;
   font-family: 'Inter', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
+  font-style: normal;
   font-weight: 400;
-  line-height: 26px;
+  line-height: 28px;
+  letter-spacing: -0.449px;
 }
 
 .search-top-paragraph:last-child {
@@ -207,6 +214,11 @@
 
 /* Mobile Responsiveness */
 @media (max-width: 991px) {
+  .search-top-paragraph {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
   .human-health-stat-card {
     width: 100%;
     padding: 24px;
@@ -228,6 +240,11 @@
 @media (max-width: 576px) {
   .human-health-search-section {
     padding: 40px 16px;
+  }
+
+  .search-top-paragraph {
+    font-size: 16px;
+    line-height: 24px;
   }
 
   .human-health-stat-grid {

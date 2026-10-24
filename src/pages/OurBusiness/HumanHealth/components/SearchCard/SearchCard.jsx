@@ -108,12 +108,12 @@ const SearchCard = () => {
             maxWidth={1000}
             desc={
               <>
-                <p className="search-top-paragraph">
+                <span className="search-top-paragraph">
                   Viyash manufacture finished formulations across multiple therapy areas and dosage forms.
-                </p>
-                <p className="search-top-paragraph">
+                </span>
+                <span className="search-top-paragraph">
                   Our state-of-the-art formulations facility in the US enables us to work closely with innovators on new product development and to manufacture products faster and closer to the market.
-                </p>
+                </span>
               </>
             }
           />

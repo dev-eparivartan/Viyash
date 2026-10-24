@@ -2,7 +2,7 @@
 
 .business-section {
   width: 100%;
-  padding: 80px 24px 48px;
+  padding: 24px 24px 48px;
   background: #FFF;
   display: flex;
   flex-direction: column;
@@ -233,7 +233,7 @@
   }
 
   .business-section {
-    padding: 60px 20px 72px;
+    padding: 24px 20px 72px;
   }
 
   .business-header {
