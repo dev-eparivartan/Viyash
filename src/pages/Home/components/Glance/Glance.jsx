@@ -26,7 +26,7 @@ const defaultGlanceData = [
   },
   {
     id: 'rd-scientists',
-    title: '355+',
+    title: '225+',
     tag: 'R&D Scientists',
   },
   {

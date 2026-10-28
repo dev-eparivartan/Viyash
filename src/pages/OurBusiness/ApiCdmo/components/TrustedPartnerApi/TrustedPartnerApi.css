@@ -129,6 +129,34 @@
   align-items: flex-start;
 }
 
+/* Sub-metric inside card (e.g. 30+ APIs under development) */
+.stat-card:has(.stat-card-submetric) .stat-card-title {
+  min-height: auto;
+}
+
+.stat-card-submetric {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 3px;
+  margin-bottom: 2px;
+}
+
+.stat-card-submetric-val {
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.stat-card-submetric-lbl {
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
 /* Tag Row with Caret Bullet */
 .stat-card-tag-row {
   display: flex;

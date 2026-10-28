@@ -7,6 +7,10 @@ const statCardsData = [
     id: 1,
     value: '110+',
     title: 'Commercial APIs',
+    subMetric: {
+      value: '30+',
+      label: 'APIs under development',
+    },
     tag: 'Presence in 150+ Countries',
     color: '#0070E0',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #EFF6FF 100%)',
@@ -124,9 +128,19 @@ const TrustedPartnerApi = () => {
                 </div>
               </div>
 
-              {/* Card Body: Title, Bullet Tag */}
+              {/* Card Body: Title, Optional Sub-metric, Bullet Tag */}
               <div className="stat-card-body">
                 <h4 className="stat-card-title">{card.title}</h4>
+                {card.subMetric && (
+                  <div className="stat-card-submetric">
+                    <span className="stat-card-submetric-val" style={{ color: card.color }}>
+                      {card.subMetric.value}
+                    </span>
+                    <span className="stat-card-submetric-lbl">
+                      {card.subMetric.label}
+                    </span>
+                  </div>
+                )}
                 {card.tag && (
                   <div className="stat-card-tag-row">
                     <span className="stat-card-bullet" style={{ color: card.color }} aria-hidden="true">
