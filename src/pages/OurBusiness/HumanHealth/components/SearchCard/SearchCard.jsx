@@ -1,6 +1,6 @@
 import React from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
-import pdfHuman from './assets/Viyash_Human_API_Portfolio.pdf';
+import pdfHumanFormulations from './assets/Viyash_Human_Health_Formulations.pdf';
 import './SearchCard.css';
 
 const SearchCard = () => {
@@ -162,11 +162,11 @@ const SearchCard = () => {
         <div className="human-health-btn-wrapper">
           <div className="human-health-btn-container">
             <a
-              href={pdfHuman}
+              href={pdfHumanFormulations}
               target="_blank"
               rel="noopener noreferrer"
               className="human-health-action-btn"
-              title="Open Human Health Portfolio PDF"
+              title="Open Human Health Formulations Portfolio PDF"
             >
               <span className="human-health-btn-icon">
                 <svg

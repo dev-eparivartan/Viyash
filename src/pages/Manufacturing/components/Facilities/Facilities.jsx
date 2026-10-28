@@ -3,15 +3,17 @@ import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Facilities.css';
 
 // Unit 1
-import u1Img1 from './assets/Unit-1/ViyashScientificUnit1Img1.adf437e5f105e6540955.webp';
-import u1Img2 from './assets/Unit-1/ViyashScientificUnit1Img2.153de726108b930a2920.webp';
+import u1Img1 from './assets/Unit-1/u1-5-production-plant.webp';
+import u1Img2 from './assets/Unit-1/u1-4-production-building-elevation.webp';
+import u1Img3 from './assets/Unit-1/u1-2-entrance.webp';
+import u1Img4 from './assets/Unit-1/u1-3-manufacturing-area.webp';
+import u1Img5 from './assets/Unit-1/u1-1-clean-room.webp';
 
 // Unit 2
-import u2Img1 from './assets/unit-2/ViyashScientificUnit2Img1.1026e28f2baad683c31e.webp';
-import u2Img2 from './assets/unit-2/ViyashScientificUnit2Img2.557d14ed03ccdb2aa34c.webp';
-import u2Img3 from './assets/unit-2/ViyashScientificUnit2Img3.995d8d8622fabbc8c60b.webp';
-import u2Img4 from './assets/unit-2/ViyashScientificUnit2Img4.df8f650fd31a30b09e1a.webp';
-import u2Img5 from './assets/unit-2/ViyashScientificUnit2Img5.f1ed2302a737be425e4b.webp';
+import u2Img1 from './assets/Unit-2/u2-1-viyash-vizag-16th-sep-012.webp';
+import u2Img2 from './assets/Unit-2/u2-2-viyash-vizag-16th-sep-037.webp';
+import u2Img3 from './assets/Unit-2/u2-3-viyash-vizag-16th-sep-239.webp';
+import u2Img4 from './assets/Unit-2/u2-4-viyash-vizag-16th-sep-441.webp';
 
 // Unit 3
 import u3Img1 from './assets/unit-3/ViyashScientificUnit3Img1.d1b8756a7dc055245d2b.webp';
@@ -19,19 +21,15 @@ import u3Img2 from './assets/unit-3/ViyashScientificUnit3Img2.1946760f346c643b29
 import u3Img3 from './assets/unit-3/ViyashScientificUnit3Img3.d2399e9a5ec8834f12fc.webp';
 
 // Unit 4
-import u4Img1 from './assets/unit-4/ViyashScientificUnit4Img1.b6c25dbf1865e9e944f0.webp';
-import u4Img2 from './assets/unit-4/ViyashScientificUnit4Img2.2577156fcdfa2dd5bbfd.webp';
-import u4Img3 from './assets/unit-4/ViyashScientificUnit4Img3.9a1855ee3f71cfe6e1fa.webp';
-import u4Img4 from './assets/unit-4/ViyashScientificUnit4Img4.9f119572cc84ddcd4afd.webp';
-import u4Img5 from './assets/unit-4/ViyashScientificUnit4Img5.ac2688ca2155734d4330.webp';
+import u4Img1 from './assets/Unit-4/u4-1-symed-viyash-10th-029.webp';
+import u4Img2 from './assets/Unit-4/u4-2-symed-viyash-10th-056.webp';
+import u4Img3 from './assets/Unit-4/u4-3-symed-viyash-10th-140.webp';
+import u4Img4 from './assets/Unit-4/u4-4-symed-viyash-10th-203.webp';
 
 // Unit 5
-import u5Img1 from './assets/unit-5/ViyashScientificUnit5Img1.71ca1ee0f25e46b8b4bb.webp';
-import u5Img2 from './assets/unit-5/ViyashScientificUnit5Img2.6a19b1ff98b006e0c1cb.webp';
-import u5Img3 from './assets/unit-5/ViyashScientificUnit5Img3.99b6bb7a57c3520ed724.webp';
-import u5Img4 from './assets/unit-5/ViyashScientificUnit5Img4.003828463294781ca4aa.webp';
-import u5Img5 from './assets/unit-5/ViyashScientificUnit5Img5.2e65d9b540aff9784b7f.webp';
-import u5Img6 from './assets/unit-5/ViyashScientificUnit5Img6.ff166aa5faf6030d77ff.webp';
+import u5Img1 from './assets/Unit-5/u5-1-symed-viyash-11h-023.webp';
+import u5Img2 from './assets/Unit-5/u5-2-symed-viyash-11h-286.webp';
+import u5Img3 from './assets/Unit-5/u5-3-symed-viyash-11h-347.webp';
 
 // Unit 6
 import u6Img1 from './assets/unit-6/ViyashScientificUnit6Img1.bc590ff22ee1c753adca.webp';
@@ -55,6 +53,26 @@ import u10Img1 from './assets/unit-10/AliviraVizagImg.fe8cd47c0ad37facb147.webp'
 // Unit 11 (Alivira Ambernath)
 import u11Img1 from './assets/unit-11/AliviraAmbernathImg.93379480409f0ccc8f1e.webp';
 
+// Formulation Facilities Images
+// Spain (Alivira Karizoo)
+import spainImg1 from './assets/alivira-spain/alivira-spain-image-1.webp';
+
+// Brazil (Alivira Saúde Animal)
+import brazilImg1 from './assets/alivira-brazil/alivira-brazil-image-1.webp';
+import brazilImg2 from './assets/alivira-brazil/alivira-brazil-image-2.webp';
+import brazilImg3 from './assets/alivira-brazil/alivira-brazil-image-3.webp';
+
+// Turkey (Provet Veteriner)
+import turkeyImg1 from './assets/alivira-turkey/alivira-turkey-image-1.webp';
+import turkeyImg2 from './assets/alivira-turkey/alivira-turkey-image-2.webp';
+import turkeyImg3 from './assets/alivira-turkey/alivira-turkey-image-3.webp';
+import turkeyImg4 from './assets/alivira-turkey/alivira-turkey-image-4.webp';
+
+// USA (Appco Pharma)
+import appcoImg1 from './assets/appco-us/appco-us-image-1.webp';
+import appcoImg2 from './assets/appco-us/appco-us-image-2.webp';
+import appcoImg3 from './assets/appco-us/appco-us-image-3.webp';
+
 // Facility data for API Manufacturing - India
 const apiFacilities = [
   {
@@ -70,7 +88,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'PMDA', 'TGA', 'MFDS', 'WHO-GMP'],
     layout: 'image-right',
-    images: [u1Img1, u1Img2]
+    images: [u1Img1, u1Img2, u1Img3, u1Img4, u1Img5]
   },
   {
     id: 'unit-2',
@@ -85,7 +103,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'WHO-GMP', 'ANVISA'],
     layout: 'image-right',
-    images: [u2Img1, u2Img2, u2Img3, u2Img4, u2Img5]
+    images: [u2Img1, u2Img2, u2Img3, u2Img4]
   },
   {
     id: 'unit-3',
@@ -115,7 +133,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'WHO-GMP'],
     layout: 'image-right',
-    images: [u4Img1, u4Img2, u4Img3, u4Img4, u4Img5]
+    images: [u4Img1, u4Img2, u4Img3, u4Img4]
   },
   {
     id: 'unit-5',
@@ -130,7 +148,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'ANVISA', 'MFDS', 'COFEPRIS', 'WHO - GENEVA', 'WHO-GMP'],
     layout: 'image-right',
-    images: [u5Img1, u5Img2, u5Img3, u5Img4, u5Img5, u5Img6]
+    images: [u5Img1, u5Img2, u5Img3]
   },
   {
     id: 'unit-6',
@@ -242,7 +260,7 @@ const formulationFacilities = [
     ],
     certifications: ['EU-GMP'],
     layout: 'image-right',
-    images: []
+    images: [spainImg1]
   },
   {
     id: 'form-3',
@@ -257,7 +275,7 @@ const formulationFacilities = [
     ],
     certifications: ['MAPA'],
     layout: 'image-right',
-    images: []
+    images: [brazilImg1, brazilImg2, brazilImg3]
   },
   {
     id: 'form-4',
@@ -272,7 +290,7 @@ const formulationFacilities = [
     ],
     certifications: ['EU-GMP', 'Turkish GMP'],
     layout: 'image-right',
-    images: []
+    images: [turkeyImg1, turkeyImg2, turkeyImg3, turkeyImg4]
   },
   {
     id: 'form-5',
@@ -286,7 +304,7 @@ const formulationFacilities = [
     ],
     certifications: ['USFDA'],
     layout: 'image-right',
-    images: []
+    images: [appcoImg1, appcoImg2, appcoImg3]
   },
   {
     id: 'form-6',
