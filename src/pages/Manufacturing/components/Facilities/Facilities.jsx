@@ -2,6 +2,59 @@ import React, { useState, useEffect } from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Facilities.css';
 
+// Unit 1
+import u1Img1 from './assets/Unit-1/ViyashScientificUnit1Img1.adf437e5f105e6540955.webp';
+import u1Img2 from './assets/Unit-1/ViyashScientificUnit1Img2.153de726108b930a2920.webp';
+
+// Unit 2
+import u2Img1 from './assets/unit-2/ViyashScientificUnit2Img1.1026e28f2baad683c31e.webp';
+import u2Img2 from './assets/unit-2/ViyashScientificUnit2Img2.557d14ed03ccdb2aa34c.webp';
+import u2Img3 from './assets/unit-2/ViyashScientificUnit2Img3.995d8d8622fabbc8c60b.webp';
+import u2Img4 from './assets/unit-2/ViyashScientificUnit2Img4.df8f650fd31a30b09e1a.webp';
+import u2Img5 from './assets/unit-2/ViyashScientificUnit2Img5.f1ed2302a737be425e4b.webp';
+
+// Unit 3
+import u3Img1 from './assets/unit-3/ViyashScientificUnit3Img1.d1b8756a7dc055245d2b.webp';
+import u3Img2 from './assets/unit-3/ViyashScientificUnit3Img2.1946760f346c643b296c.webp';
+import u3Img3 from './assets/unit-3/ViyashScientificUnit3Img3.d2399e9a5ec8834f12fc.webp';
+
+// Unit 4
+import u4Img1 from './assets/unit-4/ViyashScientificUnit4Img1.b6c25dbf1865e9e944f0.webp';
+import u4Img2 from './assets/unit-4/ViyashScientificUnit4Img2.2577156fcdfa2dd5bbfd.webp';
+import u4Img3 from './assets/unit-4/ViyashScientificUnit4Img3.9a1855ee3f71cfe6e1fa.webp';
+import u4Img4 from './assets/unit-4/ViyashScientificUnit4Img4.9f119572cc84ddcd4afd.webp';
+import u4Img5 from './assets/unit-4/ViyashScientificUnit4Img5.ac2688ca2155734d4330.webp';
+
+// Unit 5
+import u5Img1 from './assets/unit-5/ViyashScientificUnit5Img1.71ca1ee0f25e46b8b4bb.webp';
+import u5Img2 from './assets/unit-5/ViyashScientificUnit5Img2.6a19b1ff98b006e0c1cb.webp';
+import u5Img3 from './assets/unit-5/ViyashScientificUnit5Img3.99b6bb7a57c3520ed724.webp';
+import u5Img4 from './assets/unit-5/ViyashScientificUnit5Img4.003828463294781ca4aa.webp';
+import u5Img5 from './assets/unit-5/ViyashScientificUnit5Img5.2e65d9b540aff9784b7f.webp';
+import u5Img6 from './assets/unit-5/ViyashScientificUnit5Img6.ff166aa5faf6030d77ff.webp';
+
+// Unit 6
+import u6Img1 from './assets/unit-6/ViyashScientificUnit6Img1.bc590ff22ee1c753adca.webp';
+import u6Img2 from './assets/unit-6/ViyashScientificUnit6Img2.d48c07c7c0345fbfdfd7.webp';
+import u6Img3 from './assets/unit-6/ViyashScientificUnit6Img3.1e84697b6cd80c3c7d6d.webp';
+
+// Unit 7
+import u7Img1 from './assets/unit-7/ViyashScientificUnit7Img1.d6854e8ae2abf857ef29.webp';
+import u7Img2 from './assets/unit-7/ViyashScientificUnit7Img2.ebca8a80d3f6364d5c8e.webp';
+
+// Unit 8
+import u8Img1 from './assets/unit-8/ViyashScientificUnit8Img1.31aa0e6570c39900e97e.webp';
+import u8Img2 from './assets/unit-8/ViyashScientificUnit8Img2.147ce6a6e917273e07c9.webp';
+
+// Unit 9
+import u9Img1 from './assets/unit-9/ViyashScientificUnit9Img1.db258df0cd140be57177.webp';
+
+// Unit 10
+import u10Img1 from './assets/unit-10/AliviraVizagImg.fe8cd47c0ad37facb147.webp';
+
+// Unit 11 (Alivira Ambernath)
+import u11Img1 from './assets/unit-11/AliviraAmbernathImg.93379480409f0ccc8f1e.webp';
+
 // Facility data for API Manufacturing - India
 const apiFacilities = [
   {
@@ -17,10 +70,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'PMDA', 'TGA', 'MFDS', 'WHO-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-    ]
+    images: [u1Img1, u1Img2]
   },
   {
     id: 'unit-2',
@@ -35,13 +85,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'WHO-GMP', 'ANVISA'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u2Img1, u2Img2, u2Img3, u2Img4, u2Img5]
   },
   {
     id: 'unit-3',
@@ -56,11 +100,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'MFDS', 'WHO - GENEVA', 'WHO-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u3Img1, u3Img2, u3Img3]
   },
   {
     id: 'unit-4',
@@ -75,13 +115,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'WHO-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u4Img1, u4Img2, u4Img3, u4Img4, u4Img5]
   },
   {
     id: 'unit-5',
@@ -96,13 +130,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU-GMP', 'ANVISA', 'MFDS', 'COFEPRIS', 'WHO - GENEVA', 'WHO-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u5Img1, u5Img2, u5Img3, u5Img4, u5Img5, u5Img6]
   },
   {
     id: 'unit-6',
@@ -117,11 +145,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'ANVISA', 'WHO-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u6Img1, u6Img2, u6Img3]
   },
   {
     id: 'unit-7',
@@ -136,10 +160,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u7Img1, u7Img2]
   },
   {
     id: 'unit-8',
@@ -154,10 +175,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u8Img1, u8Img2]
   },
   {
     id: 'unit-9',
@@ -173,9 +191,7 @@ const apiFacilities = [
     ],
     certifications: ['EU GMP', 'COFEPRIS Mexico'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u9Img1]
   },
   {
     id: 'unit-10',
@@ -191,9 +207,7 @@ const apiFacilities = [
     ],
     certifications: ['USFDA', 'EU GMP', 'WHO-Geneva'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u10Img1]
   }
 ];
 
@@ -213,9 +227,7 @@ const formulationFacilities = [
     ],
     certifications: ['cGMP', 'India', 'Uganda', 'Ethiopia', 'Kenya'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: [u11Img1]
   },
   {
     id: 'form-2',
@@ -230,10 +242,7 @@ const formulationFacilities = [
     ],
     certifications: ['EU-GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: []
   },
   {
     id: 'form-3',
@@ -248,12 +257,7 @@ const formulationFacilities = [
     ],
     certifications: ['MAPA'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: []
   },
   {
     id: 'form-4',
@@ -268,11 +272,7 @@ const formulationFacilities = [
     ],
     certifications: ['EU-GMP', 'Turkish GMP'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: []
   },
   {
     id: 'form-5',
@@ -286,13 +286,7 @@ const formulationFacilities = [
     ],
     certifications: ['USFDA'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: []
   },
   {
     id: 'form-6',
@@ -306,11 +300,7 @@ const formulationFacilities = [
     ],
     certifications: ['MAPA-Ministry of Agriculture, Livestock and Supply'],
     layout: 'image-right',
-    images: [
-      'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=80'
-    ]
+    images: []
   }
 ];
 
@@ -318,9 +308,8 @@ const formulationFacilities = [
 const FacilityDetailCard = ({ facility }) => {
   const [activeImgIndex, setActiveImgIndex] = useState(0);
 
-  const images = facility.images && facility.images.length > 0
-    ? facility.images
-    : ['https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'];
+  const hasImages = Boolean(facility.images && facility.images.length > 0);
+  const images = hasImages ? facility.images : [];
 
   const handlePrev = (e) => {
     e.stopPropagation();
@@ -333,7 +322,7 @@ const FacilityDetailCard = ({ facility }) => {
   };
 
   return (
-    <div className="facility-popup-card">
+    <div className={`facility-popup-card ${!hasImages ? 'no-gallery' : ''}`}>
       {/* Left Column: Details */}
       <div className="facility-popup-content">
         <h3 className="facility-popup-title">{facility.title}</h3>
@@ -390,57 +379,59 @@ const FacilityDetailCard = ({ facility }) => {
         )}
       </div>
 
-      {/* Right Column: Image Gallery */}
-      <div className="facility-popup-gallery">
-        <div
-          className="facility-popup-main-image"
-          style={{ backgroundImage: `url(${images[activeImgIndex]})` }}
-        >
+      {/* Right Column: Image Gallery (only shown if images exist) */}
+      {hasImages && (
+        <div className="facility-popup-gallery">
+          <div
+            className="facility-popup-main-image"
+            style={{ backgroundImage: `url(${images[activeImgIndex]})` }}
+          >
+            {images.length > 1 && (
+              <>
+                <button
+                  type="button"
+                  className="gallery-arrow-btn prev"
+                  onClick={handlePrev}
+                  aria-label="Previous image"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E293B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="15 18 9 12 15 6" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  className="gallery-arrow-btn next"
+                  onClick={handleNext}
+                  aria-label="Next image"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E293B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </>
+            )}
+          </div>
+
+          {/* Thumbnail Strip */}
           {images.length > 1 && (
-            <>
-              <button
-                type="button"
-                className="gallery-arrow-btn prev"
-                onClick={handlePrev}
-                aria-label="Previous image"
-              >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E293B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="15 18 9 12 15 6" />
-                </svg>
-              </button>
-              <button
-                type="button"
-                className="gallery-arrow-btn next"
-                onClick={handleNext}
-                aria-label="Next image"
-              >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E293B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="9 18 15 12 9 6" />
-                </svg>
-              </button>
-            </>
+            <div className="facility-popup-thumbnails">
+              {images.map((img, idx) => (
+                <div
+                  key={idx}
+                  className={`facility-popup-thumb ${idx === activeImgIndex ? 'active' : ''}`}
+                  style={{ backgroundImage: `url(${img})` }}
+                  onClick={() => setActiveImgIndex(idx)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') setActiveImgIndex(idx);
+                  }}
+                />
+              ))}
+            </div>
           )}
         </div>
-
-        {/* Thumbnail Strip */}
-        {images.length > 1 && (
-          <div className="facility-popup-thumbnails">
-            {images.map((img, idx) => (
-              <div
-                key={idx}
-                className={`facility-popup-thumb ${idx === activeImgIndex ? 'active' : ''}`}
-                style={{ backgroundImage: `url(${img})` }}
-                onClick={() => setActiveImgIndex(idx)}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') setActiveImgIndex(idx);
-                }}
-              />
-            ))}
-          </div>
-        )}
-      </div>
+      )}
     </div>
   );
 };

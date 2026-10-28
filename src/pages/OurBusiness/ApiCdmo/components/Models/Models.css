@@ -18,19 +18,23 @@
   gap: 48px;
 }
 
-/* 4 Models Cards Grid */
+/* Models Cards Grid (3 cards centered, strict equal 1/3 width each) */
 .models-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   width: 100%;
+  max-width: 1240px;
   align-items: stretch;
+  box-sizing: border-box;
 }
 
 /* Individual Model Card Container */
 .model-card {
   display: flex;
   flex-direction: column;
+  width: 100%;
+  min-width: 0;
   border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
   box-sizing: border-box;
@@ -80,10 +84,8 @@
   line-height: 24px;
   letter-spacing: -0.3px;
   margin: 0;
-  white-space: nowrap;
+  white-space: normal;
   width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 /* Tag */
@@ -93,11 +95,9 @@
   font-size: 11.5px;
   font-style: normal;
   font-weight: 500;
-  line-height: 15px;
-  white-space: nowrap;
+  line-height: 16px;
+  white-space: normal;
   width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 /* White Body Part (Exact Specs) */

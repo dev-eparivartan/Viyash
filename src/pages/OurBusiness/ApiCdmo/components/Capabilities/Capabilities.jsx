@@ -1,12 +1,15 @@
-import React from 'react';
+import React, { useState } from 'react';
 import SecHeading from '../../../../../components/SecHeading/SecHeading';
+import pdfHuman from './assets/Viyash_Human_API_Portfolio.pdf';
+import pdfAnimal from './assets/Viyash_Animal_API_Alivira.pdf';
+import pdfIntermediate from './assets/Viyash_Intermediates_Portfolio.pdf';
 import './Capabilities.css';
 
 // Hexagonal Icon Badge Component
 const HexBadge = ({ children }) => (
   <div className="capabilities-hex-badge">
     <svg
-      className="hex-badge-bg"
+      className="hex-badge-bg hex-badge-bg-default"
       viewBox="0 0 54 60"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -22,6 +25,18 @@ const HexBadge = ({ children }) => (
           <stop offset="1" stopColor="#1D5BC4"/>
         </linearGradient>
       </defs>
+    </svg>
+    <svg
+      className="hex-badge-bg hex-badge-bg-hover"
+      viewBox="0 0 54 60"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <polygon
+        points="27,2 51,15 51,45 27,58 3,45 3,15"
+        fill="#FFFFFF"
+      />
     </svg>
     <div className="hex-badge-icon">{children}</div>
   </div>
@@ -157,6 +172,49 @@ const cards = [
 ];
 
 const Capabilities = () => {
+  const [activeTab, setActiveTab] = useState('human-health');
+
+  const tabs = [
+    {
+      id: 'human-health',
+      label: 'Human Health',
+      pdf: pdfHuman,
+      icon: (
+        // Person / Patient cross / health icon
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+        </svg>
+      ),
+    },
+    {
+      id: 'animal-health',
+      label: 'Animal Health',
+      pdf: pdfAnimal,
+      icon: (
+        // Paw print / animal health icon
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="11" cy="4" r="2"/>
+          <circle cx="18" cy="8" r="2"/>
+          <circle cx="20" cy="16" r="2"/>
+          <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.83A3.5 3.5 0 0 1 5.5 10Z"/>
+        </svg>
+      ),
+    },
+    {
+      id: 'intermediate',
+      label: 'Intermediate',
+      pdf: pdfIntermediate,
+      icon: (
+        // Molecular bond / chemical flask / reaction icon
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M6 18h12"/>
+          <path d="M10 2v7.31L4.69 18.5A2 2 0 0 0 6.4 21.5h11.2a2 2 0 0 0 1.71-3L14 9.31V2"/>
+          <line x1="8.5" y1="2" x2="15.5" y2="2"/>
+        </svg>
+      ),
+    },
+  ];
+
   return (
     <section className="capabilities-section" aria-label="Capabilities That Set Us Apart">
       <div className="capabilities-container">
@@ -189,6 +247,43 @@ const Capabilities = () => {
               <HexWatermark />
             </div>
           ))}
+        </div>
+
+        {/* ─── Bottom Tabs: Human Health, Animal Health, Intermediate (Opens PDF) ─── */}
+        <div className="capabilities-bottom-tabs-wrapper">
+          <div className="capabilities-bottom-tabs" role="tablist" aria-label="Business segments">
+            {tabs.map((tab) => (
+              <a
+                key={tab.id}
+                href={tab.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                role="tab"
+                aria-selected={activeTab === tab.id}
+                className={`capabilities-tab-btn ${activeTab === tab.id ? 'active' : ''}`}
+                onClick={() => setActiveTab(tab.id)}
+              >
+                <span className="tab-icon">{tab.icon}</span>
+                <span className="tab-label">{tab.label}</span>
+                <svg
+                  className="tab-external-icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>

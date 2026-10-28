@@ -4,12 +4,13 @@ import cattleImg from './assets/image-1.webp';
 import poultryImg from './assets/image-2.webp';
 import companionImg from './assets/image-3.webp';
 import aliviraLogo from './assets/alivira-badge.png';
+import aliviraFullLogo from './assets/alivira-logo.webp';
 
 const PageInfo = () => {
   const statCards = [
     {
       id: 1,
-      badge: 'DRUGS',
+      badge: '',
       number: '140+',
       tag: 'Finished Drug Formulations',
       color: '#7C3AED',
@@ -25,7 +26,7 @@ const PageInfo = () => {
     },
     {
       id: 2,
-      badge: 'PRESENCE',
+      badge: '',
       number: '100+',
       tag: 'Countries Presence',
       color: '#F59E0B',
@@ -42,7 +43,7 @@ const PageInfo = () => {
     },
     {
       id: 3,
-      badge: 'PLANTS',
+      badge: '',
       number: '5',
       tag: 'Manufacturing Sites (USFDA, EUGMP,\nMAPA, Turkish GMP)',
       color: '#0D9488',
@@ -60,7 +61,7 @@ const PageInfo = () => {
     },
     {
       id: 4,
-      badge: 'IMPACT',
+      badge: '',
       number: '300+',
       tag: 'Field force strength',
       color: '#10B981',
@@ -71,6 +72,23 @@ const PageInfo = () => {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
           <polyline points="16 7 22 7 22 13" />
+        </svg>
+      ),
+    },
+    {
+      id: 5,
+      badge: '',
+      number: '85+',
+      tag: 'Formulations under development',
+      color: '#0284C7',
+      badgeBg: '#0284C7',
+      cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0F9FF 100%)',
+      borderColor: '#BAE6FD',
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 2v7.31L4.69 18.5A2 2 0 0 0 6.4 21.5h11.2a2 2 0 0 0 1.71-3L14 9.31V2" />
+          <line x1="8.5" y1="2" x2="15.5" y2="2" />
+          <line x1="7" y1="15" x2="17" y2="15" />
         </svg>
       ),
     },
@@ -100,17 +118,26 @@ const PageInfo = () => {
   return (
     <section className="animal-pageinfo-section" aria-label="Animal Health Information">
       <div className="animal-pageinfo-container">
-        {/* Top Description Box */}
+        {/* Top Description Box with Logo on Left */}
         <div className="animal-top-desc-box">
-          <p className="animal-top-paragraph">
-            Viyash has a fully backward-integrated animal health formulations business, with a portfolio spanning across cattle, poultry and companion animals.
-          </p>
-          <p className="animal-top-paragraph">
-            We have also built long term partnerships with industry leaders for collaboration across manufacturing and distribution of finished products.
-          </p>
-          <p className="animal-top-paragraph">
-            Viyash has manufacturing facilities in India, Turkey, Spain and Brazil, with front-end presence in key markets serving Europe, LATAM, Australia and the US.
-          </p>
+          <div className="animal-top-logo-col">
+            <img
+              src={aliviraFullLogo}
+              alt="Alivira Animal Health Logo"
+              className="animal-top-alivira-logo"
+            />
+          </div>
+          <div className="animal-top-text-col">
+            <p className="animal-top-paragraph">
+              Viyash, through its wholly owned subsidiary Alivira Animal Health Limited, operates a fully backward-integrated animal health formulations business with portfolio covering cattle, poultry, swine and companion animals.
+            </p>
+            <p className="animal-top-paragraph">
+              Alivira has also built long-term partnerships with industry leaders to collaborate on manufacturing and distribution of finished products.
+            </p>
+            <p className="animal-top-paragraph">
+              We have manufacturing facilities in India, Turkey, Spain and Brazil, with front-end presence in key markets serving Europe, LATAM, Middle East and the US.
+            </p>
+          </div>
         </div>
 
         {/* Middle Stat Cards Grid */}
@@ -118,19 +145,19 @@ const PageInfo = () => {
           {statCards.map((card) => (
             <div
               key={card.id}
-              className={`animal-stat-card animal-stat-card--${card.badge.toLowerCase()}`}
+              className={`animal-stat-card animal-stat-card--${card.id}`}
               style={{
                 background: card.cardBg,
                 borderColor: card.borderColor,
               }}
             >
-              {/* Top Row: Ribbon Badge (left) & Icon Box (right) */}
+              {/* Top Row: Number on left, Icon on right */}
               <div className="animal-stat-card-header">
                 <span
-                  className="animal-stat-badge"
-                  style={{ backgroundColor: card.badgeBg }}
+                  className="animal-stat-number"
+                  style={{ color: card.color }}
                 >
-                  {card.badge}
+                  {card.number}
                 </span>
                 <div
                   className="animal-stat-icon-wrapper"
@@ -141,14 +168,8 @@ const PageInfo = () => {
                 </div>
               </div>
 
-              {/* Number and Label Body */}
+              {/* Title / Description */}
               <div className="animal-stat-card-body">
-                <span
-                  className="animal-stat-number"
-                  style={{ color: card.color }}
-                >
-                  {card.number}
-                </span>
                 <span className="animal-stat-tag">{card.tag}</span>
               </div>
             </div>

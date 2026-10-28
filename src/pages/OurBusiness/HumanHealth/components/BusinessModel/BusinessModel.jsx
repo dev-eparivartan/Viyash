@@ -42,7 +42,7 @@ const businessModelsData = [
   },
   {
     id: 3,
-    title: 'Out-Licensing& Supply',
+    title: 'Out-Licensing & Supply',
     subtitle: 'GENERIC ANDA PORTFOLIO',
     badgeBg: '#E6F7F8',
     icon: (

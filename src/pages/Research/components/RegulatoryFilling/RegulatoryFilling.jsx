@@ -38,15 +38,15 @@ const RegulatoryFilling = () => {
   ];
 
   const filingsTableData = [
-    { type: 'USDMF', count: 48, region: 'United States', desc: 'United States Drug Master File' },
-    { type: 'USVMF', count: 31, region: 'United States (Veterinary)', desc: 'United States Veterinary Master File' },
-    { type: 'EDMF', count: 33, region: 'Europe', desc: 'European Drug Master File' },
-    { type: 'EDMF (Vet)', count: 9, region: 'Europe (Veterinary)', desc: 'European Drug Master File (Vet)' },
-    { type: 'CEP', count: 27, region: 'Europe (EDQM)', desc: 'Certificate of Suitability' },
-    { type: 'CEP (Vet)', count: 14, region: 'Europe (EDQM Vet)', desc: 'Certificate of Suitability (Veterinary)' },
-    { type: 'CNDMF', count: 16, region: 'China (NMPA)', desc: 'China Drug Master File' },
-    { type: 'KDMF', count: 9, region: 'South Korea (MFDS)', desc: 'Korean Drug Master File' },
-    { type: 'CADIFA', count: 15, region: 'Brazil (ANVISA)', desc: 'Carta de Adequação de Dossiê de IFA' },
+    { type: 'USDMF', count: 48, isVet: false },
+    { type: 'USVMF', count: 31, isVet: false },
+    { type: 'EDMF', count: 33, isVet: false },
+    { type: 'EDMF', count: 9, isVet: true },
+    { type: 'CEP', count: 27, isVet: false },
+    { type: 'CEP', count: 14, isVet: true },
+    { type: 'CNDMF', count: 16, isVet: false },
+    { type: 'KDMF', count: 9, isVet: false },
+    { type: 'CADIFA', count: 15, isVet: false },
   ];
 
   const totalFilings = filingsTableData.reduce((acc, item) => acc + item.count, 0);
@@ -357,24 +357,33 @@ const RegulatoryFilling = () => {
             ))}
           </div>
 
-          {/* Regulatory Filings Table Card */}
-          <div className="regulatory-table-wrapper">
-            <div className="regulatory-table-header">
-              <div className="regulatory-table-title-group">
-                <span className="regulatory-table-badge">Global Approvals</span>
-                <h3 className="regulatory-table-title">Filing Portfolio Breakdown</h3>
+          {/* Regulatory Filings Table Card (Matching Design) */}
+          <div className="filings-matrix-card">
+            {/* Left Block: Title & Total Filings */}
+            <div className="filings-left-summary">
+              <div className="filings-summary-top">
+                <span className="filings-kicker">GLOBAL APPROVALS</span>
+                <h3 className="filings-main-title">
+                  Filing portfolio<br />breakdown
+                </h3>
               </div>
-              <div className="regulatory-total-badge">
-                Total Filings: <span className="regulatory-total-count">{totalFilings}</span>
+              <div className="filings-total-box">
+                <span className="filings-total-label">Total filings</span>
+                <div className="filings-total-value">{totalFilings}</div>
               </div>
             </div>
 
-            {/* Quick-glance Grid of Filing Pills */}
-            <div className="regulatory-pills-grid">
+            {/* Right Block: 3x3 Grid of Individual Filings */}
+            <div className="filings-metrics-grid">
               {filingsTableData.map((filing, idx) => (
-                <div key={idx} className="regulatory-filing-pill">
-                  <span className="regulatory-pill-count">{filing.count}</span>
-                  <span className="regulatory-pill-code">{filing.type}</span>
+                <div key={idx} className="filing-metric-cell">
+                  <div className="filing-metric-header">
+                    <span className="filing-code-name">{filing.type}</span>
+                    {filing.isVet && (
+                      <span className="filing-vet-pill">VET</span>
+                    )}
+                  </div>
+                  <div className="filing-metric-count">{filing.count}</div>
                 </div>
               ))}
             </div>

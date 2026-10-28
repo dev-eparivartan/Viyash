@@ -4,12 +4,10 @@ import './Stats.css';
 const statsCardsData = [
   {
     id: 1,
-    badge: 'SITES',
     value: '16',
     title: 'Manufacturing Sites',
     tag: 'Across 4 Continents',
     color: '#0070E0',
-    badgeBg: '#0070E0',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #EFF6FF 100%)',
     borderColor: '#DBEAFE',
     icon: (
@@ -23,12 +21,10 @@ const statsCardsData = [
   },
   {
     id: 2,
-    badge: 'API',
     value: '10',
     title: 'API Facilities',
     tag: 'USFDA, EU GMP & WHO-GMP',
     color: '#9333EA',
-    badgeBg: '#9333EA',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #FAF5FF 100%)',
     borderColor: '#EDE9FE',
     icon: (
@@ -40,12 +36,10 @@ const statsCardsData = [
   },
   {
     id: 3,
-    badge: 'FDF',
     value: '6',
     title: 'FDF Facilities',
     tag: 'Finished dosage forms',
     color: '#0284C7',
-    badgeBg: '#0284C7',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDFA 100%)',
     borderColor: '#CCFBF1',
     icon: (
@@ -58,12 +52,10 @@ const statsCardsData = [
   },
   {
     id: 4,
-    badge: 'TEAM',
     value: '3300+',
     title: 'Skilled Employees',
     tag: 'Global workforce',
     color: '#16A34A',
-    badgeBg: '#16A34A',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDF4 100%)',
     borderColor: '#DCFCE7',
     icon: (
@@ -81,25 +73,22 @@ const Stats = () => {
   return (
     <section className="manufacturing-stats-section">
       <div className="manufacturing-stats-container">
-        {/* 4 Stats Cards Grid (Matching Trusted Partner UI Style) */}
+        {/* 4 Stats Cards Grid */}
         <div className="stats-grid">
           {statsCardsData.map((card) => (
             <div
               key={card.id}
-              className={`mfg-stat-card mfg-stat-card--${card.badge.toLowerCase()}`}
+              className={`mfg-stat-card mfg-stat-card--${card.id}`}
               style={{
                 background: card.cardBg,
                 borderColor: card.borderColor,
               }}
             >
-              {/* Header: Badge (left) & White Icon Box (right) */}
+              {/* Top Row: Value (left) & White Icon Box (right) */}
               <div className="mfg-stat-card-header">
-                <span
-                  className="mfg-stat-card-badge"
-                  style={{ backgroundColor: card.badgeBg }}
-                >
-                  {card.badge}
-                </span>
+                <div className="mfg-stat-card-value" style={{ color: card.color }}>
+                  {card.value}
+                </div>
                 <div
                   className="mfg-stat-card-svg-box"
                   style={{ color: card.color }}
@@ -109,11 +98,8 @@ const Stats = () => {
                 </div>
               </div>
 
-              {/* Body: Number, Title, Caret Tag */}
+              {/* Body: Title, Caret Tag */}
               <div className="mfg-stat-card-body">
-                <div className="mfg-stat-card-value" style={{ color: card.color }}>
-                  {card.value}
-                </div>
                 <h4 className="mfg-stat-card-title">{card.title}</h4>
                 {card.tag && (
                   <div className="mfg-stat-card-tag-row">

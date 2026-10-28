@@ -49,20 +49,22 @@
 .human-health-stat-grid {
   display: flex;
   justify-content: center;
-  align-items: center;
-  gap: 32px;
+  align-items: stretch;
+  gap: 24px;
   width: 100%;
+  max-width: 1240px;
   flex-wrap: wrap;
 }
 
 /* Stat Card CSS (Exact Specs) */
 .human-health-stat-card {
   display: flex;
-  width: 450px;
+  width: clamp(320px, calc(33.333% - 20px), 380px);
+  min-width: 300px;
   max-width: 100%;
-  padding: 34px;
+  padding: 28px 24px;
   align-items: center;
-  gap: 26px;
+  gap: 20px;
   flex-shrink: 0;
   border-radius: 12px;
   border: 1px solid #EDEDED;
@@ -281,4 +283,74 @@
     width: 24px;
     height: 24px;
   }
+}
+
+/* Bottom Part: Human Health Action Button */
+.human-health-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.human-health-btn-container {
+  display: inline-flex;
+  padding: 5px;
+  align-items: center;
+  border-radius: 12px;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  box-sizing: border-box;
+}
+
+.human-health-action-btn {
+  display: inline-flex;
+  padding: 10px 22px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: #1751B3;
+  color: #FFFFFF;
+  cursor: pointer;
+  outline: none;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(23, 81, 179, 0.28);
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.human-health-action-btn:hover {
+  background: #0E3C88;
+  box-shadow: 0 4px 12px rgba(23, 81, 179, 0.35);
+  transform: translateY(-1px);
+}
+
+.human-health-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.human-health-btn-icon svg {
+  display: block;
+  stroke: #FFFFFF;
+}
+
+.human-health-btn-external {
+  display: block;
+  stroke: #FFFFFF;
+  opacity: 0.85;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.human-health-action-btn:hover .human-health-btn-external {
+  opacity: 1;
+  transform: translate(1px, -1px);
 }

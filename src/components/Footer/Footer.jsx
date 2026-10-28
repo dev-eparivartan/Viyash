@@ -132,7 +132,7 @@ const Footer = ({
               <ul className="footer-links-list">
                 <li><Link to="/r-and-d" className={`footer-link ${isLinkActive('/r-and-d') ? 'active' : ''}`}>R&amp;D</Link></li>
                 <li><Link to="/manufacturing" className={`footer-link ${isLinkActive('/manufacturing') ? 'active' : ''}`}>Manufacturing</Link></li>
-                <li><Link to="/sustainability" className={`footer-link ${isLinkActive('/sustainability') ? 'active' : ''}`}>Sustainability &amp; CSR</Link></li>
+                <li><Link to="/sustainability" className={`footer-link ${isLinkActive('/sustainability') ? 'active' : ''}`}>Sustainability </Link></li>
                 <li><Link to="/careers" className={`footer-link ${isLinkActive('/careers') ? 'active' : ''}`}>Careers</Link></li>
                 <li><Link to="/contact-us" className={`footer-link ${isLinkActive('/contact-us') ? 'active' : ''}`}>Contact Us</Link></li>
               </ul>

@@ -3,10 +3,11 @@ import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Complexity.css';
 import logo1 from './assets/logo-image-1.webp';
 import logo2 from './assets/logo-image-2.webp';
-import logo3 from './assets/logo-image-3.webp';
 import logo4 from './assets/logo-image-4.webp';
-import logo5 from './assets/logo-image-5.webp';
-import logo6 from './assets/logo-image-6.webp';
+import logo7 from './assets/logo-image-7.webp';
+import logo8 from './assets/logo-image-8.webp';
+import logo9 from './assets/logo-image-9.webp';
+import logo10 from './assets/logo-image-10.webp';
 
 const Complexity = () => {
   const card1Items = [
@@ -19,15 +20,6 @@ const Complexity = () => {
         </svg>
       ),
       text: 'Fully backward-integrated value chain',
-    },
-    {
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
-          <polyline points="17 6 23 6 23 12" />
-        </svg>
-      ),
-      text: '85%+ backward integration',
     },
     {
       icon: (
@@ -119,10 +111,11 @@ const Complexity = () => {
   const card3Items = [
     { logo: logo1, alt: 'USFDA Approved' },
     { logo: logo2, alt: 'EU GMP Certified' },
-    { logo: logo3, alt: 'WHO GMP Approved' },
-    { logo: logo4, alt: 'PMDA & KFDA Filings' },
-    { logo: logo5, alt: 'COFEPRIS Approved' },
-    { logo: logo6, alt: 'ANVISA Certified' },
+    { logo: logo4, alt: 'WHO GMP Approved' },
+    { logo: logo7, alt: 'PMDA & KFDA Filings' },
+    { logo: logo8, alt: 'COFEPRIS Approved' },
+    { logo: logo9, alt: 'ANVISA Certified' },
+    { logo: logo10, alt: 'Global Accreditation' },
   ];
 
   return (

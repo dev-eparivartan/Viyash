@@ -94,117 +94,192 @@
 }
 
 /* -----------------------------------------
-   Regulatory Filings Table Card Wrapper
+   Regulatory Filings Matrix Card (Exact Screenshot Match)
 ----------------------------------------- */
-.regulatory-table-wrapper {
+.filings-matrix-card {
   width: 100%;
   margin-top: 36px;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
-  border-radius: 20px;
-  padding: 32px;
+  border-radius: 24px;
+  display: flex;
+  overflow: hidden;
   box-shadow: 0 4px 20px rgba(0, 61, 122, 0.04);
   box-sizing: border-box;
 }
 
-.regulatory-table-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid #F1F5F9;
-}
-
-.regulatory-table-title-group {
+/* Left Summary Column */
+.filings-left-summary {
+  width: 280px;
+  min-width: 250px;
+  padding: 40px 36px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  justify-content: space-between;
+  box-sizing: border-box;
+  background: #FFFFFF;
 }
 
-.regulatory-table-badge {
-  color: #003D7A;
+.filings-summary-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filings-kicker {
+  color: #F8931D;
   font-family: 'Inter', sans-serif;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
+  letter-spacing: 0.8px;
   text-transform: uppercase;
-  letter-spacing: 1px;
 }
 
-.regulatory-table-title {
+.filings-main-title {
   margin: 0;
   color: #0F172A;
   font-family: 'Inter', sans-serif;
-  font-size: 20px;
+  font-size: 26px;
   font-weight: 700;
-  line-height: 26px;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
 }
 
-.regulatory-total-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px;
-  border-radius: 9999px;
-  background: #EEF4FF;
-  color: #003D7A;
+.filings-total-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 36px;
+}
+
+.filings-total-label {
+  color: #64748B;
   font-family: 'Inter', sans-serif;
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
-.regulatory-total-count {
-  font-weight: 800;
-  font-size: 16px;
-  color: #003D7A;
+.filings-total-value {
+  color: #0056B3;
+  font-family: 'Inter', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1.5px;
 }
 
-/* -----------------------------------------
-   Quick-Glance Grid of Filing Pills
------------------------------------------ */
-.regulatory-pills-grid {
+/* Right 3x3 Metrics Grid */
+.filings-metrics-grid {
+  flex: 1;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
-  gap: 14px;
-  margin: 24px 0 0 0;
-}
-
-.regulatory-filing-pill {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  height: 52px;
-  padding: 0 16px;
-  border-radius: 12px;
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  transition: all 0.2s ease;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  background: #EBF1F8; /* subtle grid line divider color */
+  gap: 1px;
+  border-left: 1px solid #EBF1F8;
   box-sizing: border-box;
 }
 
-.regulatory-filing-pill:hover {
-  background: #EEF4FF;
-  border-color: #BFDBFE;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 14px rgba(0, 61, 122, 0.08);
+/* Individual Metric Cell */
+.filing-metric-cell {
+  background: #FFFFFF;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
 }
 
-.regulatory-pill-count {
-  color: #003D7A;
+.filing-metric-cell:hover {
+  background: #F8FAFC;
+}
+
+.filing-metric-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 22px;
+}
+
+.filing-code-name {
+  color: #64748B;
   font-family: 'Inter', sans-serif;
-  font-size: 18px;
-  font-weight: 800;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.filing-vet-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 7px;
+  border-radius: 9999px;
+  border: 1px solid #F8931D;
+  background: #FFF7ED;
+  color: #F8931D;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.4;
+}
+
+.filing-metric-count {
+  color: #0F172A;
+  font-family: 'Inter', sans-serif;
+  font-size: 44px;
+  font-weight: 700;
   line-height: 1;
+  letter-spacing: -0.8px;
 }
 
-.regulatory-pill-code {
-  color: #475569;
-  font-family: 'Inter', sans-serif;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: -0.2px;
+/* Responsive Styles for Filings Matrix */
+@media (max-width: 960px) {
+  .filings-matrix-card {
+    flex-direction: column;
+  }
+
+  .filings-left-summary {
+    width: 100%;
+    padding: 28px 24px;
+    border-bottom: 1px solid #EBF1F8;
+  }
+
+  .filings-total-box {
+    margin-top: 20px;
+  }
+
+  .filings-metrics-grid {
+    border-left: none;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .filing-metric-cell {
+    padding: 18px 16px;
+  }
+
+  .filing-metric-count {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .filings-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filings-total-value {
+    font-size: 48px;
+  }
+
+  .filing-metric-count {
+    font-size: 30px;
+  }
 }
 
 /* -----------------------------------------

@@ -56,7 +56,7 @@ const statCardsData = [
 
 const cdmoPoints = [
   'Fully backward-integrated API to finished dose platform',
-  'Dedicated CDMO teams with 200+ R&D scientists including 20+ PhDs',
+  'Dedicated CDMO teams with 225+ R&D scientists',
   'Track record with regulated markets: US, EU, Japan, Korea, Brazil',
   'Multi-site redundancy with 10 USFDA-approved manufacturing units',
   'In-house regulatory filing capability across all major markets',
@@ -120,7 +120,8 @@ const Services = () => {
             <div className="cdmo-image-card-overlay">
               <h3 className="cdmo-image-card-title">Science-Driven Development</h3>
               <p className="cdmo-image-card-tag">
-                First-shot OK chemistry powered by 180+ scientists and 13 dedicated research labs
+                First-shot OK chemistry powered by 225+ scientists and 13 dedicated research labs
+
               </p>
             </div>
           </div>

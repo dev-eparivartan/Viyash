@@ -107,8 +107,14 @@ const TrustedPartnerApi = () => {
                 borderColor: card.borderColor,
               }}
             >
-              {/* Top Row: Icon Box (right) */}
+              {/* Top Row: Value on left, Icon on right */}
               <div className="stat-card-header">
+                <div
+                  className={`stat-card-value ${card.isLongValue ? 'stat-card-value--long' : ''}`}
+                  style={{ color: card.color }}
+                >
+                  {card.value}
+                </div>
                 <div
                   className="stat-card-svg-box"
                   style={{ color: card.color }}
@@ -118,14 +124,8 @@ const TrustedPartnerApi = () => {
                 </div>
               </div>
 
-              {/* Card Body: Number, Title, Bullet Tag */}
+              {/* Card Body: Title, Bullet Tag */}
               <div className="stat-card-body">
-                <div
-                  className={`stat-card-value ${card.isLongValue ? 'stat-card-value--long' : ''}`}
-                  style={{ color: card.color }}
-                >
-                  {card.value}
-                </div>
                 <h4 className="stat-card-title">{card.title}</h4>
                 {card.tag && (
                   <div className="stat-card-tag-row">

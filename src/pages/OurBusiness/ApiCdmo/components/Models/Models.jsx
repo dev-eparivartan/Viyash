@@ -28,10 +28,10 @@ const modelsData = [
   },
   {
     id: 2,
-    title: 'API Supply Partnership',
-    tag: 'Ideal for: Generic pharma companies, distributors',
+    title: 'Contract Manufacturing (CMO) Partnership',
+    tag: 'Ideal for: Innovator & generic pharma with a validated process, companies seeking capacity or second-source supply',
     description:
-      'Reliable, long-term API supply for generic pharmaceutical companies - backed by our 10 USFDA-approved API manufacturing sites.',
+      'Reliable & long-term API supply from by our 10 USFDA-approved API manufacturing sites',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
         <path d="M14 3.5L23.3333 8.16667V19.8333L14 24.5L4.66667 19.8333V8.16667L14 3.5Z" stroke="white" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
@@ -40,11 +40,11 @@ const modelsData = [
       </svg>
     ),
     points: [
-      '48 USDMFs available for immediate engagement',
-      '26 CEPs for European market access',
-      'Dual-site supply continuity options',
-      'Backward integration guarantee',
-      'Competitive pricing through in-house intermediates',
+      'Structured tech transfer with validation and process-fit assessment',
+      'Dedicated or campaign-based capacity across multiple sites',
+      'Quality agreements aligned to your cGMP and regulatory requirements',
+      'Second-source and supply-security programmes',
+      'Transparent batch documentation, change control and audit access',
     ],
   },
   {
@@ -67,26 +67,6 @@ const modelsData = [
       'IP co-ownership or licensing options',
       'Early-stage compound evaluation support',
       'Joint regulatory strategy planning',
-    ],
-  },
-  {
-    id: 4,
-    title: 'Technology Licensing',
-    tag: 'Ideal for: Established generic, specialty pharma',
-    description:
-      "Licence Viyash's proprietary processes, analytical methods, or crystal form patents to accelerate your own development programmes.",
-    icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
-        <path d="M2.33333 7.00065C2.33333 5.71398 3.37999 4.66732 4.66666 4.66732H11.6667C12.9533 4.66732 14 5.71398 14 7.00065V23.334C14 22.3673 12.9533 21.0007 11.6667 21.0007H4.66666C3.37999 21.0007 2.33333 22.3673 2.33333 23.334V7.00065Z" stroke="white" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
-        <path d="M25.6667 7.00065C25.6667 5.71398 24.62 4.66732 23.3333 4.66732H16.3333C15.0467 4.66732 14 5.71398 14 7.00065V23.334C14 22.3673 15.0467 21.0007 16.3333 21.0007H23.3333C24.62 21.0007 25.6667 22.3673 25.6667 23.334V7.00065Z" stroke="white" strokeWidth="2.33333" strokeLinecap="round" strokeLinejoin="round"/>
-      </svg>
-    ),
-    points: [
-      '55+ granted patents available for licensing',
-      'Process know-how transfer packages',
-      'Analytical method licensing & training',
-      'Crystal form / polymorph IP packages',
-      'Ongoing technical support included',
     ],
   },
 ];

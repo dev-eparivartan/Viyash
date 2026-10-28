@@ -18,32 +18,56 @@
   gap: 48px;
 }
 
-/* Top Description Box (Exact Specs) */
+/* Top Description Box with Logo on Left */
 .animal-top-desc-box {
-  width: 930px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 48px;
+  text-align: left;
+}
+
+.animal-top-logo-col {
+  flex-shrink: 0;
+  width: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.animal-top-alivira-logo {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.animal-top-text-col {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  text-align: left;
+  gap: 14px;
 }
 
 .animal-top-paragraph {
   color: #4A5565;
   font-family: 'Inter', sans-serif;
-  font-size: 20px;
+  font-size: 18px;
   font-style: normal;
   font-weight: 400;
-  line-height: 28px; /* 140% */
-  letter-spacing: -0.449px;
+  line-height: 27px;
+  letter-spacing: -0.3px;
   margin: 0;
 }
 
-/* 4 Stat Cards Grid */
+/* Stat Cards Grid */
 .animal-stat-cards-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
   width: 100%;
   align-items: stretch;
 }
@@ -69,13 +93,13 @@
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
-/* Top Row: Ribbon Badge (left) & Icon Box (right) */
+/* Top Row: Number on left & Icon Box on right */
 .animal-stat-card-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   width: 100%;
-  margin-bottom: 24px;
+  margin-bottom: 12px;
 }
 
 /* Ribbon Tag Badge */
@@ -289,7 +313,24 @@
 }
 
 /* Responsive Adjustments */
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
+  .animal-stat-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .animal-top-desc-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    text-align: left;
+  }
+
+  .animal-top-logo-col {
+    width: 180px;
+  }
+
   .animal-stat-cards-grid {
     grid-template-columns: repeat(2, 1fr);
   }

@@ -46,29 +46,13 @@
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
-/* Top Row: Ribbon Badge (left) & Icon Box (right) */
+/* Top Row: Value on left & Icon Box on right */
 .mfg-stat-card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  margin-bottom: 16px;
-}
-
-/* Chamfered Ribbon Badge (diagonal top-left & bottom-right cut) */
-.mfg-stat-card-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 3px 12px;
-  color: #FFFFFF;
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.6px;
-  text-transform: uppercase;
-  line-height: 1.35;
-  clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+  margin-bottom: 12px;
 }
 
 /* Right Icon Box */
@@ -95,16 +79,15 @@
   flex: 1;
 }
 
-/* Card Value (Large Metric / Number) */
+/* Card Value (Large Metric / Number in header) */
 .mfg-stat-card-value {
   font-family: 'Inter', sans-serif;
-  font-size: clamp(28px, 2.2vw, 34px);
+  font-size: clamp(26px, 2.1vw, 32px);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.02em;
   text-align: left;
-  margin-bottom: 8px;
-  height: 38px;
+  margin: 0;
   display: flex;
   align-items: center;
 }

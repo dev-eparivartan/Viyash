@@ -22,11 +22,11 @@
 .capabilities-cards-row {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 24px;
   width: 100%;
-  max-width: 1100px;
-  padding: 20px;
-  border-radius: 20px;
+  max-width: 1240px;
+  padding: 24px;
+  border-radius: 24px;
   border: 1px solid #E5E7EB;
   background: #FFFFFF;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
@@ -38,17 +38,21 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 24px 20px 90px;
-  border-radius: 14px;
+  gap: 16px;
+  min-height: 280px;
+  padding: 30px 24px 75px;
+  border-radius: 18px;
   background: #F6F9FF;
   overflow: hidden;
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+  transition: background-color 0.28s ease, box-shadow 0.28s ease, transform 0.28s ease;
+  cursor: pointer;
 }
 
 .capabilities-cap-card:hover {
-  box-shadow: 0 6px 20px rgba(0, 61, 122, 0.1);
-  transform: translateY(-3px);
+  background: #1751B3;
+  box-shadow: 0 12px 30px rgba(23, 81, 179, 0.28);
+  transform: translateY(-4px);
 }
 
 /* ─── Hexagonal Icon Badge ─── */
@@ -67,7 +71,25 @@
   inset: 0;
   width: 100%;
   height: 100%;
+  transition: opacity 0.28s ease;
+}
+
+.hex-badge-bg-default {
+  opacity: 1;
   filter: drop-shadow(0 3px 8px rgba(0, 61, 122, 0.25));
+}
+
+.hex-badge-bg-hover {
+  opacity: 0;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.15));
+}
+
+.capabilities-cap-card:hover .hex-badge-bg-default {
+  opacity: 0;
+}
+
+.capabilities-cap-card:hover .hex-badge-bg-hover {
+  opacity: 1;
 }
 
 .hex-badge-icon {
@@ -76,6 +98,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: color 0.28s ease;
+}
+
+/* Icon stroke changes on hover to match brand primary #1751B3 */
+.capabilities-cap-card:hover .hex-badge-icon svg path {
+  stroke: #1751B3;
 }
 
 /* ─── Title Row ─── */
@@ -93,6 +121,11 @@
   font-weight: 800;
   color: #F8931D;
   line-height: 1.2;
+  transition: color 0.28s ease;
+}
+
+.capabilities-cap-card:hover .cap-card-value {
+  color: #FFA500;
 }
 
 .cap-card-title {
@@ -101,28 +134,125 @@
   font-weight: 700;
   color: #0F172A;
   line-height: 1.2;
+  transition: color 0.28s ease;
+}
+
+.capabilities-cap-card:hover .cap-card-title {
+  color: #FFFFFF;
 }
 
 /* ─── Description ─── */
 .cap-card-desc {
   margin: 0;
   font-family: 'Inter', sans-serif;
-  font-size: 13.5px;
+  font-size: 14px;
   color: #64748B;
   line-height: 1.5;
+  position: relative;
+  z-index: 1;
+  transition: color 0.28s ease;
+}
+
+.capabilities-cap-card:hover .cap-card-desc {
+  color: #E2E8F0;
 }
 
 /* ─── Hex Watermark ─── */
 .cap-card-molecule {
   position: absolute;
-  bottom: -5px;
-  right: -22px;
-  width: 175.145px;
-  height: 75.836px;
+  bottom: -22px;
+  right: -24px;
+  width: 165px;
+  height: auto;
   transform: rotate(-12.417deg);
   pointer-events: none;
   user-select: none;
-  opacity: 0.55;
+  opacity: 0.5;
+  z-index: 0;
+  transition: opacity 0.28s ease, filter 0.28s ease;
+}
+
+.capabilities-cap-card:hover .cap-card-molecule {
+  opacity: 0.35;
+  filter: brightness(2.2);
+}
+
+/* ─── Bottom Segment Tabs (Human Health, Animal Health, Intermediate) ─── */
+.capabilities-bottom-tabs-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.capabilities-bottom-tabs {
+  display: inline-flex;
+  padding: 5px;
+  align-items: center;
+  gap: 6px;
+  border-radius: 12px;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  box-sizing: border-box;
+}
+
+.capabilities-tab-btn {
+  display: inline-flex;
+  padding: 10px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748B;
+  text-decoration: none;
+  transition: all 0.22s ease;
+  white-space: nowrap;
+}
+
+.capabilities-tab-btn .tab-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.capabilities-tab-btn .tab-icon svg {
+  display: block;
+}
+
+.capabilities-tab-btn .tab-external-icon {
+  opacity: 0.6;
+  margin-left: 2px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.capabilities-tab-btn:hover:not(.active) {
+  color: #0F172A;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.capabilities-tab-btn:hover .tab-external-icon {
+  opacity: 1;
+  transform: translate(1px, -1px);
+}
+
+.capabilities-tab-btn.active {
+  background: #1751B3;
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(23, 81, 179, 0.28);
+}
+
+.capabilities-tab-btn.active .tab-icon svg,
+.capabilities-tab-btn.active .tab-external-icon {
+  stroke: #FFFFFF;
 }
 
 /* ─── Responsive ─── */

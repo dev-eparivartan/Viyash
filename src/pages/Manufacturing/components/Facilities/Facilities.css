@@ -313,6 +313,12 @@
   box-sizing: border-box;
 }
 
+.facility-popup-card.no-gallery {
+  grid-template-columns: 1fr;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
 /* Left Column: Details */
 .facility-popup-content {
   display: flex;

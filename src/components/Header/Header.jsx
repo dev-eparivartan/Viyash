@@ -40,7 +40,7 @@ const Header = () => {
   ];
 
   const bottomNavItems = [
-    { name: 'Sustainability & CSR', href: '/sustainability' },
+    { name: 'Sustainability', href: '/sustainability' },
     { name: 'Careers', href: '/careers' },
     { name: 'Contact', href: '/contact-us' },
   ];
@@ -58,7 +58,7 @@ const Header = () => {
     if (item.href === '/careers' || item.name === 'Careers') {
       return location.pathname === '/careers' || location.pathname === '/careers-at-viyash';
     }
-    if (item.href === '/sustainability' || item.name === 'Sustainability & CSR') {
+    if (item.href === '/sustainability' || item.name === 'Sustainability  ') {
       return location.pathname === '/sustainability' || location.pathname === '/sustainability-and-csr' || location.pathname === '/sustainability-csr';
     }
     if (item.name === 'Manufacturing' || item.href === '/manufacturing') {

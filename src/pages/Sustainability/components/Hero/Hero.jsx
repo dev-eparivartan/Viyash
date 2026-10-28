@@ -302,7 +302,7 @@ const Hero = () => {
           </svg>
 
           <span className="breadcrumb-current" aria-current="page">
-            Sustainability &amp; CSR
+            Sustainability 
           </span>
         </div>
       </nav>

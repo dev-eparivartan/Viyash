@@ -151,7 +151,7 @@ const Capabilities = () => {
           {/* Card 5: 335+ Scientists with Chemist Scientist Photo */}
           <div className="api-bento-card api-card-scientists">
             <div className="api-bento-card-content">
-              <div className="api-bento-number">335+</div>
+              <div className="api-bento-number">225+</div>
               <h3 className="api-bento-title">Scientists</h3>
             </div>
             <div className="api-card-image-wrap api-chemist-wrap">
