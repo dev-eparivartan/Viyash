@@ -146,13 +146,12 @@ const RegulatoryFilling = () => {
         {/* -----------------------------------------
             1. Network Capabilities & Global Footprint
         ----------------------------------------- */}
-        <div className="regulatory-centres-wrapper">
+        {/* <div className="regulatory-centres-wrapper">
           <div className="regulatory-section-subhead">
             <span className="regulatory-subhead-pill">Network Capabilities</span>
             <h3 className="regulatory-subhead-title">R&amp;D Centres &amp; Filing Footprint</h3>
           </div>
 
-          {/* 2 Centre Cards */}
           <div className="regulatory-centres-grid">
             {centresCapabilities.map((item, idx) => (
               <div
@@ -182,7 +181,6 @@ const RegulatoryFilling = () => {
             ))}
           </div>
 
-          {/* Filing Footprint Banner Card */}
           <div className="regulatory-footprint-card">
             <div className="regulatory-footprint-icon-box">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#003D7A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -207,37 +205,8 @@ const RegulatoryFilling = () => {
               </div>
             </div>
           </div>
-        </div>
-
-        {/* -----------------------------------------
-            Dosage Forms Matrix Table
-        ----------------------------------------- */}
+        </div> */}
         <div className="dosage-forms-matrix-wrapper">
-          {/* Top Header Card */}
-          <div className="dosage-matrix-header">
-            {/* Interactive Status Legend */}
-            <div className="dosage-matrix-legend">
-              <div className="matrix-legend-item">
-                <span className="legend-indicator indicator-blue">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg>
-                </span>
-                <span>Animal Health Active</span>
-              </div>
-              <div className="matrix-legend-item">
-                <span className="legend-indicator indicator-orange">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg>
-                </span>
-                <span>Human Health Active</span>
-              </div>
-              <div className="matrix-legend-item">
-                <span className="legend-indicator indicator-dev">
-                  <span className="indicator-pulse" />
-                </span>
-                <span>Under development</span>
-              </div>
-            </div>
-          </div>
-
           {/* Mobile Scroll Indicator */}
           <div className="matrix-mobile-scroll-hint">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

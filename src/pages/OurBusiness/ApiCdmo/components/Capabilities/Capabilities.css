@@ -1,4 +1,4 @@
-/* Capabilities Component Styles matching exact reference design */
+/* Capabilities — 4-card equal grid layout */
 
 .capabilities-section {
   width: 100%;
@@ -18,14 +18,14 @@
   gap: 40px;
 }
 
-/* Outer Card Container */
-.capabilities-card {
-  display: flex;
-  width: 960px;
-  max-width: 100%;
-  padding: 24px;
-  align-items: stretch;
-  gap: 36px;
+/* ─── 4-Card Row ─── */
+.capabilities-cards-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  padding: 20px;
   border-radius: 20px;
   border: 1px solid #E5E7EB;
   background: #FFFFFF;
@@ -33,115 +33,29 @@
   box-sizing: border-box;
 }
 
-/* Left Dark Navy Card with Honeycomb and 11+ Stat */
-.capabilities-left-card {
-  width: 320px;
-  min-width: 300px;
-  border-radius: 16px;
-  background: #002D62;
-  padding: 32px 28px;
+/* ─── Individual Card ─── */
+.capabilities-cap-card {
+  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-start;
-  box-sizing: border-box;
-  flex-shrink: 0;
+  gap: 14px;
+  padding: 24px 20px 90px;
+  border-radius: 14px;
+  background: #F6F9FF;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-/* Honeycomb SVG Area - Strictly Left Aligned */
-.capabilities-honeycomb-wrapper {
-  width: 100%;
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  padding-top: 2px;
-  margin-bottom: 36px;
+.capabilities-cap-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 61, 122, 0.1);
+  transform: translateY(-3px);
 }
 
-.capabilities-honeycomb-svg {
-  width: 215px;
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* Stat Block (11+ and Label) - Strictly Left Aligned */
-.capabilities-stat-block {
-  margin-top: auto;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.capabilities-stat-value {
-  display: flex;
-  align-items: center;
-  font-family: 'Inter', sans-serif;
-  font-size: 64px;
-  font-weight: 700;
-  line-height: 1;
-  margin: 0;
-  gap: 8px;
-}
-
-.capabilities-stat-value .stat-number {
-  color: #FFFFFF;
-  line-height: 1;
-}
-
-.capabilities-stat-value .stat-plus {
-  color: #FFA000;
-  font-size: 46px;
-  font-weight: 700;
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-}
-
-.capabilities-stat-label {
-  color: #B0C4DE;
-  font-family: 'Inter', sans-serif;
-  font-size: 15px;
-  font-weight: 400;
-  margin: 14px 0 0 0;
-  letter-spacing: -0.15px;
-  line-height: 1.4;
-  text-align: left;
-}
-
-/* Right Side Feature Rows */
-.capabilities-right-features {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-width: 0;
-}
-
-.capabilities-feature-row {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 24px 8px;
-  border-bottom: 1px solid #EDF2F7;
-  box-sizing: border-box;
-  transition: transform 0.2s ease;
-}
-
-.capabilities-feature-row:hover {
-  transform: translateX(4px);
-}
-
-.capabilities-feature-row:last-child {
-  border-bottom: none;
-}
-
-/* Hexagonal Icon Badge */
+/* ─── Hexagonal Icon Badge ─── */
 .capabilities-hex-badge {
   position: relative;
-  width: 50px;
-  height: 56px;
+  width: 52px;
+  height: 58px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -153,7 +67,7 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  filter: drop-shadow(0 2px 4px rgba(0, 61, 122, 0.05));
+  filter: drop-shadow(0 3px 8px rgba(0, 61, 122, 0.25));
 }
 
 .hex-badge-icon {
@@ -164,69 +78,78 @@
   justify-content: center;
 }
 
-/* Text Block in Feature Row */
-.feature-text-block {
+/* ─── Title Row ─── */
+.cap-card-title-row {
   display: flex;
-  flex-direction: column;
-  gap: 5px;
-  min-width: 0;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-top: 4px;
 }
 
-.feature-title {
-  margin: 0;
+.cap-card-value {
   font-family: 'Inter', sans-serif;
-  font-size: 17px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #F8931D;
+  line-height: 1.2;
+}
+
+.cap-card-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
   font-weight: 700;
   color: #0F172A;
-  letter-spacing: -0.2px;
+  line-height: 1.2;
 }
 
-.feature-desc {
+/* ─── Description ─── */
+.cap-card-desc {
   margin: 0;
   font-family: 'Inter', sans-serif;
-  font-size: 14px;
+  font-size: 13.5px;
   color: #64748B;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
-/* Responsive Styles */
+/* ─── Hex Watermark ─── */
+.cap-card-molecule {
+  position: absolute;
+  bottom: -5px;
+  right: -22px;
+  width: 175.145px;
+  height: 75.836px;
+  transform: rotate(-12.417deg);
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.55;
+}
+
+/* ─── Responsive ─── */
 @media (max-width: 900px) {
-  .capabilities-card {
-    flex-direction: column;
-    padding: 20px;
-    gap: 24px;
-    width: 100%;
-  }
-
-  .capabilities-left-card {
-    width: 100%;
-    min-width: unset;
-    padding: 24px;
-  }
-
-  .capabilities-feature-row {
-    padding: 18px 4px;
+  .capabilities-cards-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 16px;
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 520px) {
   .capabilities-section {
     padding: 32px 16px;
   }
 
-  .capabilities-card {
-    padding: 16px;
+  .capabilities-cards-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
   }
 
-  .capabilities-stat-value {
-    font-size: 48px;
-  }
-
-  .feature-title {
+  .cap-card-title {
     font-size: 16px;
   }
 
-  .feature-desc {
+  .cap-card-desc {
     font-size: 13px;
   }
 }

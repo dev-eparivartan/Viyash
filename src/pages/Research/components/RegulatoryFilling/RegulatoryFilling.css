@@ -1278,3 +1278,32 @@
     gap: 8px;
   }
 }
+
+/* ─── Sustainability Roadmap ─── */
+.sustainability-roadmap-wrapper {
+  margin-top: 64px;
+  padding-top: 0;
+}
+
+.sustainability-roadmap-img-wrap {
+  margin-top: 28px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 61, 122, 0.08);
+}
+
+.roadmap-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Show desktop by default, hide mobile */
+.roadmap-img-desktop { display: block; }
+.roadmap-img-mobile  { display: none; }
+
+/* Switch to mobile image on small screens */
+@media (max-width: 640px) {
+  .roadmap-img-desktop { display: none; }
+  .roadmap-img-mobile  { display: block; }
+}
