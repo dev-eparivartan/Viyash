@@ -23,6 +23,7 @@ import imgBNSrinivas from './assets/leadership/bnsrinivas.webp';
 import imgAlexis     from './assets/leadership/alexis.webp';
 import imgRamon      from './assets/leadership/ramon.webp';
 import imgSamson     from './assets/leadership/samson.webp';
+import imgPlaceholder from './assets/leadership/placeholder.svg';
 
 /* ── Arrow icon SVG ─────────────────────────────────────────────────────── */
 const ArrowIcon = () => (
@@ -164,20 +165,50 @@ const LEADERSHIP = [
   },
   {
     id: 8,
-    name: 'Mr. Ramon Vila',
-    position: 'Europe Operations',
-    img: imgRamon,
-    bio: 'Ramon Vila Viña is an economist with over three decades of experience in the Animal Health industry. He developed his career within the family-owned company Karizoo, where he led its growth and strategic evolution. In 2016, following the acquisition of a majority stake by Alivira, he continued to play a key role in driving the company\'s expansion and transformation.',
+    name: 'Mr. Peddanna Gumudavelli',
+    position: 'Chief Operating Officer, Human Health',
+    img: imgPlaceholder,
+    bio: ''
   },
   {
     id: 9,
-    name: 'Dr. Samson Ponselvan',
-    position: 'Head – EHS',
-    img: imgSamson,
-    bio: 'Dr. Samson Ponselvan JK is a distinguished ESG and EHS leader with over 30 years of global experience driving sustainability, risk governance, and operational excellence across the pharmaceutical and industrial sectors. He currently serves as Head of EHS & ESG at Viyash Scientific Limited, where he leads Corporate EHS and ESG strategy, enabling sustainable growth, and EHS risk management. Prior to this, he was Regional EHS Head – Asia at Teva API (TAPI), where he led regional EHS transformation and global EHS excellence initiatives. Dr. Samson holds a Ph.D. in Environmental Sciences and an Executive MBA from NMIMS, complemented by global certifications in Industrial Hygiene, HAZOP and ISO systems. He has held leadership roles with leading organizations including Teva, Dr. Reddy\'s, Hetero, Solara / Shasun Pharmaceuticals, Matrix / Medicorp Technologies, DNV, and Nalco ACS.',
+    name: 'Dr. Mallikharjuna Rao Nagineni',
+    position: 'Head, Human Resources',
+    img: imgPlaceholder,
+    bio: ''
   },
+  {
+    id: 10,
+    name: 'Dr. Pankaj Lohan',
+    position: 'Business Head, Animal Health - India',
+    img: imgPlaceholder,
+    bio: ''
+  },
+  // {
+  //   id: 11,
+  //   name: 'Mr. Ramon Vila',
+  //   position: 'Europe Operations',
+  //   img: imgRamon,
+  //   bio: 'Ramon Vila Viña is an economist with over three decades of experience in the Animal Health industry. He developed his career within the family-owned company Karizoo, where he led its growth and strategic evolution. In 2016, following the acquisition of a majority stake by Alivira, he continued to play a key role in driving the company\'s expansion and transformation.',
+  // },
+  // {
+  //   id: 12,
+  //   name: 'Dr. Samson Ponselvan',
+  //   position: 'Head – EHS',
+  //   img: imgSamson,
+  //   bio: 'Dr. Samson Ponselvan JK is a distinguished ESG and EHS leader with over 30 years of global experience driving sustainability, risk governance, and operational excellence across the pharmaceutical and industrial sectors. He currently serves as Head of EHS & ESG at Viyash Scientific Limited, where he leads Corporate EHS and ESG strategy, enabling sustainable growth, and EHS risk management. Prior to this, he was Regional EHS Head – Asia at Teva API (TAPI), where he led regional EHS transformation and global EHS excellence initiatives. Dr. Samson holds a Ph.D. in Environmental Sciences and an Executive MBA from NMIMS, complemented by global certifications in Industrial Hygiene, HAZOP and ISO systems. He has held leadership roles with leading organizations including Teva, Dr. Reddy\'s, Hetero, Solara / Shasun Pharmaceuticals, Matrix / Medicorp Technologies, DNV, and Nalco ACS.',
+  // },
 ];
 
+
+/* ── Helper to extract initials (stripping titles like Dr./Mr.) ─────────── */
+const getInitials = (fullName = '') => {
+  const clean = fullName.replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.|Prof\.)\s+/i, '').trim();
+  const parts = clean.split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return '';
+  if (parts.length === 1) return parts[0][0].toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+};
 
 /* ── Profile Card ────────────────────────────────────────────────────────── */
 const ProfileCard = ({ name, position, img, onClick }) => (
@@ -197,7 +228,7 @@ const ProfileCard = ({ name, position, img, onClick }) => (
         ) : (
           <div className="profile-card-img-placeholder" aria-label={name}>
             <span className="profile-card-initials">
-              {name.split(' ').filter(w => /^[A-Z]/.test(w)).slice(0, 2).map(w => w[0]).join('')}
+              {getInitials(name)}
             </span>
           </div>
         )}
@@ -249,7 +280,7 @@ const ProfileModal = ({ person, onClose }) => {
               <img src={img} alt={name} className="pmodal-img" />
             ) : (
               <div className="pmodal-img-placeholder">
-                <span>{name.split(' ').map(w => w[0]).slice(0, 2).join('')}</span>
+                <span>{getInitials(name)}</span>
               </div>
             )}
           </div>

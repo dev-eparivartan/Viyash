@@ -5,12 +5,10 @@ import './TrustedPartnerApi.css';
 const statCardsData = [
   {
     id: 1,
-    badge: "API's",
     value: '110+',
     title: 'Commercial APIs',
     tag: 'Presence in 150+ Countries',
     color: '#0070E0',
-    badgeBg: '#0070E0',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #EFF6FF 100%)',
     borderColor: '#DBEAFE',
     icon: (
@@ -23,12 +21,10 @@ const statCardsData = [
   },
   {
     id: 2,
-    badge: 'FACILITY',
     value: '11',
     title: 'Global Regulatory Approved Facilities',
     tag: 'USFDA, EU GMP, WHO-GMP',
     color: '#9333EA',
-    badgeBg: '#9333EA',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #FAF5FF 100%)',
     borderColor: '#EDE9FE',
     icon: (
@@ -40,12 +36,10 @@ const statCardsData = [
   },
   {
     id: 3,
-    badge: 'GLOBAL',
     value: '250+',
     title: 'Global Customers',
     tag: 'Across regulated markets',
     color: '#0284C7',
-    badgeBg: '#0284C7',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDFA 100%)',
     borderColor: '#CCFBF1',
     icon: (
@@ -66,13 +60,11 @@ const statCardsData = [
   },
   {
     id: 4,
-    badge: 'VOLUME',
     value: '100 Liter - 15 KL',
     isLongValue: true,
     title: 'Multi-scale reactor capabilities',
     tag: null,
     color: '#16A34A',
-    badgeBg: '#16A34A',
     cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDF4 100%)',
     borderColor: '#DCFCE7',
     icon: (
@@ -100,7 +92,7 @@ const TrustedPartnerApi = () => {
           </span>
           <br /><br />
           <span className="heading-p2">
-            We have also backward integrated our in-house facilities to manufacture Key intermediates, enabling greater control over quality, supply reliability, and cost efficiencies.
+            We have also backward integrated our in-house facilities to manufacture key intermediates, enabling greater control over quality, supply reliability, and cost efficiencies.
           </span>
         </SecHeading>
 
@@ -109,20 +101,14 @@ const TrustedPartnerApi = () => {
           {statCardsData.map((card) => (
             <div
               key={card.id}
-              className={`stat-card stat-card--${card.badge.toLowerCase().replace(/[^a-z0-9]/g, '')}`}
+              className={`stat-card stat-card--${card.id}`}
               style={{
                 background: card.cardBg,
                 borderColor: card.borderColor,
               }}
             >
-              {/* Top Row: Ribbon Badge (left) & Icon Box (right) */}
+              {/* Top Row: Icon Box (right) */}
               <div className="stat-card-header">
-                <span
-                  className="stat-card-badge"
-                  style={{ backgroundColor: card.badgeBg }}
-                >
-                  {card.badge}
-                </span>
                 <div
                   className="stat-card-svg-box"
                   style={{ color: card.color }}

@@ -48,10 +48,10 @@
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
-/* Top Row: Ribbon Badge (left) & Icon Box (right) */
+/* Top Row: Icon Box (right) */
 .stat-card-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   width: 100%;
   margin-bottom: 16px;

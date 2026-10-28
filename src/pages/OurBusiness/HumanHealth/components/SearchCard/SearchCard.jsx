@@ -31,7 +31,7 @@ const SearchCard = () => {
     {
       id: 2,
       value: '1',
-      tag: 'USFDA approved Faciltiy',
+      tag: 'USFDA approved Facility',
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -97,15 +97,16 @@ const SearchCard = () => {
   ];
 
   return (
-    <section className="human-health-search-section" aria-label="Human Health Overview & Search">
+    <section className="human-health-search-section" aria-label="Human Health Finished Formulations & Search">
       <div className="human-health-search-container">
-        {/* Top Part: SecHeading without Title */}
+        {/* Top Part: Section Heading with Title */}
         <div className="search-sec-heading-wrapper">
           <SecHeading
-            showDivider={false}
+            title="Finished Formulations"
+            showDivider={true}
             align="center"
-            descAlign="left"
-            maxWidth={1000}
+            descAlign="center"
+            maxWidth={960}
             desc={
               <>
                 <span className="search-top-paragraph">

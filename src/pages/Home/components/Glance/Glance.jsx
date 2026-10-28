@@ -41,11 +41,19 @@ const defaultGlanceData = [
   },
   {
     id: 'apis',
+    items: [
+      { title: '110+', tag: 'Commercial APIs' },
+      { title: '30+', tag: 'APIs under development' },
+    ],
     title: '110+',
     tag: 'Commercial APIs',
   },
   {
     id: 'drug-registrations',
+    items: [
+      { title: '1,000+', tag: 'Drug Product Registrations' },
+      { title: '110+', tag: 'Formulations under development' },
+    ],
     title: '1,000+',
     tag: 'Drug Product Registrations',
   },
@@ -68,12 +76,17 @@ const parseStatTitle = (title = '') => {
 };
 
 const HexCard = ({ card }) => {
-  const { number, hasPlus } = parseStatTitle(card.title);
+  const isDual = Array.isArray(card.items) && card.items.length > 1;
 
   return (
     <div
-      className={`glance-hex-card ${card.highlighted ? 'highlighted' : ''}`}
+      className={`glance-hex-card ${isDual ? 'glance-hex-card-dual' : ''} ${card.highlighted ? 'highlighted' : ''}`}
       id={`glance-hex-${card.id}`}
+      aria-label={
+        isDual
+          ? card.items.map((item) => `${item.title} ${item.tag}`).join(', ')
+          : `${card.title} ${card.tag}`
+      }
     >
       {/* Crisp vector pointy-topped hexagon frame */}
       <svg
@@ -90,12 +103,37 @@ const HexCard = ({ card }) => {
       </svg>
 
       {/* Hexagon Content */}
-      <div className="glance-hex-content">
-        <div className="glance-hex-stat">
-          <span className="glance-hex-number">{number}</span>
-          {hasPlus && <span className="glance-hex-plus">+</span>}
-        </div>
-        <p className="glance-hex-tag">{card.tag}</p>
+      <div className={`glance-hex-content ${isDual ? 'glance-hex-content-dual' : ''}`}>
+        {isDual ? (
+          card.items.map((item, index) => {
+            const { number, hasPlus } = parseStatTitle(item.title);
+            return (
+              <React.Fragment key={index}>
+                {index > 0 && <div className="glance-hex-divider" aria-hidden="true" />}
+                <div className="glance-hex-subitem">
+                  <div className="glance-hex-stat">
+                    <span className="glance-hex-number">{number}</span>
+                    {hasPlus && <span className="glance-hex-plus">+</span>}
+                  </div>
+                  <p className="glance-hex-tag">{item.tag}</p>
+                </div>
+              </React.Fragment>
+            );
+          })
+        ) : (
+          (() => {
+            const { number, hasPlus } = parseStatTitle(card.title);
+            return (
+              <>
+                <div className="glance-hex-stat">
+                  <span className="glance-hex-number">{number}</span>
+                  {hasPlus && <span className="glance-hex-plus">+</span>}
+                </div>
+                <p className="glance-hex-tag">{card.tag}</p>
+              </>
+            );
+          })()
+        )}
       </div>
     </div>
   );

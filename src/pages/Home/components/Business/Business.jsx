@@ -4,7 +4,7 @@ import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Business.css';
 
 import imageFlasks from './assets/Image-1.webp';
-import imageCalf from './assets/image-2.webp';
+import imageAnimals from './assets/image-2.webp';
 import imageStethoscope from './assets/image-3.webp';
 
 // Dynamic cards list definition
@@ -36,7 +36,7 @@ export const defaultBusinessCards = [
     title: 'Animal Health',
     buttonText: 'Learn More',
     buttonLink: '/our-business/animal-health',
-    image: imageCalf,
+    image: imageAnimals,
     imageAlt: 'Animal Health',
     cardModifier: 'business-card--3',
     mediaModifier: 'business-card-media--3',
