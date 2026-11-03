@@ -23,6 +23,8 @@ import imgBNSrinivas from './assets/leadership/bnsrinivas.webp';
 import imgAlexis     from './assets/leadership/alexis.webp';
 import imgRamon      from './assets/leadership/ramon.webp';
 import imgSamson     from './assets/leadership/samson.webp';
+import imgMallikharjuna from './assets/leadership/mallikharjuna.webp';
+import imgPankajLohan   from './assets/leadership/pankaj-lohan.webp';
 import imgPlaceholder from './assets/leadership/placeholder.svg';
 
 /* ── Arrow icon SVG ─────────────────────────────────────────────────────── */
@@ -174,14 +176,14 @@ const LEADERSHIP = [
     id: 9,
     name: 'Dr. Mallikharjuna Rao Nagineni',
     position: 'Head, Human Resources',
-    img: imgPlaceholder,
+    img: imgMallikharjuna,
     bio: 'Dr. Mallikharjuna brings over 30 years of rich experience in strategic human resource management, industrial relations, organizational development, talent management, employee engagement, business partnering, reward and recognition, Legal and HR technology. He has held leadership positions with reputed organizations, including Mylan Laboratories, Mahindra & Mahindra, Kewalram Chanrai Group, and Biological E. Limited.\n\nHe has extensive experience in HR transformation, mergers and acquisitions, workforce integration, organizational restructuring, and people strategy across domestic and international operations.'
   },
   {
     id: 10,
     name: 'Dr. Pankaj Lohan',
     position: 'Business Head, Animal Health - India',
-    img: imgPlaceholder,
+    img: imgPankajLohan,
     bio: 'Dr. Pankaj Lohan has over 27 years of experience in animal health and pet food industry, with leadership roles across leading multinationals like Zoetis, MARS, RANBAXY across the poultry, cattle, companion animal pharma & vaccine businesses including Pet food. He is a trained Veterinary graduate from Veterinary College, Mhow and an alumnus of ICFAI Business School.'
   },
   // {
