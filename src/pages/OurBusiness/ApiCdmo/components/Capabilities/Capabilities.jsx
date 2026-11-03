@@ -172,12 +172,12 @@ const cards = [
 ];
 
 const Capabilities = () => {
-  const [activeTab, setActiveTab] = useState('human-health');
+  const [activeTab, setActiveTab] = useState('human-api');
 
   const tabs = [
     {
-      id: 'human-health',
-      label: 'Human Health',
+      id: 'human-api',
+      label: 'Human API',
       pdf: pdfHuman,
       icon: (
         // Person / Patient cross / health icon
@@ -187,8 +187,8 @@ const Capabilities = () => {
       ),
     },
     {
-      id: 'animal-health',
-      label: 'Animal Health',
+      id: 'animal-api',
+      label: 'Animal API',
       pdf: pdfAnimal,
       icon: (
         // Paw print / animal health icon
@@ -201,8 +201,8 @@ const Capabilities = () => {
       ),
     },
     {
-      id: 'intermediate',
-      label: 'Intermediate',
+      id: 'intermediates',
+      label: 'Intermediates',
       pdf: pdfIntermediate,
       icon: (
         // Molecular bond / chemical flask / reaction icon
@@ -249,7 +249,7 @@ const Capabilities = () => {
           ))}
         </div>
 
-        {/* ─── Bottom Tabs: Human Health, Animal Health, Intermediate (Opens PDF) ─── */}
+        {/* ─── Bottom Tabs: Human API, Animal API, Intermediates (Opens PDF) ─── */}
         <div className="capabilities-bottom-tabs-wrapper">
           <div className="capabilities-bottom-tabs" role="tablist" aria-label="Business segments">
             {tabs.map((tab) => (

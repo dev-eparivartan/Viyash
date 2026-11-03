@@ -177,7 +177,7 @@
   filter: brightness(2.2);
 }
 
-/* ─── Bottom Segment Tabs (Human Health, Animal Health, Intermediate) ─── */
+/* ─── Bottom Segment Tabs (Human API, Animal API, Intermediates) ─── */
 .capabilities-bottom-tabs-wrapper {
   display: flex;
   justify-content: center;

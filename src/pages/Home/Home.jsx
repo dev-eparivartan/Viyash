@@ -13,7 +13,7 @@ const Home = () => {
       <Hero />
       <Proper />
       <Glance />
-      <Business />
+      {/* <Business /> */}
       <Manufacturing />
       <Sustainability />
       <CTA />

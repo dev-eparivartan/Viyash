@@ -168,21 +168,21 @@ const LEADERSHIP = [
     name: 'Mr. Peddanna Gumudavelli',
     position: 'Chief Operating Officer, Human Health',
     img: imgPlaceholder,
-    bio: ''
+    bio: 'Peddanna has been associated with Appco for over 12 years. Before taking on the COO role in 2025, he led Quality Assurance and Regulatory Affairs for more than a decade, building the site’s quality systems and US FDA regulatory track record.\n\nHe has more than 38 years of experience in the pharmaceutical industry, spanning formulation development, quality, regulatory compliance and operations. Before Appco, he held senior roles at Cispharma, Ohm Laboratories, MPI Pharma and AstraZeneca, India.\n\nPeddanna holds a Master’s degree in Pharmaceutics from the University College of Pharmaceutical Sciences, Kakatiya University.'
   },
   {
     id: 9,
     name: 'Dr. Mallikharjuna Rao Nagineni',
     position: 'Head, Human Resources',
     img: imgPlaceholder,
-    bio: ''
+    bio: 'Dr. Mallikharjuna brings over 30 years of rich experience in strategic human resource management, industrial relations, organizational development, talent management, employee engagement, business partnering, reward and recognition, Legal and HR technology. He has held leadership positions with reputed organizations, including Mylan Laboratories, Mahindra & Mahindra, Kewalram Chanrai Group, and Biological E. Limited.\n\nHe has extensive experience in HR transformation, mergers and acquisitions, workforce integration, organizational restructuring, and people strategy across domestic and international operations.'
   },
   {
     id: 10,
     name: 'Dr. Pankaj Lohan',
     position: 'Business Head, Animal Health - India',
     img: imgPlaceholder,
-    bio: ''
+    bio: 'Dr. Pankaj Lohan has over 27 years of experience in animal health and pet food industry, with leadership roles across leading multinationals like Zoetis, MARS, RANBAXY across the poultry, cattle, companion animal pharma & vaccine businesses including Pet food. He is a trained Veterinary graduate from Veterinary College, Mhow and an alumnus of ICFAI Business School.'
   },
   // {
   //   id: 11,
