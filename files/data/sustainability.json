@@ -1,0 +1,41 @@
+[
+  {
+    "id": "fy24-25",
+    "isLatest": true,
+    "year": "FY 2024–25",
+    "subtitle": "ESG Report",
+    "tags": [
+      "GRI-Based",
+      "SBTi Aligned"
+    ],
+    "meta": "47 pages · PDF · 7.6 MB",
+    "downloadUrl": "/files/Sustainability_Pdfs/tb_ESG/Viyash_ESG_report_2025.pdf",
+    "fileName": "Viyash_ESG_report_2025.pdf"
+  },
+  {
+    "id": "fy23-24",
+    "isLatest": false,
+    "year": "FY 2023–24",
+    "subtitle": "ESG Report",
+    "tags": [
+      "GRI-Based",
+      "SBTi Aligned"
+    ],
+    "meta": "81 pages · PDF · 4.3 MB",
+    "downloadUrl": "/files/Sustainability_Pdfs/tb_ESG/Viyash_ESG_report_2024.pdf",
+    "fileName": "Viyash_ESG_report_2024.pdf"
+  },
+  {
+    "id": "fy22-23",
+    "isLatest": false,
+    "year": "FY 2022–23",
+    "subtitle": "ESG Report",
+    "tags": [
+      "GRI-Based",
+      "SBTi Aligned"
+    ],
+    "meta": "78 pages · PDF · 16.1 MB",
+    "downloadUrl": "/files/Sustainability_Pdfs/tb_ESG/2022-23-ESG-REPORT.pdf",
+    "fileName": "2022-23-ESG-REPORT.pdf"
+  }
+]

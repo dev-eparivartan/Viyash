@@ -1,54 +1,63 @@
 import React, { useState, useMemo } from 'react';
 import SecHeading from '../../../components/SecHeading/SecHeading';
+import stockExchangeData from './stockExchangeData';
 import './StockExchange.css';
+
+const ITEMS_PER_PAGE = 24;
 
 const StockExchange = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
 
-  // Stock Exchange filings document dataset
-  const documentsData = [
-    { id: 1, title: 'SE Intimation: Update on BioForLife Italia S.r.l. acquisition' },
-    { id: 2, title: 'Outcome of 41st AGM' },
-    { id: 3, title: 'Press Release Q1 FY27 Results' },
-    { id: 4, title: 'ESOP Allotment - August 11, 2026' },
-    { id: 5, title: 'Outcome of Board Meeting August 11, 2026' },
-    { id: 6, title: 'BM Intimation August 11, 2026' },
-    { id: 7, title: 'Earning Call Intimation' },
-    { id: 8, title: 'Project Equinox: SPA Signed' },
-    { id: 9, title: 'Newspaper Publication -41st AGM notice' },
-    { id: 10, title: 'Letter to Shareholders - Annual Report' },
-    { id: 11, title: 'Newspaper publication - AGM Notice' },
-    { id: 12, title: 'SE Intimation: SEBI Warning letter' },
-    { id: 13, title: 'Postal ballot Result Dt. June 28, 2026' },
-    { id: 14, title: 'Closure of Trading Window June 30, 2026' },
-    { id: 15, title: 'Viyash Investor Day' },
-    { id: 16, title: 'SE Viyash Investor Day 2026' },
-    { id: 17, title: 'SE Intimation: BioForLife Italia s.r.l. Acquisition' },
-    { id: 18, title: 'Press Release: BioForLife Italia s.r.l. Acquisition' },
-    { id: 19, title: 'RPT Q4 FY 26' },
-    { id: 20, title: 'RPT Q2 FY 26' },
-    { id: 21, title: 'SE Intimation: Postal Ballot Notice' },
-    { id: 22, title: 'Postal Ballot Notice: Appointment of NEDs' },
-    { id: 23, title: 'Newspaper Publication IEPF' },
-    { id: 24, title: 'Credit Rating withdrawal- (Ind-Ra)' },
-  ];
-
-  // Filter documents by search query
+  // Filter documents by search query (title, period, fileName)
   const filteredDocuments = useMemo(() => {
-    return documentsData.filter((doc) =>
-      doc.title.toLowerCase().includes(searchQuery.toLowerCase())
+    if (!searchQuery.trim()) return stockExchangeData;
+    const q = searchQuery.toLowerCase().trim();
+    return stockExchangeData.filter((doc) =>
+      doc.title.toLowerCase().includes(q) ||
+      (doc.period && doc.period.toLowerCase().includes(q)) ||
+      doc.fileName.toLowerCase().includes(q)
     );
   }, [searchQuery]);
 
-  const handleDownload = (title) => {
-    const dummyPdfUrl = '#';
+  const totalPages = Math.max(1, Math.ceil(filteredDocuments.length / ITEMS_PER_PAGE));
+
+  // Current page documents slice
+  const currentDocuments = useMemo(() => {
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredDocuments.slice(start, start + ITEMS_PER_PAGE);
+  }, [filteredDocuments, currentPage]);
+
+  const handleSearchChange = (e) => {
+    setSearchQuery(e.target.value);
+    setCurrentPage(1);
+  };
+
+  const handleDownload = (doc) => {
+    if (!doc || !doc.filePath) return;
     const link = document.createElement('a');
-    link.href = dummyPdfUrl;
-    link.download = `${title.replace(/\s+/g, '_')}.pdf`;
+    link.href = encodeURI(doc.filePath);
+    link.download = doc.fileName || `${doc.title.replace(/\s+/g, '_')}.pdf`;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+  };
+
+  const getPageNumbers = () => {
+    if (totalPages <= 7) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+    const pages = [];
+    if (currentPage <= 4) {
+      pages.push(1, 2, 3, 4, 5, '...', totalPages);
+    } else if (currentPage >= totalPages - 3) {
+      pages.push(1, '...', totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages);
+    } else {
+      pages.push(1, '...', currentPage - 1, currentPage, currentPage + 1, '...', totalPages);
+    }
+    return pages;
   };
 
   return (
@@ -70,7 +79,10 @@ const StockExchange = () => {
           <div className="stock-main-card">
             {/* Card Header Bar */}
             <div className="card-header-bar">
-              <h3 className="card-header-title">Stock Exchange Correspondence</h3>
+              <div className="card-header-title-wrap">
+                <h3 className="card-header-title">Stock Exchange Correspondence</h3>
+                <span className="stock-result-count">{filteredDocuments.length} Documents</span>
+              </div>
 
               {/* Search Control */}
               <div className="search-input-box">
@@ -93,7 +105,7 @@ const StockExchange = () => {
                   type="text"
                   placeholder="Search documents..."
                   value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
+                  onChange={handleSearchChange}
                   className="search-control-input"
                 />
               </div>
@@ -119,18 +131,25 @@ const StockExchange = () => {
                   <line x1="8" y1="2" x2="8" y2="6" />
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
-                <span className="stock-group-label">General</span>
+                <span className="stock-group-label">
+                  Filings ({filteredDocuments.length} total • Showing page {currentPage} of {totalPages})
+                </span>
               </div>
 
               {/* Documents Cards Grid (4 columns) */}
-              {filteredDocuments.length === 0 ? (
+              {currentDocuments.length === 0 ? (
                 <div className="no-docs-found">
                   <p>No filings found matching your search query.</p>
                 </div>
               ) : (
                 <div className="stock-cards-grid">
-                  {filteredDocuments.map((doc) => (
-                    <div key={doc.id} className="stock-doc-card">
+                  {currentDocuments.map((doc) => (
+                    <div
+                      key={doc.id}
+                      className="stock-doc-card"
+                      onClick={() => handleDownload(doc)}
+                      title={`Click to open/download ${doc.title}`}
+                    >
                       <div className="stock-card-top">
                         <div className="pdf-icon-badge" aria-hidden="true">
                           <svg
@@ -154,11 +173,20 @@ const StockExchange = () => {
                       </div>
 
                       <div className="stock-card-bottom">
+                        {doc.period ? (
+                          <span className="stock-card-period">{doc.period}</span>
+                        ) : (
+                          <span />
+                        )}
                         <button
                           type="button"
                           className="doc-download-btn"
                           aria-label={`Download ${doc.title}`}
-                          onClick={() => handleDownload(doc.title)}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleDownload(doc);
+                          }}
+                          title="Download PDF"
                         >
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -184,45 +212,46 @@ const StockExchange = () => {
             </div>
 
             {/* Pagination Controls */}
-            <div className="card-pagination-bar">
-              <button
-                type="button"
-                className="pagination-btn prev-btn"
-                disabled={currentPage === 1}
-                onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
-              >
-                &larr; Previous
-              </button>
-
-              <div className="pagination-numbers">
-                {[1, 2, 3, 4, 5].map((pageNum) => (
-                  <button
-                    key={pageNum}
-                    type="button"
-                    className={`page-num-btn ${currentPage === pageNum ? 'active' : ''}`}
-                    onClick={() => setCurrentPage(pageNum)}
-                  >
-                    {pageNum}
-                  </button>
-                ))}
-                <span className="pagination-ellipsis">&hellip;</span>
+            {totalPages > 1 && (
+              <div className="card-pagination-bar">
                 <button
                   type="button"
-                  className={`page-num-btn ${currentPage === 15 ? 'active' : ''}`}
-                  onClick={() => setCurrentPage(15)}
+                  className="pagination-btn prev-btn"
+                  disabled={currentPage === 1}
+                  onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
                 >
-                  15
+                  &larr; Previous
+                </button>
+
+                <div className="pagination-numbers">
+                  {getPageNumbers().map((page, idx) =>
+                    page === '...' ? (
+                      <span key={`ellipsis-${idx}`} className="pagination-ellipsis">
+                        &hellip;
+                      </span>
+                    ) : (
+                      <button
+                        key={page}
+                        type="button"
+                        className={`page-num-btn ${currentPage === page ? 'active' : ''}`}
+                        onClick={() => setCurrentPage(page)}
+                      >
+                        {page}
+                      </button>
+                    )
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  className="pagination-btn next-btn"
+                  disabled={currentPage === totalPages}
+                  onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
+                >
+                  Next &rarr;
                 </button>
               </div>
-
-              <button
-                type="button"
-                className="pagination-btn next-btn"
-                onClick={() => setCurrentPage((prev) => Math.min(prev + 1, 15))}
-              >
-                Next &rarr;
-              </button>
-            </div>
+            )}
           </div>
         </div>
       </section>

@@ -4,6 +4,14 @@ import './Hero.css';
 import heroBg from './assets/hero-bg.webp';
 
 const Hero = () => {
+  const scrollToReports = (e) => {
+    if (e) e.preventDefault();
+    const el = document.getElementById('esg-reports') || document.getElementById('downloads');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="sustainability-hero-wrapper">
       {/* Main Banner */}
@@ -30,7 +38,12 @@ const Hero = () => {
               </p>
 
               <div className="sustainability-hero-actions">
-                <button type="button" className="btn-download-esg">
+                <a
+                  href="#esg-reports"
+                  onClick={scrollToReports}
+                  className="btn-download-esg"
+                  title="Download ESG Report"
+                >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"
@@ -63,9 +76,9 @@ const Hero = () => {
                     <line x1="5" y1="12" x2="19" y2="12" />
                     <polyline points="12 5 19 12 12 19" />
                   </svg>
-                </button>
+                </a>
 
-                <button type="button" className="btn-view-policies">
+                <Link to="/corporate-governance" className="btn-view-policies" title="View ESG Policies">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"
@@ -82,7 +95,7 @@ const Hero = () => {
                     <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
                   </svg>
                   <span>View ESG Policies</span>
-                </button>
+                </Link>
               </div>
             </div>
 

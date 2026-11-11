@@ -311,7 +311,7 @@ const Leadership = () => {
   const people = activeTab === 'bod' ? DIRECTORS : LEADERSHIP;
 
   return (
-    <section className="leadership-section" aria-label="Leadership & Management">
+    <section className="leadership-section" id="leadership-section" aria-label="Leadership & Management">
       <div className="leadership-structure">
         {/* Section Heading */}
         <SecHeading

@@ -2,6 +2,11 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import SecHeading from '../../../components/SecHeading/SecHeading';
 import './Financials.css';
+import {
+  quarterlyFinancialList,
+  pressReleaseList,
+  presentationsList,
+} from './financialsData';
 
 const Financials = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -12,23 +17,20 @@ const Financials = () => {
   );
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedYear, setSelectedYear] = useState('all');
+  const [selectedQuarter, setSelectedQuarter] = useState('all');
   const [yearDropdownOpen, setYearDropdownOpen] = useState(false);
+  const [quarterDropdownOpen, setQuarterDropdownOpen] = useState(false);
 
   const yearDropdownRef = useRef(null);
-
-  const yearOptions = [
-    { value: 'all', label: 'All Years' },
-    { value: '2025-2026', label: 'FY 2025-2026' },
-    { value: '2024-2025', label: 'FY 2024-2025' },
-    { value: '2023-2024', label: 'FY 2023-2024' },
-    { value: '2022-2023', label: 'FY 2022-2023' },
-    { value: '2021-2022', label: 'FY 2021-2022' },
-  ];
+  const quarterDropdownRef = useRef(null);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (yearDropdownRef.current && !yearDropdownRef.current.contains(event.target)) {
         setYearDropdownOpen(false);
+      }
+      if (quarterDropdownRef.current && !quarterDropdownRef.current.contains(event.target)) {
+        setQuarterDropdownOpen(false);
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -45,182 +47,102 @@ const Financials = () => {
     setActiveTab(tabId);
     setSearchQuery('');
     setSelectedYear('all');
+    setSelectedQuarter('all');
     setSearchParams({ tab: tabId });
   };
 
-  // Dataset for Tab 1: Quarterly Financial
-  const quarterlyData = [
-    {
-      fy: 'FY 2025–2026',
-      yearRange: '2025-2026',
-      items: [
-        { id: 'q-1', title: 'Q1 Financial Results FY 2025-26', year: '2025-2026' },
-        { id: 'q-2', title: 'Q2 Financial Results FY 2025-26', year: '2025-2026' },
-        { id: 'q-3', title: 'Q3 Financial Results FY 2025-26', year: '2025-2026' },
-        { id: 'q-4', title: 'Outcome of Board Meeting Q3 FY 2025-26', year: '2025-2026' },
-      ],
-    },
-    {
-      fy: 'FY 2024–2025',
-      yearRange: '2024-2025',
-      items: [
-        { id: 'q-5', title: 'Q1 Financial Results FY 2024-25', year: '2024-2025' },
-        { id: 'q-6', title: 'Q2 Financial Results FY 2024-25', year: '2024-2025' },
-        { id: 'q-7', title: 'Q3 Financial Results FY 2024-25', year: '2024-2025' },
-        { id: 'q-8', title: 'Q4 & Audited Financial Results FY 2024-25', year: '2024-2025' },
-        { id: 'q-9', title: 'Outcome of Board Meeting Audited Results FY 24-25', year: '2024-2025' },
-      ],
-    },
-    {
-      fy: 'FY 2023–2024',
-      yearRange: '2023-2024',
-      items: [
-        { id: 'q-10', title: 'Q1 Financial Results FY 2023-24', year: '2023-2024' },
-        { id: 'q-11', title: 'Q2 Financial Results FY 2023-24', year: '2023-2024' },
-        { id: 'q-12', title: 'Q3 Financial Results FY 2023-24', year: '2023-2024' },
-        { id: 'q-13', title: 'Q4 & Audited Financial Results 2023-24', year: '2023-2024' },
-      ],
-    },
-    {
-      fy: 'FY 2022–2023',
-      yearRange: '2022-2023',
-      items: [
-        { id: 'q-14', title: 'Q1 Financial Results 2022-23', year: '2022-2023' },
-        { id: 'q-15', title: 'Q2 Financial Results 2022-23', year: '2022-2023' },
-        { id: 'q-16', title: 'Q3 Financial Results 2022-23', year: '2022-2023' },
-        { id: 'q-17', title: 'Q4 & Annual Financial Statement 2022-23', year: '2022-2023' },
-      ],
-    },
-    {
-      fy: 'FY 2021–2022',
-      yearRange: '2021-2022',
-      items: [
-        { id: 'q-18', title: 'Q1 Financial Results 2021-22', year: '2021-2022' },
-        { id: 'q-19', title: 'Q2 Financial Results 2021-22', year: '2021-2022' },
-        { id: 'q-20', title: 'Q3 Financial Results 2021-22', year: '2021-2022' },
-        { id: 'q-21', title: 'Annual Financial Results FY 2021-22', year: '2021-2022' },
-      ],
-    },
-  ];
-
-  // Dataset for Tab 2: Press Release
-  const pressReleaseData = [
-    {
-      fy: 'FY 2025–2026',
-      yearRange: '2025-2026',
-      items: [
-        { id: 'pr-1', title: 'Press Release - Q1 Performance & Expansion', year: '2025-2026' },
-        { id: 'pr-2', title: 'Press Release - Q2 Financial Results Announcement', year: '2025-2026' },
-        { id: 'pr-3', title: 'Press Release - Strategic R&D Partnership', year: '2025-2026' },
-        { id: 'pr-4', title: 'Press Release - US FDA Inspection Compliance', year: '2025-2026' },
-      ],
-    },
-    {
-      fy: 'FY 2024–2025',
-      yearRange: '2024-2025',
-      items: [
-        { id: 'pr-5', title: 'Press Release - Annual Financial Growth FY 2024-25', year: '2024-2025' },
-        { id: 'pr-6', title: 'Press Release - Q3 Earnings Highlights', year: '2024-2025' },
-        { id: 'pr-7', title: 'Press Release - Capacity Expansion at Visakhapatnam Facility', year: '2024-2025' },
-        { id: 'pr-8', title: 'Press Release - Q2 Earnings Update', year: '2024-2025' },
-      ],
-    },
-    {
-      fy: 'FY 2023–2024',
-      yearRange: '2023-2024',
-      items: [
-        { id: 'pr-9', title: 'Press Release - Full Year Financial Results FY 23-24', year: '2023-2024' },
-        { id: 'pr-10', title: 'Press Release - Q3 Performance Overview', year: '2023-2024' },
-        { id: 'pr-11', title: 'Press Release - Innovation Award Achievement', year: '2023-2024' },
-      ],
-    },
-    {
-      fy: 'FY 2022–2023',
-      yearRange: '2022-2023',
-      items: [
-        { id: 'pr-12', title: 'Press Release - Financial Results Q4 FY 22-23', year: '2022-2023' },
-        { id: 'pr-13', title: 'Press Release - Business Highlights & Strategic Goals', year: '2022-2023' },
-      ],
-    },
-  ];
-
-  // Dataset for Tab 3: Presentation (Single flat list grid as shown in Image 1)
-  const presentationItems = [
-    { id: 'p-1', title: '36th AGM Presentation' },
-    { id: 'p-2', title: '35th AGM Presentation' },
-    { id: 'p-3', title: 'Investors Presentation Nov 2019' },
-    { id: 'p-4', title: '34th AGM Presentation' },
-    { id: 'p-5', title: 'Investors Presentation May 2019' },
-    { id: 'p-6', title: 'Investors Presentation February 2019' },
-    { id: 'p-7', title: 'Investors Presentation November 2018' },
-    { id: 'p-8', title: 'Investors Presentation September 2018' },
-    { id: 'p-9', title: 'Investor Presentation AGM September 27, 2018' },
-    { id: 'p-10', title: 'Investors Presentation August 2018' },
-    { id: 'p-11', title: 'Investors Presentation June 2018' },
-    { id: 'p-12', title: 'Investors Presentation March 2018' },
-    { id: 'p-13', title: 'Investors Presentation January 2018' },
-    { id: 'p-14', title: 'Investors Presentation November 2017' },
-    { id: 'p-15', title: 'Investors Presentation September 26, 2017' },
-    { id: 'p-16', title: 'Investors Presentation September 22, 2016' },
-    { id: 'p-17', title: 'AGM Presentation 2015-16' },
-    { id: 'p-18', title: 'General Meeting Presentation' },
-    { id: 'p-19', title: 'Corporate Presentation' },
-    { id: 'p-20', title: 'Investors Presentation' },
-  ];
-
-  // Pick dataset based on active tab
-  const activeDataset = useMemo(() => {
-    if (activeTab === 'press') return pressReleaseData;
-    if (activeTab === 'quarterly') return quarterlyData;
-    return null;
+  // Dynamic list based on active tab
+  const rawData = useMemo(() => {
+    if (activeTab === 'quarterly') return quarterlyFinancialList;
+    if (activeTab === 'press') return pressReleaseList;
+    return presentationsList;
   }, [activeTab]);
 
-  // Filter FY grouped dataset
-  const filteredDataset = useMemo(() => {
-    if (!activeDataset) return [];
-    return activeDataset
-      .map((group) => {
-        if (selectedYear !== 'all' && group.yearRange !== selectedYear) {
-          return null;
-        }
-
-        const filteredItems = group.items.filter((item) =>
-          item.title.toLowerCase().includes(searchQuery.toLowerCase())
-        );
-
-        if (filteredItems.length === 0) return null;
-
-        return {
-          ...group,
-          items: filteredItems,
-        };
-      })
-      .filter(Boolean);
-  }, [activeDataset, selectedYear, searchQuery]);
-
-  // Filter Presentation items
-  const filteredPresentations = useMemo(() => {
-    if (activeTab !== 'presentation') return [];
-    return presentationItems.filter((item) =>
-      item.title.toLowerCase().includes(searchQuery.toLowerCase())
+  // Dynamic Year Options
+  const yearOptions = useMemo(() => {
+    if (activeTab === 'presentation') return [];
+    const uniquePeriods = Array.from(
+      new Set(rawData.map((item) => item.period).filter(Boolean))
     );
-  }, [activeTab, searchQuery]);
+    // Sort descending e.g. 2026-2027 down to 2012-2013
+    uniquePeriods.sort((a, b) => b.localeCompare(a));
+    return [
+      { value: 'all', label: 'All Years' },
+      ...uniquePeriods.map((p) => ({ value: p, label: `FY ${p}` })),
+    ];
+  }, [rawData, activeTab]);
 
+  // Quarter Options
+  const quarterOptions = [
+    { value: 'all', label: 'All Quarters' },
+    { value: 'Q1', label: 'Q1' },
+    { value: 'Q2', label: 'Q2' },
+    { value: 'Q3', label: 'Q3' },
+    { value: 'Q4', label: 'Q4' },
+  ];
+
+  // Helper title for active tab
   const getTabTitle = () => {
     if (activeTab === 'press') return 'Press Release';
     if (activeTab === 'presentation') return 'Presentation';
     return 'Quarterly Financial';
   };
 
-  const handleDownload = (itemTitle) => {
-    const dummyPdfUrl = '#';
+  // Download / View Handler
+  const handleDownload = (item) => {
+    if (!item || !item.filePath) return;
     const link = document.createElement('a');
-    link.href = dummyPdfUrl;
-    link.download = `${itemTitle.replace(/\s+/g, '_')}.pdf`;
+    link.href = encodeURI(item.filePath);
+    link.download = item.fileName || `${item.title.replace(/\s+/g, '_')}.${item.type === 'audio' ? 'mp3' : 'pdf'}`;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
   };
+
+  // Filter presentation documents (flat list)
+  const filteredPresentations = useMemo(() => {
+    if (activeTab !== 'presentation') return [];
+    return presentationsList.filter((item) =>
+      item.title.toLowerCase().includes(searchQuery.trim().toLowerCase())
+    );
+  }, [activeTab, searchQuery]);
+
+  // Grouped datasets for Quarterly & Press Release
+  const groupedData = useMemo(() => {
+    if (activeTab === 'presentation') return [];
+
+    let filtered = rawData.filter((item) => {
+      const matchesSearch = item.title.toLowerCase().includes(searchQuery.trim().toLowerCase());
+      const matchesYear = selectedYear === 'all' || item.period === selectedYear;
+      const matchesQuarter =
+        activeTab !== 'quarterly' ||
+        selectedQuarter === 'all' ||
+        (item.quarter && item.quarter.toUpperCase() === selectedQuarter.toUpperCase());
+
+      return matchesSearch && matchesYear && matchesQuarter;
+    });
+
+    // Group by period (year)
+    const groupsMap = new Map();
+    filtered.forEach((item) => {
+      const key = item.period ? `FY ${item.period}` : 'General';
+      if (!groupsMap.has(key)) {
+        groupsMap.set(key, {
+          fy: key,
+          period: item.period || '',
+          items: [],
+        });
+      }
+      groupsMap.get(key).items.push(item);
+    });
+
+    // Return groups in reverse chronological order
+    const groups = Array.from(groupsMap.values());
+    groups.sort((a, b) => b.period.localeCompare(a.period));
+    return groups;
+  }, [activeTab, rawData, searchQuery, selectedYear, selectedQuarter]);
 
   return (
     <main className="financials-page">
@@ -284,6 +206,16 @@ const Financials = () => {
                     onChange={(e) => setSearchQuery(e.target.value)}
                     className="search-control-input"
                   />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      className="search-clear-btn"
+                      onClick={() => setSearchQuery('')}
+                      aria-label="Clear search"
+                    >
+                      &times;
+                    </button>
+                  )}
                 </div>
 
                 {/* Custom Year Dropdown (Only for Quarterly Financial & Press Release tabs) */}
@@ -309,7 +241,10 @@ const Financials = () => {
                     <button
                       type="button"
                       className={`year-dropdown-btn ${yearDropdownOpen ? 'open' : ''}`}
-                      onClick={() => setYearDropdownOpen((prev) => !prev)}
+                      onClick={() => {
+                        setYearDropdownOpen((prev) => !prev);
+                        setQuarterDropdownOpen(false);
+                      }}
                       aria-label="Filter by Financial Year"
                       aria-expanded={yearDropdownOpen}
                     >
@@ -367,6 +302,74 @@ const Financials = () => {
                     )}
                   </div>
                 )}
+
+                {/* Quarter Dropdown (Only for Quarterly Financial tab) */}
+                {activeTab === 'quarterly' && (
+                  <div className="quarter-select-box" ref={quarterDropdownRef}>
+                    <button
+                      type="button"
+                      className={`year-dropdown-btn quarter-dropdown-btn ${quarterDropdownOpen ? 'open' : ''}`}
+                      onClick={() => {
+                        setQuarterDropdownOpen((prev) => !prev);
+                        setYearDropdownOpen(false);
+                      }}
+                      aria-label="Filter by Quarter"
+                      aria-expanded={quarterDropdownOpen}
+                    >
+                      <span>
+                        {quarterOptions.find((opt) => opt.value === selectedQuarter)?.label || 'All Quarters'}
+                      </span>
+                    </button>
+                    <svg
+                      className={`chevron-svg ${quarterDropdownOpen ? 'open' : ''}`}
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+
+                    {quarterDropdownOpen && (
+                      <div className="year-dropdown-popup" role="menu">
+                        {quarterOptions.map((opt) => (
+                          <button
+                            key={opt.value}
+                            type="button"
+                            className={`year-dropdown-option ${selectedQuarter === opt.value ? 'selected' : ''}`}
+                            onClick={() => {
+                              setSelectedQuarter(opt.value);
+                              setQuarterDropdownOpen(false);
+                            }}
+                            role="menuitem"
+                          >
+                            <span>{opt.label}</span>
+                            {selectedQuarter === opt.value && (
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#003D7A"
+                                strokeWidth="2.5"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <polyline points="20 6 9 17 4 12" />
+                              </svg>
+                            )}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
             </div>
 
@@ -381,35 +384,48 @@ const Financials = () => {
                 ) : (
                   <div className="doc-cards-grid">
                     {filteredPresentations.map((item) => (
-                      <div key={item.id} className="doc-card presentation-card">
+                      <div
+                        key={item.id}
+                        className="doc-card presentation-card"
+                        onClick={() => handleDownload(item)}
+                        style={{ cursor: 'pointer' }}
+                        title={`Click to view/download ${item.title}`}
+                      >
                         <div className="doc-card-top">
-                          <div className="pdf-icon-badge" aria-hidden="true">
-                            <svg
-                              xmlns="http://www.w3.org/2000/svg"
-                              width="18"
-                              height="18"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="#DC2626"
-                              strokeWidth="2"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                            >
-                              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                              <polyline points="14 2 14 8 20 8" />
-                              <line x1="16" y1="13" x2="8" y2="13" />
-                              <line x1="16" y1="17" x2="8" y2="17" />
-                            </svg>
+                          <div className="doc-card-header-row">
+                            <div className="pdf-icon-badge" aria-hidden="true">
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="#DC2626"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                              </svg>
+                            </div>
                           </div>
                           <h5 className="doc-card-title">{item.title}</h5>
                         </div>
 
                         <div className="doc-card-bottom">
+                          <span className="doc-year-tag">PDF</span>
                           <button
                             type="button"
                             className="doc-download-btn"
                             aria-label={`Download ${item.title}`}
-                            onClick={() => handleDownload(item.title)}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleDownload(item);
+                            }}
+                            title="Download PDF"
                           >
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
@@ -434,12 +450,12 @@ const Financials = () => {
                 )
               ) : (
                 /* FY Grouped Layout for Quarterly Financial and Press Release */
-                filteredDataset.length === 0 ? (
+                groupedData.length === 0 ? (
                   <div className="no-docs-found">
                     <p>No documents found matching your criteria.</p>
                   </div>
                 ) : (
-                  filteredDataset.map((group) => (
+                  groupedData.map((group) => (
                     <div key={group.fy} className="fy-document-group">
                       {/* FY Header Bar */}
                       <div className="fy-group-header">
@@ -468,36 +484,75 @@ const Financials = () => {
                       {/* FY Documents Grid */}
                       <div className="doc-cards-grid">
                         {group.items.map((item) => (
-                          <div key={item.id} className="doc-card">
+                          <div
+                            key={item.id}
+                            className="doc-card"
+                            onClick={() => handleDownload(item)}
+                            style={{ cursor: 'pointer' }}
+                            title={`Click to view/download ${item.title}`}
+                          >
                             <div className="doc-card-top">
-                              <div className="pdf-icon-badge" aria-hidden="true">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="18"
-                                  height="18"
-                                  viewBox="0 0 24 24"
-                                  fill="none"
-                                  stroke="#DC2626"
-                                  strokeWidth="2"
-                                  strokeLinecap="round"
-                                  strokeLinejoin="round"
-                                >
-                                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                                  <polyline points="14 2 14 8 20 8" />
-                                  <line x1="16" y1="13" x2="8" y2="13" />
-                                  <line x1="16" y1="17" x2="8" y2="17" />
-                                </svg>
+                              <div className="doc-card-header-row">
+                                {item.type === 'audio' ? (
+                                  <div className="audio-icon-badge" aria-hidden="true" title="Audio Recording">
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="18"
+                                      height="18"
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="#2563EB"
+                                      strokeWidth="2"
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
+                                    >
+                                      <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                                      <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                      <line x1="12" y1="19" x2="12" y2="22" />
+                                    </svg>
+                                  </div>
+                                ) : (
+                                  <div className="pdf-icon-badge" aria-hidden="true" title="PDF Document">
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="18"
+                                      height="18"
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="#DC2626"
+                                      strokeWidth="2"
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
+                                    >
+                                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                      <polyline points="14 2 14 8 20 8" />
+                                      <line x1="16" y1="13" x2="8" y2="13" />
+                                      <line x1="16" y1="17" x2="8" y2="17" />
+                                    </svg>
+                                  </div>
+                                )}
+
+                                {item.quarter && (
+                                  <span className={`quarter-badge badge-${item.quarter.toLowerCase()}`}>
+                                    {item.quarter}
+                                  </span>
+                                )}
                               </div>
+
                               <h5 className="doc-card-title">{item.title}</h5>
                             </div>
 
                             <div className="doc-card-bottom">
-                              <span className="doc-year-tag">{item.year}</span>
+                              <span className="doc-year-tag">{item.period || item.year}</span>
                               <button
                                 type="button"
                                 className="doc-download-btn"
                                 aria-label={`Download ${item.title}`}
-                                onClick={() => handleDownload(item.title)}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  handleDownload(item);
+                                }}
+                                title={item.type === 'audio' ? 'Play / Download Audio' : 'Download PDF'}
                               >
                                 <svg
                                   xmlns="http://www.w3.org/2000/svg"

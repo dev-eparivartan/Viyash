@@ -10,8 +10,9 @@ const Reports = () => {
       year: 'FY 2024–25',
       subtitle: 'ESG Report',
       tags: ['GRI-Based', 'SBTi Aligned'],
-      meta: '48 pages · PDF · 4.2 MB',
-      downloadUrl: '#',
+      meta: '47 pages · PDF · 7.6 MB',
+      downloadUrl: '/files/Sustainability_Pdfs/tb_ESG/Viyash_ESG_report_2025.pdf',
+      fileName: 'Viyash_ESG_report_2025.pdf',
     },
     {
       id: 'fy23-24',
@@ -19,8 +20,9 @@ const Reports = () => {
       year: 'FY 2023–24',
       subtitle: 'ESG Report',
       tags: ['GRI-Based', 'SBTi Aligned'],
-      meta: '44 pages · PDF · 3.9 MB',
-      downloadUrl: '#',
+      meta: '81 pages · PDF · 4.3 MB',
+      downloadUrl: '/files/Sustainability_Pdfs/tb_ESG/Viyash_ESG_report_2024.pdf',
+      fileName: 'Viyash_ESG_report_2024.pdf',
     },
     {
       id: 'fy22-23',
@@ -28,8 +30,9 @@ const Reports = () => {
       year: 'FY 2022–23',
       subtitle: 'ESG Report',
       tags: ['GRI-Based', 'SBTi Aligned'],
-      meta: '40 pages · PDF · 3.5 MB',
-      downloadUrl: '#',
+      meta: '78 pages · PDF · 16.1 MB',
+      downloadUrl: '/files/Sustainability_Pdfs/tb_ESG/2022-23-ESG-REPORT.pdf',
+      fileName: '2022-23-ESG-REPORT.pdf',
     },
   ];
 
@@ -102,7 +105,10 @@ const Reports = () => {
                 <span className="report-meta">{report.meta}</span>
 
                 <a
-                  href={report.downloadUrl}
+                  href={encodeURI(report.downloadUrl)}
+                  download={report.fileName}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-download-pdf"
                   title={`Download ${report.year} ESG Report`}
                 >

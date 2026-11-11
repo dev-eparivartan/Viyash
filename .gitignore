@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Zip archives
+*.zip
+
+# Large static PDFs (hosted at https://viyash.whysocial.in/files/)
+/files/*
+!/files/manifest.json
+!/files/data/

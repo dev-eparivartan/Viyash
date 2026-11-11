@@ -114,6 +114,7 @@
   justify-content: space-between;
   box-sizing: border-box;
   min-height: 130px;
+  cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
 
@@ -158,9 +159,16 @@
   margin-top: 16px;
 }
 
-.policy-dash {
-  color: #98A2B3;
-  font-size: 14px;
+.policy-pdf-tag {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #F2F4F7;
+  color: #344054;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 4px;
+  line-height: 1.2;
 }
 
 .policy-download-btn {

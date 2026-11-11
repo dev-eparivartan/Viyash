@@ -2,6 +2,13 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import SecHeading from '../../../components/SecHeading/SecHeading';
 import './AnnualReports.css';
+import {
+  annualReportsList,
+  subsidiaryFinancialsList,
+  agmPostalBallotList,
+} from './annualReportsData';
+
+const ITEMS_PER_PAGE = 24;
 
 const AnnualReports = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -16,15 +23,6 @@ const AnnualReports = () => {
   const [yearDropdownOpen, setYearDropdownOpen] = useState(false);
 
   const yearDropdownRef = useRef(null);
-
-  const yearOptions = [
-    { value: 'all', label: 'All Years' },
-    { value: '2025-2026', label: 'FY 2025-2026' },
-    { value: '2024-2025', label: 'FY 2024-2025' },
-    { value: '2023-2024', label: 'FY 2023-2024' },
-    { value: '2022-2023', label: 'FY 2022-2023' },
-    { value: '2021-2022', label: 'FY 2021-2022' },
-  ];
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -50,165 +48,71 @@ const AnnualReports = () => {
     setSearchParams({ tab: tabId });
   };
 
-  // Mock Data for Tab 1: Annual Reports
-  const annualReportsData = [
-    {
-      fy: 'FY 2025–2026',
-      yearRange: '2025-2026',
-      items: [
-        { id: 'ar-1', title: 'Draft Viyash AOA', year: '2025-2026' },
-        { id: 'ar-2', title: 'MGT-7', year: '2025-2026' },
-        { id: 'ar-3', title: 'ESOP Disclosure 2025-26', year: '2025-2026' },
-        { id: 'ar-4', title: 'Business Responsibility and Sustainability Report FY 2025-26', year: '2025-2026' },
-        { id: 'ar-5', title: 'Annual Report FY 2025-26', year: '2025-2026' },
-      ],
-    },
-    {
-      fy: 'FY 2024–2025',
-      yearRange: '2024-2025',
-      items: [
-        { id: 'ar-6', title: 'MGT-7 2024-25', year: '2024-2025' },
-        { id: 'ar-7', title: 'ESOP Disclosure', year: '2024-2025' },
-        { id: 'ar-8', title: 'Business Responsibility and Sustainability Report FY 2024-25', year: '2024-2025' },
-        { id: 'ar-9', title: 'Annual Report FY 2024-25', year: '2024-2025' },
-      ],
-    },
-    {
-      fy: 'FY 2023–2024',
-      yearRange: '2023-2024',
-      items: [
-        { id: 'ar-10', title: 'MGT-7 2023-24', year: '2023-2024' },
-        { id: 'ar-11', title: 'Business Responsibility and Sustainability Report FY 23-24', year: '2023-2024' },
-        { id: 'ar-12', title: 'Annual Report 2023-24', year: '2023-2024' },
-      ],
-    },
-    {
-      fy: 'FY 2022–2023',
-      yearRange: '2022-2023',
-      items: [
-        { id: 'ar-13', title: 'Business Responsibility and Sustainability FY 22-23', year: '2022-2023' },
-        { id: 'ar-14', title: 'Postal ballot notice Sept 20, 2023', year: '2022-2023' },
-        { id: 'ar-15', title: 'MGT 7 2022-23', year: '2022-2023' },
-        { id: 'ar-16', title: 'Annual Report 2022-23', year: '2022-2023' },
-      ],
-    },
-    {
-      fy: 'FY 2021–2022',
-      yearRange: '2021-2022',
-      items: [
-        { id: 'ar-17', title: 'Postal Ballot Notice-November 10, 2022', year: '2021-2022' },
-        { id: 'ar-18', title: 'Certificate under 163(2)', year: '2021-2022' },
-        { id: 'ar-19', title: 'Business Responsibility Report FY 2021-22', year: '2021-2022' },
-        { id: 'ar-20', title: 'AGM Notice 2021-22', year: '2021-2022' },
-        { id: 'ar-21', title: 'Annual Report 2021-22', year: '2021-2022' },
-        { id: 'ar-22', title: 'Annual Return 2021-22', year: '2021-2022' },
-        { id: 'ar-23', title: 'Report FY 2021-22', year: '2021-2022' },
-        { id: 'ar-24', title: 'Postal Ballot Notice January 14, 2022', year: '2021-2022' },
-      ],
-    },
-  ];
-
-  // Mock Data for Tab 2: Subsidiary Financials
-  const subsidiaryFinancialsData = [
-    {
-      fy: 'FY 2025–2026',
-      yearRange: '2025-2026',
-      items: [
-        { id: 'sf-1', title: 'Alvira Animal Health Limited Ireland', year: '2025-2026' },
-        { id: 'sf-2', title: 'Alvira Animal Health Limited', year: '2025-2026' },
-        { id: 'sf-3', title: 'Alvira Animal Health UK Ltd', year: '2025-2026' },
-        { id: 'sf-4', title: 'Alvira Animal Health USA LLC', year: '2025-2026' },
-        { id: 'sf-5', title: 'Alvira Italia S.R.L', year: '2025-2026' },
-        { id: 'sf-6', title: 'Alvira NV (Formerly Known as Fendigo SA)', year: '2025-2026' },
-        { id: 'sf-7', title: 'Alvira Saude Animal Brasil Participacoes Ltda', year: '2025-2026' },
-        { id: 'sf-8', title: 'Alvira Saude Animal Ltda., Brazil', year: '2025-2026' },
-        { id: 'sf-9', title: 'Alvira_BV (Formerly Known as Fendigo BV)', year: '2025-2026' },
-        { id: 'sf-10', title: 'Appco Pharma LLC, USA', year: '2025-2026' },
-        { id: 'sf-11', title: 'Bremer Pharma GmbH', year: '2025-2026' },
-        { id: 'sf-12', title: 'Expeden Distribuidora De Produtos Veterinarios Ltda', year: '2025-2026' },
-        { id: 'sf-13', title: 'Laboratorios Karizoo S.A D.E C.V (Mexico)', year: '2025-2026' },
-        { id: 'sf-14', title: 'Laboratorios Karizoo S.A', year: '2025-2026' },
-        { id: 'sf-15', title: 'N-VET AB', year: '2025-2026' },
-        { id: 'sf-16', title: 'Phytotherapic Solutions S', year: '2025-2026' },
-        { id: 'sf-17', title: 'Provet Veterinar Urunleri San Ve Tic A S', year: '2025-2026' },
-        { id: 'sf-18', title: 'Topkim Tapikapi Ilac Promos Sanayi Ve Ticaret A S', year: '2025-2026' },
-        { id: 'sf-19', title: 'Vila Vina Participacions S.L', year: '2025-2026' },
-      ],
-    },
-    {
-      fy: 'FY 2024–2025',
-      yearRange: '2024-2025',
-      items: [
-        { id: 'sf-20', title: 'SRL Signed FS FY-25', year: '2024-2025' },
-        { id: 'sf-21', title: 'AAHL, India FS FY-2025', year: '2024-2025' },
-        { id: 'sf-22', title: 'ESOP Trust FS FY 2025', year: '2024-2025' },
-        { id: 'sf-23', title: 'Alvira UK FS FY 2024-25', year: '2024-2025' },
-        { id: 'sf-24', title: 'Alvira USA FS FY 2024-25', year: '2024-2025' },
-      ],
-    },
-  ];
-
-  // Mock Data for Tab 3: AGM / Postal Ballot
-  const agmData = [
-    {
-      fy: 'FY 2025–2026',
-      yearRange: '2025-2026',
-      items: [
-        { id: 'agm-1', title: 'AGM Notice FY 2025-26', year: '2025-2026' },
-        { id: 'agm-2', title: 'Postal Ballot Notice Oct 2025', year: '2025-2026' },
-        { id: 'agm-3', title: 'Scrutinizer Report 2025-26', year: '2025-2026' },
-        { id: 'agm-4', title: 'Voting Results AGM 2025', year: '2025-2026' },
-      ],
-    },
-    {
-      fy: 'FY 2024–2025',
-      yearRange: '2024-2025',
-      items: [
-        { id: 'agm-5', title: 'AGM Notice FY 2024-25', year: '2024-2025' },
-        { id: 'agm-6', title: 'Postal Ballot Notice Sept 2024', year: '2024-2025' },
-        { id: 'agm-7', title: 'Scrutinizer Report 2024-25', year: '2024-2025' },
-        { id: 'agm-8', title: 'Voting Results AGM 2024', year: '2024-2025' },
-      ],
-    },
-    {
-      fy: 'FY 2023–2024',
-      yearRange: '2023-2024',
-      items: [
-        { id: 'agm-9', title: 'AGM Notice 2023-24', year: '2023-2024' },
-        { id: 'agm-10', title: 'Scrutinizer Report 2023-24', year: '2023-2024' },
-        { id: 'agm-11', title: 'Voting Results 2023-24', year: '2023-2024' },
-      ],
-    },
-  ];
-
   // Pick dataset based on active tab
   const activeDataset = useMemo(() => {
-    if (activeTab === 'financials') return subsidiaryFinancialsData;
-    if (activeTab === 'agm') return agmData;
-    return annualReportsData;
+    if (activeTab === 'financials') return subsidiaryFinancialsList;
+    if (activeTab === 'agm') return agmPostalBallotList;
+    return annualReportsList;
   }, [activeTab]);
 
-  // Filter dataset by year and search query
-  const filteredDataset = useMemo(() => {
-    return activeDataset
-      .map((group) => {
-        if (selectedYear !== 'all' && group.yearRange !== selectedYear) {
-          return null;
-        }
+  // Dynamically compute year options based on the active dataset
+  const yearOptions = useMemo(() => {
+    const allPeriods = activeDataset
+      .map((item) => item.period)
+      .filter((p) => p && p !== 'General');
+    const uniquePeriods = Array.from(new Set(allPeriods)).sort((a, b) => b.localeCompare(a));
 
-        const filteredItems = group.items.filter((item) =>
-          item.title.toLowerCase().includes(searchQuery.toLowerCase())
-        );
+    const options = [{ value: 'all', label: 'All Years' }];
+    uniquePeriods.forEach((p) => {
+      options.push({ value: p, label: `FY ${p}` });
+    });
 
-        if (filteredItems.length === 0) return null;
+    if (activeDataset.some((item) => item.period === 'General')) {
+      options.push({ value: 'General', label: 'General' });
+    }
 
-        return {
-          ...group,
-          items: filteredItems,
-        };
-      })
-      .filter(Boolean);
+    return options;
+  }, [activeDataset]);
+
+  // Filter dataset by selected year and search query
+  const filteredList = useMemo(() => {
+    return activeDataset.filter((item) => {
+      const yearMatch = selectedYear === 'all' || item.period === selectedYear;
+      const searchMatch =
+        !searchQuery || item.title.toLowerCase().includes(searchQuery.toLowerCase());
+      return yearMatch && searchMatch;
+    });
   }, [activeDataset, selectedYear, searchQuery]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredList.length / ITEMS_PER_PAGE));
+
+  // Paginated items (24 per page)
+  const paginatedItems = useMemo(() => {
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredList.slice(start, start + ITEMS_PER_PAGE);
+  }, [filteredList, currentPage]);
+
+  // Group paginated items by FY / Period for card section headings
+  const groupedData = useMemo(() => {
+    const groups = {};
+    paginatedItems.forEach((item) => {
+      const key = item.period || 'General';
+      if (!groups[key]) groups[key] = [];
+      groups[key].push(item);
+    });
+
+    return Object.entries(groups)
+      .sort((a, b) => {
+        if (a[0] === 'General') return 1;
+        if (b[0] === 'General') return -1;
+        return b[0].localeCompare(a[0]);
+      })
+      .map(([period, items]) => ({
+        fy: period === 'General' ? 'General' : `FY ${period}`,
+        yearRange: period,
+        items,
+      }));
+  }, [paginatedItems]);
 
   // Tab Title helper
   const getTabTitle = () => {
@@ -217,12 +121,13 @@ const AnnualReports = () => {
     return 'Annual Reports';
   };
 
-  const handleDownload = (itemTitle) => {
-    // Demo download alert or anchor trigger
-    const dummyPdfUrl = '#';
+  const handleDownload = (item) => {
+    if (!item || !item.filePath) return;
     const link = document.createElement('a');
-    link.href = dummyPdfUrl;
-    link.download = `${itemTitle.replace(/\s+/g, '_')}.pdf`;
+    link.href = encodeURI(item.filePath);
+    link.download = item.file || `${item.title.replace(/\s+/g, '_')}.pdf`;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -290,7 +195,10 @@ const AnnualReports = () => {
                     type="text"
                     placeholder="Search documents..."
                     value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onChange={(e) => {
+                      setSearchQuery(e.target.value);
+                      setCurrentPage(1);
+                    }}
                     className="search-control-input"
                   />
                 </div>
@@ -350,6 +258,7 @@ const AnnualReports = () => {
                           onClick={() => {
                             setSelectedYear(opt.value);
                             setYearDropdownOpen(false);
+                            setCurrentPage(1);
                           }}
                           role="menuitem"
                         >
@@ -379,12 +288,12 @@ const AnnualReports = () => {
 
             {/* Document Groups Body */}
             <div className="card-content-body">
-              {filteredDataset.length === 0 ? (
+              {groupedData.length === 0 ? (
                 <div className="no-docs-found">
                   <p>No documents found matching your criteria.</p>
                 </div>
               ) : (
-                filteredDataset.map((group) => (
+                groupedData.map((group) => (
                   <div key={group.fy} className="fy-document-group">
                     {/* FY Header Bar */}
                     <div className="fy-group-header">
@@ -413,7 +322,13 @@ const AnnualReports = () => {
                     {/* FY Documents Grid */}
                     <div className="doc-cards-grid">
                       {group.items.map((item) => (
-                        <div key={item.id} className="doc-card">
+                        <div
+                          key={item.id}
+                          className="doc-card"
+                          onClick={() => handleDownload(item)}
+                          style={{ cursor: 'pointer' }}
+                          title={`Click to view/download ${item.title}`}
+                        >
                           <div className="doc-card-top">
                             <div className="pdf-icon-badge" aria-hidden="true">
                               <svg
@@ -442,7 +357,10 @@ const AnnualReports = () => {
                               type="button"
                               className="doc-download-btn"
                               aria-label={`Download ${item.title}`}
-                              onClick={() => handleDownload(item.title)}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleDownload(item);
+                              }}
                             >
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
@@ -470,38 +388,40 @@ const AnnualReports = () => {
             </div>
 
             {/* Pagination Controls */}
-            <div className="card-pagination-bar">
-              <button
-                type="button"
-                className="pagination-btn prev-btn"
-                disabled={currentPage === 1}
-                onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
-              >
-                &larr; Previous
-              </button>
+            {totalPages > 1 && (
+              <div className="card-pagination-bar">
+                <button
+                  type="button"
+                  className="pagination-btn prev-btn"
+                  disabled={currentPage === 1}
+                  onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+                >
+                  &larr; Previous
+                </button>
 
-              <div className="pagination-numbers">
-                {[1, 2, 3, 4, 5].map((pageNum) => (
-                  <button
-                    key={pageNum}
-                    type="button"
-                    className={`page-num-btn ${currentPage === pageNum ? 'active' : ''}`}
-                    onClick={() => setCurrentPage(pageNum)}
-                  >
-                    {pageNum}
-                  </button>
-                ))}
+                <div className="pagination-numbers">
+                  {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
+                    <button
+                      key={pageNum}
+                      type="button"
+                      className={`page-num-btn ${currentPage === pageNum ? 'active' : ''}`}
+                      onClick={() => setCurrentPage(pageNum)}
+                    >
+                      {pageNum}
+                    </button>
+                  ))}
+                </div>
+
+                <button
+                  type="button"
+                  className="pagination-btn next-btn"
+                  disabled={currentPage === totalPages}
+                  onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))}
+                >
+                  Next &rarr;
+                </button>
               </div>
-
-              <button
-                type="button"
-                className="pagination-btn next-btn"
-                disabled={currentPage === 5}
-                onClick={() => setCurrentPage((prev) => Math.min(prev + 1, 5))}
-              >
-                Next &rarr;
-              </button>
-            </div>
+            )}
           </div>
         </div>
       </section>

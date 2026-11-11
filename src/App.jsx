@@ -33,6 +33,7 @@ function App() {
       <Routes>
         {/* Main Routes */}
         <Route path="/" element={<Home />} />
+        <Route path="/about" element={<AboutUs />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/contact-us" element={<Contact />} />
         <Route path="/careers" element={<Careers />} />
@@ -59,17 +60,28 @@ function App() {
         <Route path="/research" element={<Research />} />
 
         {/* Investors & Annual Reports Routes */}
-        <Route path="/investors/annual-reports" element={<AnnualReports />} />        <Route path="/investors/financials" element={<Financials />} />
+        <Route path="/investors/annual-reports" element={<AnnualReports />} />
+        <Route path="/annual-reports" element={<AnnualReports />} />
+        <Route path="/investors/financials" element={<Financials />} />
+        <Route path="/financials" element={<Financials />} />
+        <Route path="/financial" element={<Financials />} />
         <Route path="/investors/corporate-governance" element={<CopGovernance />} />
+        <Route path="/corporate-governance" element={<CopGovernance />} />
+        <Route path="/cop-governance" element={<CopGovernance />} />
+        <Route path="/CorporateGovernance" element={<CopGovernance />} />
         <Route path="/investors/disclosure-under-regulation-46" element={<Regulation />} />
         <Route path="/investors/stock-exchange-correspondence" element={<StockExchange />} />
         <Route path="/stock-exchange" element={<StockExchange />} />
+        <Route path="/stock-exchange-correspondence" element={<StockExchange />} />
         <Route path="/shareholder-information" element={<StakeHolderInfo />} />
         <Route path="/investors/shareholder-information" element={<StakeHolderInfo />} />
         <Route path="/stakeholder-info" element={<StakeHolderInfo />} />
         <Route path="/stakeholder-information" element={<StakeHolderInfo />} />
         <Route path="/investors/investor-contacts" element={<InvestorsContact />} />
+        <Route path="/investor-contacts" element={<InvestorsContact />} />
         <Route path="/investors/composite-scheme-of-arrangement" element={<SchemeOfArrangement />} />
+        <Route path="/composite-scheme-of-arrangement" element={<SchemeOfArrangement />} />
+        <Route path="/scheme-of-arrangement" element={<SchemeOfArrangement />} />
 
         {/* Fallback Catch-all Route */}
         <Route path="*" element={<Navigate to="/" replace />} />

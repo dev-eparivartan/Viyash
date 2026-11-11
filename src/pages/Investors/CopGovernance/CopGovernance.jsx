@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import SecHeading from '../../../components/SecHeading/SecHeading';
+import policiesList from './policiesData';
 import './CopGovernance.css';
 
 /* ── Director Images from assets ─────────────────────────────────────────── */
@@ -16,50 +17,30 @@ import imgAbhiroop from './assets/Image-9.b508670264573efad845.webp';
 
 const CopGovernance = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialTab = searchParams.get('tab') || 'policies';
+  const tabParam = (searchParams.get('tab') || '').toLowerCase();
+  const initialTab =
+    tabParam === 'board' || tabParam.includes('board') || tabParam.includes('director')
+      ? 'board'
+      : 'policies';
 
-  const [activeTab, setActiveTab] = useState(
-    initialTab === 'board' ? 'board' : 'policies'
-  );
+  const [activeTab, setActiveTab] = useState(initialTab);
 
   const handleTabChange = (tabId) => {
     setActiveTab(tabId);
     setSearchParams({ tab: tabId });
   };
 
-  const handleDownload = (title) => {
-    const dummyPdfUrl = '#';
+  const handleDownload = (item) => {
+    if (!item || !item.filePath) return;
     const link = document.createElement('a');
-    link.href = dummyPdfUrl;
-    link.download = `${title.replace(/\s+/g, '_')}.pdf`;
+    link.href = encodeURI(item.filePath);
+    link.download = item.fileName || `${item.title.replace(/\s+/g, '_')}.pdf`;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
   };
-
-  // Policies List
-  const policiesList = [
-    { id: 1, title: 'CSR Projects Report' },
-    { id: 2, title: 'Policy on Related Party Transactions' },
-    { id: 3, title: 'Policy on Determination of Material Subsidiaries' },
-    { id: 4, title: 'Policy on Determination of Materiality for Disclosure of Events or Information' },
-    { id: 5, title: 'Risk Management Policy' },
-    { id: 6, title: "Policy on Director's Appointment and Remuneration" },
-    { id: 7, title: 'Dividend Distribution Policy' },
-    { id: 8, title: 'Policy on Preservation and Archival of Documents' },
-    { id: 9, title: 'Code of Conduct for Fair Disclosure of Unpublished Price Sensitive Information' },
-    { id: 10, title: 'Whistle Blower Policy' },
-    { id: 11, title: 'Code of Conduct for Prohibition of Insider Trading' },
-    { id: 12, title: 'Board Diversity Policy' },
-    { id: 13, title: 'Policy on Prevention of Harassment and Discrimination' },
-    { id: 14, title: 'Corporate Social Responsibility (CSR) Policy' },
-    { id: 15, title: 'Prevention of Sexual Harassment (POSH) Policy' },
-    { id: 16, title: 'Sequent ESOP Policy 2020' },
-    { id: 17, title: 'Code of Conduct and Ethics for Board of Directors' },
-    { id: 18, title: 'Familiarization Programme for Independent Directors' },
-    { id: 19, title: 'Terms and Conditions for Independent Directors' },
-    { id: 20, title: 'Viyash scientific Limited Employee Stock Option scheme 2026' },
-  ];
 
   // Directors List
   const directorsList = [
@@ -119,10 +100,20 @@ const CopGovernance = () => {
             {activeTab === 'policies' ? (
               /* Policies View */
               <div className="copgov-card-body">
-                <h3 className="copgov-section-title">Policies</h3>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px' }}>
+                  <h3 className="copgov-section-title" style={{ margin: 0 }}>Policies</h3>
+                  <span style={{ fontSize: '12px', fontWeight: 600, color: '#003D7A', background: '#EBF3FA', padding: '4px 10px', borderRadius: '12px' }}>
+                    {policiesList.length} Policies
+                  </span>
+                </div>
                 <div className="policies-cards-grid">
                   {policiesList.map((item) => (
-                    <div key={item.id} className="policy-card">
+                    <div
+                      key={item.id}
+                      className="policy-card"
+                      onClick={() => handleDownload(item)}
+                      title={`Click to open/download ${item.title}`}
+                    >
                       <div className="policy-card-top">
                         <div className="policy-pdf-badge">
                           <svg
@@ -146,12 +137,16 @@ const CopGovernance = () => {
                       </div>
 
                       <div className="policy-card-bottom">
-                        <span className="policy-dash">-</span>
+                        <span className="policy-pdf-tag">PDF</span>
                         <button
                           type="button"
                           className="policy-download-btn"
                           aria-label={`Download ${item.title}`}
-                          onClick={() => handleDownload(item.title)}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleDownload(item);
+                          }}
+                          title="Download PDF"
                         >
                           <svg
                             xmlns="http://www.w3.org/2000/svg"

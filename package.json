@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "generate:manifest": "node scripts/generateFilesManifest.js",
+    "build": "node scripts/generateFilesManifest.js && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
