@@ -4,6 +4,16 @@
 export const quarterlyFinancialList = [
   {
     "id": "qf-1",
+    "title": "Call Transcript",
+    "quarter": "Q2",
+    "period": "2026-2027",
+    "year": "2026-2027",
+    "type": "pdf",
+    "fileName": "TranscriptsignedQ22627.pdf",
+    "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/TranscriptsignedQ22627.pdf"
+  },
+  {
+    "id": "qf-2",
     "title": "Earnings call audio recording",
     "quarter": "Q2",
     "period": "2026-2027",
@@ -13,7 +23,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Earnings_call_Audio_Recording.mp3"
   },
   {
-    "id": "qf-2",
+    "id": "qf-3",
     "title": "Investor Presentation",
     "quarter": "Q2",
     "period": "2026-2027",
@@ -23,7 +33,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q2FY27.pdf"
   },
   {
-    "id": "qf-3",
+    "id": "qf-4",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2026-2027",
@@ -33,7 +43,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsNovember.pdf"
   },
   {
-    "id": "qf-4",
+    "id": "qf-5",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -43,7 +53,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Transcriptsigned2627.pdf"
   },
   {
-    "id": "qf-5",
+    "id": "qf-6",
     "title": "Earnings call audio recording",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -53,7 +63,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/EarningsCallQ12627.mp3"
   },
   {
-    "id": "qf-6",
+    "id": "qf-7",
     "title": "Investor Presentation",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -63,7 +73,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q1FY27.pdf"
   },
   {
-    "id": "qf-7",
+    "id": "qf-8",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -73,7 +83,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsAugust.pdf"
   },
   {
-    "id": "qf-8",
+    "id": "qf-9",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -83,7 +93,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/CallTranscript-Q4.pdf"
   },
   {
-    "id": "qf-9",
+    "id": "qf-10",
     "title": "Earnings call audio recording",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -93,7 +103,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Earnings-call-audio-recording0526.mp3"
   },
   {
-    "id": "qf-10",
+    "id": "qf-11",
     "title": "Investor Presentation",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -103,7 +113,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Investor-Presentation-Q4-2526.pdf"
   },
   {
-    "id": "qf-11",
+    "id": "qf-12",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -113,7 +123,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/IFQF4-Quarterly_Financial_4.pdf"
   },
   {
-    "id": "qf-12",
+    "id": "qf-13",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -123,7 +133,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_1.pdf"
   },
   {
-    "id": "qf-13",
+    "id": "qf-14",
     "title": "Earnings Call Recording",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -133,7 +143,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_2.mp3"
   },
   {
-    "id": "qf-14",
+    "id": "qf-15",
     "title": "Investor Presentation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -143,7 +153,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_3.pdf"
   },
   {
-    "id": "qf-15",
+    "id": "qf-16",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -153,7 +163,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_4.pdf"
   },
   {
-    "id": "qf-16",
+    "id": "qf-17",
     "title": "Revised Earnings Call Intimation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -163,7 +173,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_5.pdf"
   },
   {
-    "id": "qf-17",
+    "id": "qf-18",
     "title": "Earnings Call Intimation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -173,7 +183,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_6.pdf"
   },
   {
-    "id": "qf-18",
+    "id": "qf-19",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -183,7 +193,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_7.pdf"
   },
   {
-    "id": "qf-19",
+    "id": "qf-20",
     "title": "Earning call Recording",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -193,7 +203,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_8.mp3"
   },
   {
-    "id": "qf-20",
+    "id": "qf-21",
     "title": "Revised Investor call conference Intimation Nov 19, 2025",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -203,7 +213,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_9.pdf"
   },
   {
-    "id": "qf-21",
+    "id": "qf-22",
     "title": "Investor Presentation Q2 FY26",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -213,7 +223,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_10.pdf"
   },
   {
-    "id": "qf-22",
+    "id": "qf-23",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -223,7 +233,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_11.pdf"
   },
   {
-    "id": "qf-23",
+    "id": "qf-24",
     "title": "Investor call conferences Intimation Nov 17, 2025",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -233,7 +243,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_12.pdf"
   },
   {
-    "id": "qf-24",
+    "id": "qf-25",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -243,7 +253,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_13.pdf"
   },
   {
-    "id": "qf-25",
+    "id": "qf-26",
     "title": "Earning call Audio Recording",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -253,7 +263,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_14.mp3"
   },
   {
-    "id": "qf-26",
+    "id": "qf-27",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -263,7 +273,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_15.pdf"
   },
   {
-    "id": "qf-27",
+    "id": "qf-28",
     "title": "Investor Presentation Q1 FY26",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -273,7 +283,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_16.pdf"
   },
   {
-    "id": "qf-28",
+    "id": "qf-29",
     "title": "Investor call conference intimation Aug 11, 2025",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -283,7 +293,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_17.pdf"
   },
   {
-    "id": "qf-29",
+    "id": "qf-30",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -293,7 +303,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_18.pdf"
   },
   {
-    "id": "qf-30",
+    "id": "qf-31",
     "title": "Earning Call Audio Recording",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -303,7 +313,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_19.mp3"
   },
   {
-    "id": "qf-31",
+    "id": "qf-32",
     "title": "Investor Presentation Q4 FY 25",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -313,7 +323,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_20.pdf"
   },
   {
-    "id": "qf-32",
+    "id": "qf-33",
     "title": "Financial Results FY 2024-25",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -323,7 +333,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_21.pdf"
   },
   {
-    "id": "qf-33",
+    "id": "qf-34",
     "title": "Investor Conference intimation 21st May 2025",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -333,7 +343,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_22.pdf"
   },
   {
-    "id": "qf-34",
+    "id": "qf-35",
     "title": "Call transcript",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -343,7 +353,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_23.pdf"
   },
   {
-    "id": "qf-35",
+    "id": "qf-36",
     "title": "Investor Call Recording",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -353,7 +363,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_24.mp3"
   },
   {
-    "id": "qf-36",
+    "id": "qf-37",
     "title": "Newspaper Publication for Q3 Financial results",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -363,7 +373,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_25.pdf"
   },
   {
-    "id": "qf-37",
+    "id": "qf-38",
     "title": "Financials",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -373,7 +383,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_26.pdf"
   },
   {
-    "id": "qf-38",
+    "id": "qf-39",
     "title": "Investor Presentation",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -383,7 +393,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_27.pdf"
   },
   {
-    "id": "qf-39",
+    "id": "qf-40",
     "title": "Call transcript",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -393,7 +403,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_28.pdf"
   },
   {
-    "id": "qf-40",
+    "id": "qf-41",
     "title": "Newspaper",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -403,7 +413,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_29.pdf"
   },
   {
-    "id": "qf-41",
+    "id": "qf-42",
     "title": "Financial",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -413,7 +423,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_30.pdf"
   },
   {
-    "id": "qf-42",
+    "id": "qf-43",
     "title": "Investor presentation",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -423,7 +433,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_31.pdf"
   },
   {
-    "id": "qf-43",
+    "id": "qf-44",
     "title": "Investor call recording",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -433,7 +443,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_32.mp3"
   },
   {
-    "id": "qf-44",
+    "id": "qf-45",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -443,7 +453,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_33.pdf"
   },
   {
-    "id": "qf-45",
+    "id": "qf-46",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -453,7 +463,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_34.mp3"
   },
   {
-    "id": "qf-46",
+    "id": "qf-47",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -463,7 +473,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_35.pdf"
   },
   {
-    "id": "qf-47",
+    "id": "qf-48",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -473,7 +483,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_36.pdf"
   },
   {
-    "id": "qf-48",
+    "id": "qf-49",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -483,7 +493,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_37.pdf"
   },
   {
-    "id": "qf-49",
+    "id": "qf-50",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -493,7 +503,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_38.pdf"
   },
   {
-    "id": "qf-50",
+    "id": "qf-51",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -503,7 +513,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_39.mp3"
   },
   {
-    "id": "qf-51",
+    "id": "qf-52",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -513,7 +523,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_40.pdf"
   },
   {
-    "id": "qf-52",
+    "id": "qf-53",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -523,7 +533,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_41.pdf"
   },
   {
-    "id": "qf-53",
+    "id": "qf-54",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -533,7 +543,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_42.pdf"
   },
   {
-    "id": "qf-54",
+    "id": "qf-55",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -543,7 +553,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_43.mp3"
   },
   {
-    "id": "qf-55",
+    "id": "qf-56",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -553,7 +563,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_44.pdf"
   },
   {
-    "id": "qf-56",
+    "id": "qf-57",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -563,7 +573,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_45.pdf"
   },
   {
-    "id": "qf-57",
+    "id": "qf-58",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -573,7 +583,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_46.pdf"
   },
   {
-    "id": "qf-58",
+    "id": "qf-59",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -583,7 +593,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_47.mp3"
   },
   {
-    "id": "qf-59",
+    "id": "qf-60",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -593,7 +603,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_48.pdf"
   },
   {
-    "id": "qf-60",
+    "id": "qf-61",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -603,7 +613,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_49.pdf"
   },
   {
-    "id": "qf-61",
+    "id": "qf-62",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -613,7 +623,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_50.pdf"
   },
   {
-    "id": "qf-62",
+    "id": "qf-63",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -623,7 +633,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_51.mp3"
   },
   {
-    "id": "qf-63",
+    "id": "qf-64",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -633,7 +643,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_52.pdf"
   },
   {
-    "id": "qf-64",
+    "id": "qf-65",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -643,7 +653,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_53.pdf"
   },
   {
-    "id": "qf-65",
+    "id": "qf-66",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -653,7 +663,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_54.pdf"
   },
   {
-    "id": "qf-66",
+    "id": "qf-67",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -663,7 +673,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_55.mp3"
   },
   {
-    "id": "qf-67",
+    "id": "qf-68",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -673,7 +683,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_56.pdf"
   },
   {
-    "id": "qf-68",
+    "id": "qf-69",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -683,7 +693,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_57.pdf"
   },
   {
-    "id": "qf-69",
+    "id": "qf-70",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -693,7 +703,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_58.pdf"
   },
   {
-    "id": "qf-70",
+    "id": "qf-71",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -703,7 +713,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_59.mp3"
   },
   {
-    "id": "qf-71",
+    "id": "qf-72",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -713,7 +723,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_60.pdf"
   },
   {
-    "id": "qf-72",
+    "id": "qf-73",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -723,7 +733,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_61.pdf"
   },
   {
-    "id": "qf-73",
+    "id": "qf-74",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -733,7 +743,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_62.pdf"
   },
   {
-    "id": "qf-74",
+    "id": "qf-75",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -743,7 +753,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_63.mp3"
   },
   {
-    "id": "qf-75",
+    "id": "qf-76",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -753,7 +763,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_64.pdf"
   },
   {
-    "id": "qf-76",
+    "id": "qf-77",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -763,7 +773,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_65.pdf"
   },
   {
-    "id": "qf-77",
+    "id": "qf-78",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -773,7 +783,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_66.pdf"
   },
   {
-    "id": "qf-78",
+    "id": "qf-79",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -783,7 +793,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_67.mp3"
   },
   {
-    "id": "qf-79",
+    "id": "qf-80",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -793,7 +803,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_68.pdf"
   },
   {
-    "id": "qf-80",
+    "id": "qf-81",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -803,7 +813,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_69.pdf"
   },
   {
-    "id": "qf-81",
+    "id": "qf-82",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -813,7 +823,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_70.pdf"
   },
   {
-    "id": "qf-82",
+    "id": "qf-83",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -823,7 +833,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_71.pdf"
   },
   {
-    "id": "qf-83",
+    "id": "qf-84",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -833,7 +843,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_72.pdf"
   },
   {
-    "id": "qf-84",
+    "id": "qf-85",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -843,7 +853,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_73.pdf"
   },
   {
-    "id": "qf-85",
+    "id": "qf-86",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -853,7 +863,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_74.pdf"
   },
   {
-    "id": "qf-86",
+    "id": "qf-87",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -863,7 +873,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_75.pdf"
   },
   {
-    "id": "qf-87",
+    "id": "qf-88",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -873,7 +883,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_76.pdf"
   },
   {
-    "id": "qf-88",
+    "id": "qf-89",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -883,7 +893,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_77.pdf"
   },
   {
-    "id": "qf-89",
+    "id": "qf-90",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -893,7 +903,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_78.pdf"
   },
   {
-    "id": "qf-90",
+    "id": "qf-91",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -903,7 +913,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_79.pdf"
   },
   {
-    "id": "qf-91",
+    "id": "qf-92",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -913,7 +923,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_80.mp3"
   },
   {
-    "id": "qf-92",
+    "id": "qf-93",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -923,7 +933,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_81.pdf"
   },
   {
-    "id": "qf-93",
+    "id": "qf-94",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -933,7 +943,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_82.pdf"
   },
   {
-    "id": "qf-94",
+    "id": "qf-95",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -943,7 +953,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_83.pdf"
   },
   {
-    "id": "qf-95",
+    "id": "qf-96",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -953,7 +963,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_84.pdf"
   },
   {
-    "id": "qf-96",
+    "id": "qf-97",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -963,7 +973,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_85.pdf"
   },
   {
-    "id": "qf-97",
+    "id": "qf-98",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -973,7 +983,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_86.pdf"
   },
   {
-    "id": "qf-98",
+    "id": "qf-99",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -983,7 +993,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_87.pdf"
   },
   {
-    "id": "qf-99",
+    "id": "qf-100",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -993,7 +1003,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_88.pdf"
   },
   {
-    "id": "qf-100",
+    "id": "qf-101",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -1003,7 +1013,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_89.pdf"
   },
   {
-    "id": "qf-101",
+    "id": "qf-102",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -1013,7 +1023,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_90.pdf"
   },
   {
-    "id": "qf-102",
+    "id": "qf-103",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -1023,7 +1033,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_91.pdf"
   },
   {
-    "id": "qf-103",
+    "id": "qf-104",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -1033,7 +1043,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_92.pdf"
   },
   {
-    "id": "qf-104",
+    "id": "qf-105",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -1043,7 +1053,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_93.pdf"
   },
   {
-    "id": "qf-105",
+    "id": "qf-106",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1053,7 +1063,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_94.pdf"
   },
   {
-    "id": "qf-106",
+    "id": "qf-107",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1063,7 +1073,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_95.pdf"
   },
   {
-    "id": "qf-107",
+    "id": "qf-108",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1073,7 +1083,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_96.pdf"
   },
   {
-    "id": "qf-108",
+    "id": "qf-109",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1083,7 +1093,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_97.pdf"
   },
   {
-    "id": "qf-109",
+    "id": "qf-110",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1093,7 +1103,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_98.pdf"
   },
   {
-    "id": "qf-110",
+    "id": "qf-111",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1103,7 +1113,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_99.pdf"
   },
   {
-    "id": "qf-111",
+    "id": "qf-112",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2019-2020",
