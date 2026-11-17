@@ -214,7 +214,7 @@ const CopGovernance = () => {
                           </tr>
                           <tr>
                             <td className="col-num">3</td>
-                            <td className="col-name">Mr. Anuj Poddar</td>
+                            <td className="col-name">Mr. Abhiroop Jayanthi</td>
                             <td className="col-role">Non-Executive Director, Member</td>
                           </tr>
                           <tr>
@@ -243,7 +243,7 @@ const CopGovernance = () => {
                           </tr>
                           <tr>
                             <td className="col-num">3</td>
-                            <td className="col-name">Mr. Anuj Poddar</td>
+                            <td className="col-name">Mr. Amit Jain</td>
                             <td className="col-role">Member</td>
                           </tr>
                         </tbody>
@@ -310,7 +310,7 @@ const CopGovernance = () => {
                         <tbody>
                           <tr>
                             <td className="col-num">1</td>
-                            <td className="col-name">Mr. Anuj Poddar</td>
+                            <td className="col-name">Mr. Abhiroop Jayanthi</td>
                             <td className="col-role">Chairman</td>
                           </tr>
                           <tr>

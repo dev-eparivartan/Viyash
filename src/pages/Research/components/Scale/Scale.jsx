@@ -5,7 +5,7 @@ import './Scale.css';
 const Scale = () => {
   const topStats = [
     {
-      num: '350+',
+      num: '335+',
       label: 'Scientists',
       sub: '20+ PhDs',
       icon: (

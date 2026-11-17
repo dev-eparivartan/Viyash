@@ -74,6 +74,9 @@ const ArrowUpIcon = () => (
 );
 
 const FAQ = () => {
+  // FAQs hidden across all pages per user request
+  return null;
+
   // First item open by default
   const [openId, setOpenId] = useState(1);
 

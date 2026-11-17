@@ -26,6 +26,9 @@ dist-ssr
 # Zip archives
 *.zip
 
+# Temporary updates bundle
+updates/
+
 # Large static PDFs (hosted at https://viyash.whysocial.in/files/)
 /files/*
 !/files/manifest.json

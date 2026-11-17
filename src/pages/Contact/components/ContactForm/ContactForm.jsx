@@ -610,7 +610,7 @@ const ContactForm = () => {
         <div className="contact-form-header">
           <SecHeading
             title="Get in Touch"
-            description="All enquiries are acknowledged within 24 hours on business days"
+            description=""
             descAlign="center"
           />
         </div>

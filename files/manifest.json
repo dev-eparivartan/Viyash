@@ -4,12 +4,42 @@
     "tabPrefix": "tb_",
     "labelPrefix": "lb_"
   },
-  "generatedAt": "2026-11-11T20:10:28.765Z",
+  "generatedAt": "2026-11-17T10:18:45.159Z",
   "pages": {
     "financials": {
       "quarterly_financial": [
         {
           "id": "qf-1",
+          "title": "Earnings call audio recording",
+          "quarter": "Q2",
+          "period": "2026-2027",
+          "year": "2026-2027",
+          "type": "audio",
+          "fileName": "Earnings_call_Audio_Recording.mp3",
+          "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Earnings_call_Audio_Recording.mp3"
+        },
+        {
+          "id": "qf-2",
+          "title": "Investor Presentation",
+          "quarter": "Q2",
+          "period": "2026-2027",
+          "year": "2026-2027",
+          "type": "pdf",
+          "fileName": "Investor-Presentation-Q2FY27.pdf",
+          "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q2FY27.pdf"
+        },
+        {
+          "id": "qf-3",
+          "title": "Signed Financials",
+          "quarter": "Q2",
+          "period": "2026-2027",
+          "year": "2026-2027",
+          "type": "pdf",
+          "fileName": "SignedFinancialsNovember.pdf",
+          "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsNovember.pdf"
+        },
+        {
+          "id": "qf-4",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2026-2027",
@@ -19,7 +49,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Transcriptsigned2627.pdf"
         },
         {
-          "id": "qf-2",
+          "id": "qf-5",
           "title": "Earnings call audio recording",
           "quarter": "Q1",
           "period": "2026-2027",
@@ -29,7 +59,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/EarningsCallQ12627.mp3"
         },
         {
-          "id": "qf-3",
+          "id": "qf-6",
           "title": "Investor Presentation",
           "quarter": "Q1",
           "period": "2026-2027",
@@ -39,7 +69,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q1FY27.pdf"
         },
         {
-          "id": "qf-4",
+          "id": "qf-7",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2026-2027",
@@ -49,7 +79,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsAugust.pdf"
         },
         {
-          "id": "qf-5",
+          "id": "qf-8",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2025-2026",
@@ -59,7 +89,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/CallTranscript-Q4.pdf"
         },
         {
-          "id": "qf-6",
+          "id": "qf-9",
           "title": "Earnings call audio recording",
           "quarter": "Q4",
           "period": "2025-2026",
@@ -69,7 +99,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Earnings-call-audio-recording0526.mp3"
         },
         {
-          "id": "qf-7",
+          "id": "qf-10",
           "title": "Investor Presentation",
           "quarter": "Q4",
           "period": "2025-2026",
@@ -79,7 +109,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Investor-Presentation-Q4-2526.pdf"
         },
         {
-          "id": "qf-8",
+          "id": "qf-11",
           "title": "Signed Financials",
           "quarter": "Q4",
           "period": "2025-2026",
@@ -89,7 +119,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/IFQF4-Quarterly_Financial_4.pdf"
         },
         {
-          "id": "qf-9",
+          "id": "qf-12",
           "title": "Call Transcript",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -99,7 +129,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_1.pdf"
         },
         {
-          "id": "qf-10",
+          "id": "qf-13",
           "title": "Earnings Call Recording",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -109,7 +139,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_2.mp3"
         },
         {
-          "id": "qf-11",
+          "id": "qf-14",
           "title": "Investor Presentation",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -119,7 +149,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_3.pdf"
         },
         {
-          "id": "qf-12",
+          "id": "qf-15",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -129,7 +159,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_4.pdf"
         },
         {
-          "id": "qf-13",
+          "id": "qf-16",
           "title": "Revised Earnings Call Intimation",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -139,7 +169,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_5.pdf"
         },
         {
-          "id": "qf-14",
+          "id": "qf-17",
           "title": "Earnings Call Intimation",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -149,7 +179,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_6.pdf"
         },
         {
-          "id": "qf-15",
+          "id": "qf-18",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -159,7 +189,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_7.pdf"
         },
         {
-          "id": "qf-16",
+          "id": "qf-19",
           "title": "Earning call Recording",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -169,7 +199,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_8.mp3"
         },
         {
-          "id": "qf-17",
+          "id": "qf-20",
           "title": "Revised Investor call conference Intimation Nov 19, 2025",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -179,7 +209,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_9.pdf"
         },
         {
-          "id": "qf-18",
+          "id": "qf-21",
           "title": "Investor Presentation Q2 FY26",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -189,7 +219,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_10.pdf"
         },
         {
-          "id": "qf-19",
+          "id": "qf-22",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -199,7 +229,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_11.pdf"
         },
         {
-          "id": "qf-20",
+          "id": "qf-23",
           "title": "Investor call conferences Intimation Nov 17, 2025",
           "quarter": "Q2",
           "period": "2025-2026",
@@ -209,7 +239,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_12.pdf"
         },
         {
-          "id": "qf-21",
+          "id": "qf-24",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2025-2026",
@@ -219,7 +249,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_13.pdf"
         },
         {
-          "id": "qf-22",
+          "id": "qf-25",
           "title": "Earning call Audio Recording",
           "quarter": "Q1",
           "period": "2025-2026",
@@ -229,7 +259,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_14.mp3"
         },
         {
-          "id": "qf-23",
+          "id": "qf-26",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2025-2026",
@@ -239,7 +269,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_15.pdf"
         },
         {
-          "id": "qf-24",
+          "id": "qf-27",
           "title": "Investor Presentation Q1 FY26",
           "quarter": "Q1",
           "period": "2025-2026",
@@ -249,7 +279,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_16.pdf"
         },
         {
-          "id": "qf-25",
+          "id": "qf-28",
           "title": "Investor call conference intimation Aug 11, 2025",
           "quarter": "Q1",
           "period": "2025-2026",
@@ -259,7 +289,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_17.pdf"
         },
         {
-          "id": "qf-26",
+          "id": "qf-29",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2024-2025",
@@ -269,7 +299,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_18.pdf"
         },
         {
-          "id": "qf-27",
+          "id": "qf-30",
           "title": "Earning Call Audio Recording",
           "quarter": "Q4",
           "period": "2024-2025",
@@ -279,7 +309,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_19.mp3"
         },
         {
-          "id": "qf-28",
+          "id": "qf-31",
           "title": "Investor Presentation Q4 FY 25",
           "quarter": "Q4",
           "period": "2024-2025",
@@ -289,7 +319,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_20.pdf"
         },
         {
-          "id": "qf-29",
+          "id": "qf-32",
           "title": "Financial Results FY 2024-25",
           "quarter": "Q4",
           "period": "2024-2025",
@@ -299,7 +329,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_21.pdf"
         },
         {
-          "id": "qf-30",
+          "id": "qf-33",
           "title": "Investor Conference intimation 21st May 2025",
           "quarter": "Q4",
           "period": "2024-2025",
@@ -309,7 +339,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_22.pdf"
         },
         {
-          "id": "qf-31",
+          "id": "qf-34",
           "title": "Call transcript",
           "quarter": "Q3",
           "period": "2024-2025",
@@ -319,7 +349,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_23.pdf"
         },
         {
-          "id": "qf-32",
+          "id": "qf-35",
           "title": "Investor Call Recording",
           "quarter": "Q3",
           "period": "2024-2025",
@@ -329,7 +359,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_24.mp3"
         },
         {
-          "id": "qf-33",
+          "id": "qf-36",
           "title": "Newspaper Publication for Q3 Financial results",
           "quarter": "Q3",
           "period": "2024-2025",
@@ -339,7 +369,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_25.pdf"
         },
         {
-          "id": "qf-34",
+          "id": "qf-37",
           "title": "Financials",
           "quarter": "Q3",
           "period": "2024-2025",
@@ -349,7 +379,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_26.pdf"
         },
         {
-          "id": "qf-35",
+          "id": "qf-38",
           "title": "Investor Presentation",
           "quarter": "Q3",
           "period": "2024-2025",
@@ -359,7 +389,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_27.pdf"
         },
         {
-          "id": "qf-36",
+          "id": "qf-39",
           "title": "Call transcript",
           "quarter": "Q2",
           "period": "2024-2025",
@@ -369,7 +399,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_28.pdf"
         },
         {
-          "id": "qf-37",
+          "id": "qf-40",
           "title": "Newspaper",
           "quarter": "Q2",
           "period": "2024-2025",
@@ -379,7 +409,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_29.pdf"
         },
         {
-          "id": "qf-38",
+          "id": "qf-41",
           "title": "Financial",
           "quarter": "Q2",
           "period": "2024-2025",
@@ -389,7 +419,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_30.pdf"
         },
         {
-          "id": "qf-39",
+          "id": "qf-42",
           "title": "Investor presentation",
           "quarter": "Q2",
           "period": "2024-2025",
@@ -399,7 +429,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_31.pdf"
         },
         {
-          "id": "qf-40",
+          "id": "qf-43",
           "title": "Investor call recording",
           "quarter": "Q2",
           "period": "2024-2025",
@@ -409,7 +439,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_32.mp3"
         },
         {
-          "id": "qf-41",
+          "id": "qf-44",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2024-2025",
@@ -419,7 +449,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_33.pdf"
         },
         {
-          "id": "qf-42",
+          "id": "qf-45",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q1",
           "period": "2024-2025",
@@ -429,7 +459,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_34.mp3"
         },
         {
-          "id": "qf-43",
+          "id": "qf-46",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2024-2025",
@@ -439,7 +469,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_35.pdf"
         },
         {
-          "id": "qf-44",
+          "id": "qf-47",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2024-2025",
@@ -449,7 +479,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_36.pdf"
         },
         {
-          "id": "qf-45",
+          "id": "qf-48",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2023-2024",
@@ -459,7 +489,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_37.pdf"
         },
         {
-          "id": "qf-46",
+          "id": "qf-49",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2023-2024",
@@ -469,7 +499,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_38.pdf"
         },
         {
-          "id": "qf-47",
+          "id": "qf-50",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q1",
           "period": "2023-2024",
@@ -479,7 +509,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_39.mp3"
         },
         {
-          "id": "qf-48",
+          "id": "qf-51",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2023-2024",
@@ -489,7 +519,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_40.pdf"
         },
         {
-          "id": "qf-49",
+          "id": "qf-52",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2023-2024",
@@ -499,7 +529,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_41.pdf"
         },
         {
-          "id": "qf-50",
+          "id": "qf-53",
           "title": "Earning Presentation",
           "quarter": "Q2",
           "period": "2023-2024",
@@ -509,7 +539,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_42.pdf"
         },
         {
-          "id": "qf-51",
+          "id": "qf-54",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q2",
           "period": "2023-2024",
@@ -519,7 +549,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_43.mp3"
         },
         {
-          "id": "qf-52",
+          "id": "qf-55",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2023-2024",
@@ -529,7 +559,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_44.pdf"
         },
         {
-          "id": "qf-53",
+          "id": "qf-56",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2023-2024",
@@ -539,7 +569,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_45.pdf"
         },
         {
-          "id": "qf-54",
+          "id": "qf-57",
           "title": "Earning Presentation",
           "quarter": "Q3",
           "period": "2023-2024",
@@ -549,7 +579,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_46.pdf"
         },
         {
-          "id": "qf-55",
+          "id": "qf-58",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q3",
           "period": "2023-2024",
@@ -559,7 +589,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_47.mp3"
         },
         {
-          "id": "qf-56",
+          "id": "qf-59",
           "title": "Call Transcript",
           "quarter": "Q3",
           "period": "2023-2024",
@@ -569,7 +599,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_48.pdf"
         },
         {
-          "id": "qf-57",
+          "id": "qf-60",
           "title": "Signed Financials",
           "quarter": "Q4",
           "period": "2023-2024",
@@ -579,7 +609,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_49.pdf"
         },
         {
-          "id": "qf-58",
+          "id": "qf-61",
           "title": "Earning Presentation",
           "quarter": "Q4",
           "period": "2023-2024",
@@ -589,7 +619,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_50.pdf"
         },
         {
-          "id": "qf-59",
+          "id": "qf-62",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q4",
           "period": "2023-2024",
@@ -599,7 +629,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_51.mp3"
         },
         {
-          "id": "qf-60",
+          "id": "qf-63",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2023-2024",
@@ -609,7 +639,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_52.pdf"
         },
         {
-          "id": "qf-61",
+          "id": "qf-64",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2022-2023",
@@ -619,7 +649,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_53.pdf"
         },
         {
-          "id": "qf-62",
+          "id": "qf-65",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2022-2023",
@@ -629,7 +659,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_54.pdf"
         },
         {
-          "id": "qf-63",
+          "id": "qf-66",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q1",
           "period": "2022-2023",
@@ -639,7 +669,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_55.mp3"
         },
         {
-          "id": "qf-64",
+          "id": "qf-67",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2022-2023",
@@ -649,7 +679,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_56.pdf"
         },
         {
-          "id": "qf-65",
+          "id": "qf-68",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2022-2023",
@@ -659,7 +689,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_57.pdf"
         },
         {
-          "id": "qf-66",
+          "id": "qf-69",
           "title": "Earning Presentation",
           "quarter": "Q2",
           "period": "2022-2023",
@@ -669,7 +699,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_58.pdf"
         },
         {
-          "id": "qf-67",
+          "id": "qf-70",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q2",
           "period": "2022-2023",
@@ -679,7 +709,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_59.mp3"
         },
         {
-          "id": "qf-68",
+          "id": "qf-71",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2022-2023",
@@ -689,7 +719,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_60.pdf"
         },
         {
-          "id": "qf-69",
+          "id": "qf-72",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2022-2023",
@@ -699,7 +729,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_61.pdf"
         },
         {
-          "id": "qf-70",
+          "id": "qf-73",
           "title": "Earning Presentation",
           "quarter": "Q3",
           "period": "2022-2023",
@@ -709,7 +739,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_62.pdf"
         },
         {
-          "id": "qf-71",
+          "id": "qf-74",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q3",
           "period": "2022-2023",
@@ -719,7 +749,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_63.mp3"
         },
         {
-          "id": "qf-72",
+          "id": "qf-75",
           "title": "Call Transcript",
           "quarter": "Q3",
           "period": "2022-2023",
@@ -729,7 +759,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_64.pdf"
         },
         {
-          "id": "qf-73",
+          "id": "qf-76",
           "title": "Signed Financials",
           "quarter": "Q4",
           "period": "2022-2023",
@@ -739,7 +769,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_65.pdf"
         },
         {
-          "id": "qf-74",
+          "id": "qf-77",
           "title": "Earning Presentation",
           "quarter": "Q4",
           "period": "2022-2023",
@@ -749,7 +779,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_66.pdf"
         },
         {
-          "id": "qf-75",
+          "id": "qf-78",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q4",
           "period": "2022-2023",
@@ -759,7 +789,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_67.mp3"
         },
         {
-          "id": "qf-76",
+          "id": "qf-79",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2022-2023",
@@ -769,7 +799,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_68.pdf"
         },
         {
-          "id": "qf-77",
+          "id": "qf-80",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2021-2022",
@@ -779,7 +809,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_69.pdf"
         },
         {
-          "id": "qf-78",
+          "id": "qf-81",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2021-2022",
@@ -789,7 +819,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_70.pdf"
         },
         {
-          "id": "qf-79",
+          "id": "qf-82",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2021-2022",
@@ -799,7 +829,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_71.pdf"
         },
         {
-          "id": "qf-80",
+          "id": "qf-83",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2021-2022",
@@ -809,7 +839,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_72.pdf"
         },
         {
-          "id": "qf-81",
+          "id": "qf-84",
           "title": "Earning Presentation",
           "quarter": "Q2",
           "period": "2021-2022",
@@ -819,7 +849,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_73.pdf"
         },
         {
-          "id": "qf-82",
+          "id": "qf-85",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2021-2022",
@@ -829,7 +859,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_74.pdf"
         },
         {
-          "id": "qf-83",
+          "id": "qf-86",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2021-2022",
@@ -839,7 +869,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_75.pdf"
         },
         {
-          "id": "qf-84",
+          "id": "qf-87",
           "title": "Earning Presentation",
           "quarter": "Q3",
           "period": "2021-2022",
@@ -849,7 +879,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_76.pdf"
         },
         {
-          "id": "qf-85",
+          "id": "qf-88",
           "title": "Call Transcript",
           "quarter": "Q3",
           "period": "2021-2022",
@@ -859,7 +889,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_77.pdf"
         },
         {
-          "id": "qf-86",
+          "id": "qf-89",
           "title": "Signed Financials",
           "quarter": "Q4",
           "period": "2021-2022",
@@ -869,7 +899,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_78.pdf"
         },
         {
-          "id": "qf-87",
+          "id": "qf-90",
           "title": "Earning Presentation",
           "quarter": "Q4",
           "period": "2021-2022",
@@ -879,7 +909,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_79.pdf"
         },
         {
-          "id": "qf-88",
+          "id": "qf-91",
           "title": "Earnings Call Audio Recording",
           "quarter": "Q4",
           "period": "2021-2022",
@@ -889,7 +919,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_80.mp3"
         },
         {
-          "id": "qf-89",
+          "id": "qf-92",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2021-2022",
@@ -899,7 +929,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_81.pdf"
         },
         {
-          "id": "qf-90",
+          "id": "qf-93",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2020-2021",
@@ -909,7 +939,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_82.pdf"
         },
         {
-          "id": "qf-91",
+          "id": "qf-94",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2020-2021",
@@ -919,7 +949,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_83.pdf"
         },
         {
-          "id": "qf-92",
+          "id": "qf-95",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2020-2021",
@@ -929,7 +959,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_84.pdf"
         },
         {
-          "id": "qf-93",
+          "id": "qf-96",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2020-2021",
@@ -939,7 +969,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_85.pdf"
         },
         {
-          "id": "qf-94",
+          "id": "qf-97",
           "title": "Earning Presentation",
           "quarter": "Q2",
           "period": "2020-2021",
@@ -949,7 +979,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_86.pdf"
         },
         {
-          "id": "qf-95",
+          "id": "qf-98",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2020-2021",
@@ -959,7 +989,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_87.pdf"
         },
         {
-          "id": "qf-96",
+          "id": "qf-99",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2020-2021",
@@ -969,7 +999,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_88.pdf"
         },
         {
-          "id": "qf-97",
+          "id": "qf-100",
           "title": "Earning Presentation",
           "quarter": "Q3",
           "period": "2020-2021",
@@ -979,7 +1009,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_89.pdf"
         },
         {
-          "id": "qf-98",
+          "id": "qf-101",
           "title": "Call Transcript",
           "quarter": "Q3",
           "period": "2020-2021",
@@ -989,7 +1019,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_90.pdf"
         },
         {
-          "id": "qf-99",
+          "id": "qf-102",
           "title": "Signed Financials",
           "quarter": "Q4",
           "period": "2020-2021",
@@ -999,7 +1029,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_91.pdf"
         },
         {
-          "id": "qf-100",
+          "id": "qf-103",
           "title": "Earning Presentation",
           "quarter": "Q4",
           "period": "2020-2021",
@@ -1009,7 +1039,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_92.pdf"
         },
         {
-          "id": "qf-101",
+          "id": "qf-104",
           "title": "Call Transcript",
           "quarter": "Q4",
           "period": "2020-2021",
@@ -1019,7 +1049,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_93.pdf"
         },
         {
-          "id": "qf-102",
+          "id": "qf-105",
           "title": "Signed Financials",
           "quarter": "Q1",
           "period": "2019-2020",
@@ -1029,7 +1059,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_94.pdf"
         },
         {
-          "id": "qf-103",
+          "id": "qf-106",
           "title": "Earning Presentation",
           "quarter": "Q1",
           "period": "2019-2020",
@@ -1039,7 +1069,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_95.pdf"
         },
         {
-          "id": "qf-104",
+          "id": "qf-107",
           "title": "Call Transcript",
           "quarter": "Q1",
           "period": "2019-2020",
@@ -1049,7 +1079,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_96.pdf"
         },
         {
-          "id": "qf-105",
+          "id": "qf-108",
           "title": "Signed Financials",
           "quarter": "Q2",
           "period": "2019-2020",
@@ -1059,7 +1089,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_97.pdf"
         },
         {
-          "id": "qf-106",
+          "id": "qf-109",
           "title": "Earning Presentation",
           "quarter": "Q2",
           "period": "2019-2020",
@@ -1069,7 +1099,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_98.pdf"
         },
         {
-          "id": "qf-107",
+          "id": "qf-110",
           "title": "Call Transcript",
           "quarter": "Q2",
           "period": "2019-2020",
@@ -1079,7 +1109,7 @@
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_99.pdf"
         },
         {
-          "id": "qf-108",
+          "id": "qf-111",
           "title": "Signed Financials",
           "quarter": "Q3",
           "period": "2019-2020",
@@ -1092,6 +1122,16 @@
       "press_release": [
         {
           "id": "pr-1",
+          "title": "Press Release Q2 FY27 Results",
+          "quarter": "Q2",
+          "period": "2026-2027",
+          "year": "2026-2027",
+          "type": "pdf",
+          "fileName": "Press-Release-Q2FY27.pdf",
+          "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2026-2027/Press-Release-Q2FY27.pdf"
+        },
+        {
+          "id": "pr-2",
           "title": "Press Release on Audited Financials Q4 FY26",
           "quarter": "Q4",
           "period": "2025-2026",
@@ -1101,7 +1141,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Q4F526-Press_Releases_1.pdf"
         },
         {
-          "id": "pr-2",
+          "id": "pr-3",
           "title": "Press release on Unaudited Financials Q3 FY26 (2025-26)",
           "quarter": "Q3",
           "period": "2025-2026",
@@ -1111,7 +1151,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_1.pdf"
         },
         {
-          "id": "pr-3",
+          "id": "pr-4",
           "title": "Viyash Scientific announces partnership with Boehringer Ingelheim",
           "quarter": "",
           "period": "2025-2026",
@@ -1121,7 +1161,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_2.pdf"
         },
         {
-          "id": "pr-4",
+          "id": "pr-5",
           "title": "Sequent -Viyash merger pronouncement of order by NCLT",
           "quarter": "",
           "period": "2025-2026",
@@ -1131,7 +1171,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_3.pdf"
         },
         {
-          "id": "pr-5",
+          "id": "pr-6",
           "title": "SeQuent-Viyash Merger Receives Stock Exchange Approvals",
           "quarter": "",
           "period": "2025-2026",
@@ -1141,7 +1181,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_4.pdf"
         },
         {
-          "id": "pr-6",
+          "id": "pr-7",
           "title": "Press Release and Investor Presentation",
           "quarter": "",
           "period": "2024-2025",
@@ -1151,7 +1191,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_5.pdf"
         },
         {
-          "id": "pr-7",
+          "id": "pr-8",
           "title": "Sequent Scientific Limited Receives Prequalification Approval from World Health Organization (WHO) for Albendazole API",
           "quarter": "",
           "period": "2024-2025",
@@ -1161,7 +1201,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_6.pdf"
         },
         {
-          "id": "pr-8",
+          "id": "pr-9",
           "title": "SeQuent Scientific and Viyash Lifesciences Announce Strategic Merger to Create a Global Animal Health Leader with End-to-End Integrated Capabilities",
           "quarter": "",
           "period": "2024-2025",
@@ -1171,7 +1211,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_7.pdf"
         },
         {
-          "id": "pr-9",
+          "id": "pr-10",
           "title": "SeQuent Scientific Appoints Pharmaceutical Industry Leader Rajaram Narayanan as Managing Director and CEO",
           "quarter": "",
           "period": "2021-2022",
@@ -1181,7 +1221,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_8.pdf"
         },
         {
-          "id": "pr-10",
+          "id": "pr-11",
           "title": "Acquisition of Nourrie",
           "quarter": "",
           "period": "2021-2022",
@@ -1191,7 +1231,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_9.pdf"
         },
         {
-          "id": "pr-11",
+          "id": "pr-12",
           "title": "SeQuent announced EUGMP approval for its tablets dosage form in Turkey",
           "quarter": "",
           "period": "2021-2022",
@@ -1201,7 +1241,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_10.pdf"
         },
         {
-          "id": "pr-12",
+          "id": "pr-13",
           "title": "SeQuent Scientific Ltd Press Release Q4 FY21",
           "quarter": "",
           "period": "2020-2021",
@@ -1211,7 +1251,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_11.pdf"
         },
         {
-          "id": "pr-13",
+          "id": "pr-14",
           "title": "SeQuent received CEP approval for Diclazuril API",
           "quarter": "",
           "period": "2020-2021",
@@ -1221,7 +1261,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_12.pdf"
         },
         {
-          "id": "pr-14",
+          "id": "pr-15",
           "title": "Corporate update – December 22, 2020",
           "quarter": "",
           "period": "2020-2021",
@@ -1231,7 +1271,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_13.pdf"
         },
         {
-          "id": "pr-15",
+          "id": "pr-16",
           "title": "Investors/analysts Conference Call – Corporate Update – December 22, 2020",
           "quarter": "",
           "period": "2020-2021",
@@ -1241,7 +1281,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_14.pdf"
         },
         {
-          "id": "pr-16",
+          "id": "pr-17",
           "title": "SeQuent announced launch of Citramox® LA in EU",
           "quarter": "",
           "period": "2020-2021",
@@ -1251,7 +1291,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_15.pdf"
         },
         {
-          "id": "pr-17",
+          "id": "pr-18",
           "title": "Launch of inhouse developed Halofusol® in EU",
           "quarter": "",
           "period": "2020-2021",
@@ -1261,7 +1301,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_16.pdf"
         },
         {
-          "id": "pr-18",
+          "id": "pr-19",
           "title": "SeQuent Scientific Ltd PR Q2 FY21",
           "quarter": "",
           "period": "2020-2021",
@@ -1271,7 +1311,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_17.pdf"
         },
         {
-          "id": "pr-19",
+          "id": "pr-20",
           "title": "SeQuent Announces Reconstitution of Board",
           "quarter": "",
           "period": "2020-2021",
@@ -1281,7 +1321,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_18.pdf"
         },
         {
-          "id": "pr-20",
+          "id": "pr-21",
           "title": "SeQuent Scientific provides Covid-19 and Business Update",
           "quarter": "",
           "period": "2020-2021",
@@ -1291,7 +1331,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_19.pdf"
         },
         {
-          "id": "pr-21",
+          "id": "pr-22",
           "title": "Sequent Scientific announces WHO-Geneva approval for its Vizag facility",
           "quarter": "",
           "period": "2019-2020",
@@ -1301,7 +1341,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_20.pdf"
         },
         {
-          "id": "pr-22",
+          "id": "pr-23",
           "title": "Sequent Scientific announces addition of new state-of-art Animal Health R&D Centre at Mumbai",
           "quarter": "",
           "period": "2019-2020",
@@ -1311,7 +1351,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_21.pdf"
         },
         {
-          "id": "pr-23",
+          "id": "pr-24",
           "title": "SeQuent Scientific receives EIR from US FDA for its Analytical Laboratory at Bengaluru",
           "quarter": "",
           "period": "2019-2020",
@@ -1321,7 +1361,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_22.pdf"
         },
         {
-          "id": "pr-24",
+          "id": "pr-25",
           "title": "Earnings Transcript May 14, 2019",
           "quarter": "",
           "period": "2019-2020",
@@ -1331,7 +1371,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_23.pdf"
         },
         {
-          "id": "pr-25",
+          "id": "pr-26",
           "title": "SeQuent Scientific Announces Q4 and Annual FY19 Financial",
           "quarter": "",
           "period": "2019-2020",
@@ -1341,7 +1381,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_24.pdf"
         },
         {
-          "id": "pr-26",
+          "id": "pr-27",
           "title": "Change in Credit Rating",
           "quarter": "",
           "period": "2019-2020",
@@ -1351,7 +1391,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_25.pdf"
         },
         {
-          "id": "pr-27",
+          "id": "pr-28",
           "title": "Earning Transcripts February 1, 2019",
           "quarter": "",
           "period": "2018-2019",
@@ -1361,7 +1401,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_26.pdf"
         },
         {
-          "id": "pr-28",
+          "id": "pr-29",
           "title": "Sequent financials press release SeQuent Scientific Announces Q3 FY19 Financial Results",
           "quarter": "",
           "period": "2018-2019",
@@ -1371,7 +1411,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_27.pdf"
         },
         {
-          "id": "pr-29",
+          "id": "pr-30",
           "title": "SeQuent Scientific Ltd. receives EIR from USDFA for its Analytical Lab at Mangalore",
           "quarter": "",
           "period": "2018-2019",
@@ -1381,7 +1421,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_28.pdf"
         },
         {
-          "id": "pr-30",
+          "id": "pr-31",
           "title": "Earning Transcripts November 2, 2018",
           "quarter": "",
           "period": "2018-2019",
@@ -1391,7 +1431,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_29.pdf"
         },
         {
-          "id": "pr-31",
+          "id": "pr-32",
           "title": "SeQuent Scientific Announces Q2 FY19 Financial Results",
           "quarter": "",
           "period": "2018-2019",
@@ -1401,7 +1441,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_30.pdf"
         },
         {
-          "id": "pr-32",
+          "id": "pr-33",
           "title": "Earning Transcripts August 10 2018",
           "quarter": "",
           "period": "2018-2019",
@@ -1411,7 +1451,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_31.pdf"
         },
         {
-          "id": "pr-33",
+          "id": "pr-34",
           "title": "SeQuent Scientific Announces Q1 FY19 Financial Results",
           "quarter": "",
           "period": "2018-2019",
@@ -1421,7 +1461,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_32.pdf"
         },
         {
-          "id": "pr-34",
+          "id": "pr-35",
           "title": "Sequent Scientific Earnings Transcript Q4 FY 18 Financial Results",
           "quarter": "",
           "period": "2017-2018",
@@ -1431,7 +1471,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_33.pdf"
         },
         {
-          "id": "pr-35",
+          "id": "pr-36",
           "title": "SeQuent Scientific Announces Q4 FY18 Financial Results alongwith Investors Presentation",
           "quarter": "",
           "period": "2017-2018",
@@ -1441,7 +1481,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_34.pdf"
         },
         {
-          "id": "pr-36",
+          "id": "pr-37",
           "title": "SeQuent Scientific Announces Q3 FY18 Financial Results",
           "quarter": "",
           "period": "2017-2018",
@@ -1451,7 +1491,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_35.pdf"
         },
         {
-          "id": "pr-37",
+          "id": "pr-38",
           "title": "Sequent Scientific Announces Q2 FY 18 Financial Results",
           "quarter": "",
           "period": "2017-2018",
@@ -1461,7 +1501,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_36.pdf"
         },
         {
-          "id": "pr-38",
+          "id": "pr-39",
           "title": "Sequent Scientific Announces Q1 FY 18 Financial Results",
           "quarter": "",
           "period": "2017-2018",
@@ -1471,7 +1511,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_37.pdf"
         },
         {
-          "id": "pr-39",
+          "id": "pr-40",
           "title": "SeQuent Scientific announces FY17 Financial Results",
           "quarter": "",
           "period": "2017-2018",
@@ -1481,7 +1521,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_38.pdf"
         },
         {
-          "id": "pr-40",
+          "id": "pr-41",
           "title": "Establishment Inspection Report – Visakhapatnam (Vizag) Plant",
           "quarter": "",
           "period": "2017-2018",
@@ -1491,7 +1531,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_39.pdf"
         },
         {
-          "id": "pr-41",
+          "id": "pr-42",
           "title": "SeQuent Scientific announces Q3FY17 Financial Results",
           "quarter": "",
           "period": "2016-2017",
@@ -1501,7 +1541,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_40.pdf"
         },
         {
-          "id": "pr-42",
+          "id": "pr-43",
           "title": "SeQuent Scientific to become a pur-play Animal Health Company",
           "quarter": "",
           "period": "2016-2017",
@@ -1511,7 +1551,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_41.pdf"
         },
         {
-          "id": "pr-43",
+          "id": "pr-44",
           "title": "SeQuent Scientific announces Q2FY17 Financial Results",
           "quarter": "",
           "period": "2016-2017",
@@ -1521,7 +1561,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_42.pdf"
         },
         {
-          "id": "pr-44",
+          "id": "pr-45",
           "title": "SeQuent Scientific announces Q1FY17 Financial Results",
           "quarter": "",
           "period": "2016-2017",
@@ -1531,7 +1571,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_43.pdf"
         },
         {
-          "id": "pr-45",
+          "id": "pr-46",
           "title": "Alivira completes the acquisition of 70% stake in Interchange, Brazil",
           "quarter": "",
           "period": "2016-2017",
@@ -1541,7 +1581,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_44.pdf"
         },
         {
-          "id": "pr-46",
+          "id": "pr-47",
           "title": "Alivira to acquire majority stake in Karizoo Group Spain",
           "quarter": "",
           "period": "2016-2017",
@@ -1551,7 +1591,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_45.pdf"
         },
         {
-          "id": "pr-47",
+          "id": "pr-48",
           "title": "SeQuent Scientific announces FY16 Financial Results",
           "quarter": "",
           "period": "2016-2017",
@@ -1561,7 +1601,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_46.pdf"
         },
         {
-          "id": "pr-48",
+          "id": "pr-49",
           "title": "Alivira to acquire controlling interest in Interchange Brazil",
           "quarter": "",
           "period": "2016-2017",
@@ -1571,7 +1611,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_47.pdf"
         },
         {
-          "id": "pr-49",
+          "id": "pr-50",
           "title": "SeQuent Scientific Mahad Facility Receives Environment Clearance from SEIAA",
           "quarter": "",
           "period": "2015-2016",
@@ -1581,7 +1621,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_48.pdf"
         },
         {
-          "id": "pr-50",
+          "id": "pr-51",
           "title": "SeQuent Scientific announces Q3FY16 Financial Results",
           "quarter": "",
           "period": "2015-2016",
@@ -1591,7 +1631,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_49.pdf"
         },
         {
-          "id": "pr-51",
+          "id": "pr-52",
           "title": "Sequent Scientific to acquire controlling stake in Indo Phyto Chemicals Forays into steroids and hormones for Female Healthcare",
           "quarter": "",
           "period": "2015-2016",
@@ -1601,7 +1641,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_50.pdf"
         },
         {
-          "id": "pr-52",
+          "id": "pr-53",
           "title": "Alivira forays into European Veterinary Market",
           "quarter": "",
           "period": "2015-2016",
@@ -1611,7 +1651,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_51.pdf"
         },
         {
-          "id": "pr-53",
+          "id": "pr-54",
           "title": "Alivira to acquire Topkim, Turkey Will make Alivira the largest Animal Health Company of Turkey",
           "quarter": "",
           "period": "2015-2016",
@@ -1621,7 +1661,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_52.pdf"
         },
         {
-          "id": "pr-54",
+          "id": "pr-55",
           "title": "SeQuent receives Establishment Inspection Report from US FDA for its API Drug Manufacturing Facility at Mangalore",
           "quarter": "",
           "period": "2015-2016",
@@ -1631,7 +1671,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_53.pdf"
         },
         {
-          "id": "pr-55",
+          "id": "pr-56",
           "title": "SeQuent Scientific announces Q2FY16 Financial Results",
           "quarter": "",
           "period": "2015-2016",
@@ -1641,7 +1681,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_54.pdf"
         },
         {
-          "id": "pr-56",
+          "id": "pr-57",
           "title": "SeQuent Scientific completes acquisition of Animal Health business of Lyka Exports",
           "quarter": "",
           "period": "2015-2016",
@@ -1651,7 +1691,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_55.pdf"
         },
         {
-          "id": "pr-57",
+          "id": "pr-58",
           "title": "SeQuent Scientific to acquire Animal Health business of Lyka Exports",
           "quarter": "",
           "period": "2015-2016",
@@ -1661,7 +1701,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_56.pdf"
         },
         {
-          "id": "pr-58",
+          "id": "pr-59",
           "title": "SeQuent Scientific announces Q1FY16 Financial Results",
           "quarter": "",
           "period": "2015-2016",
@@ -1671,7 +1711,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_57.pdf"
         },
         {
-          "id": "pr-59",
+          "id": "pr-60",
           "title": "SeQuent Scientific announces Q1FY16 Financial Results",
           "quarter": "",
           "period": "2014-2015",
@@ -1681,7 +1721,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_58.pdf"
         },
         {
-          "id": "pr-60",
+          "id": "pr-61",
           "title": "SeQuent Scientific completes fund raise of INR 4,000 mn through Qualified Institutional Placement",
           "quarter": "",
           "period": "2014-2015",
@@ -1691,7 +1731,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_59.pdf"
         },
         {
-          "id": "pr-61",
+          "id": "pr-62",
           "title": "SeQuent Scientific announces Q4 – FY 2014-15 Results",
           "quarter": "",
           "period": "2014-2015",
@@ -1701,7 +1741,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_60.pdf"
         },
         {
-          "id": "pr-62",
+          "id": "pr-63",
           "title": "SeQuent Scientific announces Q3 – FY 2014-15 Results",
           "quarter": "",
           "period": "2014-2015",
@@ -1711,7 +1751,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_61.pdf"
         },
         {
-          "id": "pr-63",
+          "id": "pr-64",
           "title": "SeQuent Scientific announces Q2 – FY 2014-15 Results",
           "quarter": "",
           "period": "2014-2015",
@@ -1721,7 +1761,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_62.pdf"
         },
         {
-          "id": "pr-64",
+          "id": "pr-65",
           "title": "SeQuent Scientific announces Q1 – FY 2014-15 Results",
           "quarter": "",
           "period": "2014-2015",
@@ -1731,7 +1771,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_63.pdf"
         },
         {
-          "id": "pr-65",
+          "id": "pr-66",
           "title": "Sequent Scientific announces licensing agreement with Gilead Sciences, Inc for new Hepatitis C drug",
           "quarter": "",
           "period": "2013-2014",
@@ -1741,7 +1781,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_64.pdf"
         },
         {
-          "id": "pr-66",
+          "id": "pr-67",
           "title": "Alivira Animal Health to acquire majority stake in Provet Veterinary Products AS of Turkey",
           "quarter": "",
           "period": "2013-2014",
@@ -1751,7 +1791,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_65.pdf"
         },
         {
-          "id": "pr-67",
+          "id": "pr-68",
           "title": "SeQuent Scientific Limited announces completion of Sale of Specialty Chemicals division to Songwon Industrial Group",
           "quarter": "",
           "period": "2013-2014",
@@ -1761,7 +1801,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_66.pdf"
         },
         {
-          "id": "pr-68",
+          "id": "pr-69",
           "title": "SeQuent Scientific announces FY 2013-14 Results",
           "quarter": "",
           "period": "2013-2014",
@@ -1771,7 +1811,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_67.pdf"
         },
         {
-          "id": "pr-69",
+          "id": "pr-70",
           "title": "SeQuent Scientific to acquire the business of Arvee Synthesis",
           "quarter": "",
           "period": "2013-2014",
@@ -1781,7 +1821,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_68.pdf"
         },
         {
-          "id": "pr-70",
+          "id": "pr-71",
           "title": "Songwon Industrial Group to acquire Specialty Chemicals Division of SeQuent Scientific Limited",
           "quarter": "",
           "period": "2013-2014",
@@ -1791,7 +1831,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_69.pdf"
         },
         {
-          "id": "pr-71",
+          "id": "pr-72",
           "title": "SeQuent Scientific to acquire the business of Arvee Synthesis Acquisition to provide impetus to Human API business",
           "quarter": "",
           "period": "2013-2014",
@@ -1801,7 +1841,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_70.pdf"
         },
         {
-          "id": "pr-72",
+          "id": "pr-73",
           "title": "Songwon Industrial Group to acquire Specialty Chemicals Division of SeQuent Scientific Limited",
           "quarter": "",
           "period": "2013-2014",
@@ -1811,7 +1851,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_71.pdf"
         },
         {
-          "id": "pr-73",
+          "id": "pr-74",
           "title": "Sequent Scientific Ltd & Shasun Pharmaceuticals Ltd Announce Joint Venture To Create Leading Animal Health Company",
           "quarter": "",
           "period": "2012-2013",
@@ -1821,7 +1861,7 @@
           "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2012-2013/Press_Releases_72.pdf"
         },
         {
-          "id": "pr-74",
+          "id": "pr-75",
           "title": "Sequent Scientific Receives Us Fda Approval For Its Api Drug Manufacturing Facility At Mangalore",
           "quarter": "",
           "period": "2012-2013",
@@ -1973,7 +2013,7 @@
           "filePath": "/files/Financials_Pdfs/tb_presentations/Investors Presentation.pdf"
         },
         {
-          "id": "auto-1794427828762-9trubo",
+          "id": "auto-1794910725156-ngya9d",
           "title": "Credit Rating withdrawal Ind Ra",
           "fileName": "Credit-Rating-withdrawal-Ind-Ra.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/Credit-Rating-withdrawal-Ind-Ra.pdf",
@@ -1985,7 +2025,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-bd0220",
+          "id": "auto-1794910725156-sw3l0w",
           "title": "FinancialResults20052026",
           "fileName": "FinancialResults20052026.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/FinancialResults20052026.pdf",
@@ -1997,7 +2037,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-hxhcu1",
+          "id": "auto-1794910725156-0xbdh2",
           "title": "SE Covering newspaper Publication IEPF",
           "fileName": "SE-Covering-newspaper-Publication-IEPF.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/SE-Covering-newspaper-Publication-IEPF.pdf",
@@ -2009,7 +2049,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-8nyaz6",
+          "id": "auto-1794910725156-cnyu4c",
           "title": "SEIntimation26",
           "fileName": "SEIntimation26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/SEIntimation26.pdf",
@@ -2021,7 +2061,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-wsvqm1",
+          "id": "auto-1794910725156-ydg6qm",
           "title": "VSL Postal Ballot Notice may26",
           "fileName": "VSL_Postal-Ballot-Notice-may26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/VSL_Postal-Ballot-Notice-may26.pdf",
@@ -2033,7 +2073,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-dryzu5",
+          "id": "auto-1794910725156-9lr3jm",
           "title": "rptQ2FY26",
           "fileName": "rptQ2FY26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/rptQ2FY26.pdf",
@@ -2045,7 +2085,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-sew9hi",
+          "id": "auto-1794910725156-napisp",
           "title": "rptQ4FY26",
           "fileName": "rptQ4FY26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/rptQ4FY26.pdf",
@@ -3639,7 +3679,7 @@
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/lb_FY_2013-2014/Postal Ballot_Voting Results_Dec 10, 2013.pdf"
         },
         {
-          "id": "auto-1794427828762-6y75s4",
+          "id": "auto-1794910725157-3c90gj",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/README.md",
@@ -3651,7 +3691,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-c4033y",
+          "id": "auto-1794910725157-8cs9g2",
           "title": "agm postal ballot index",
           "fileName": "agm-postal-ballot-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/agm-postal-ballot-index.json",
@@ -3663,7 +3703,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-0qp4ed",
+          "id": "auto-1794910725157-grgvbm",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/README.md",
@@ -3675,7 +3715,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828762-3i69jr",
+          "id": "auto-1794910725157-mc13e8",
           "title": "annual reports index",
           "fileName": "annual-reports-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/annual-reports-index.json",
@@ -3687,7 +3727,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828763-73v1ys",
+          "id": "auto-1794910725157-7pi4rs",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_subsidiary_financials/README.md",
@@ -3699,7 +3739,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794427828763-0gi0w0",
+          "id": "auto-1794910725158-url21o",
           "title": "subsidiary financials index",
           "fileName": "subsidiary-financials-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_subsidiary_financials/subsidiary-financials-index.json",
@@ -5425,7 +5465,7 @@
         "filePath": "/files/Composite_Scheme_Pdfs/Brief Details of Companies.pdf"
       },
       {
-        "id": "auto-1794427828764-qn5fu1",
+        "id": "auto-1794910725159-xjvxjr",
         "title": "composite scheme index",
         "fileName": "composite-scheme-index.json",
         "filePath": "/files/Composite_Scheme_Pdfs/composite-scheme-index.json",
@@ -5440,2526 +5480,2582 @@
     "stock_exchange": [
       {
         "id": 1,
+        "title": "SE Intimation: Investor Call Recording",
+        "period": "",
+        "fileName": "SEInvestorAudioRecording.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/SEInvestorAudioRecording.pdf"
+      },
+      {
+        "id": 2,
+        "title": "Newspaper Publication – Q2FY27 Results",
+        "period": "",
+        "fileName": "Newspaper Publication – Q2FY27 Results.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/Newspaper Publication – Q2FY27 Results.pdf"
+      },
+      {
+        "id": 3,
+        "title": "Press Release Q2 FY27 Results",
+        "period": "",
+        "fileName": "Press Release Q2 FY27 Results.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/Press Release Q2 FY27 Results.pdf"
+      },
+      {
+        "id": 4,
+        "title": "Outcome of Board Meeting November 13, 2026",
+        "period": "",
+        "fileName": "Outcome of Board Meeting November 13, 2026.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/Outcome of Board Meeting November 13, 2026.pdf"
+      },
+      {
+        "id": 5,
+        "title": "ESOP Allotment-November 02, 2026",
+        "period": "",
+        "fileName": "VSL - Allotment of Equity Shares under ESOP Nov 26.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/VSL - Allotment of Equity Shares under ESOP Nov 26.pdf"
+      },
+      {
+        "id": 6,
+        "title": "Earning Call Intimation Q2 FY27",
+        "period": "",
+        "fileName": "Earning Call Intimation Q2 FY27.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/Earning Call Intimation Q2 FY27.pdf"
+      },
+      {
+        "id": 7,
+        "title": "BM Intimation November 13, 2026",
+        "period": "",
+        "fileName": "BM Intimation November 13, 2026.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/BM Intimation November 13, 2026.pdf"
+      },
+      {
+        "id": 8,
+        "title": "VSL - Reg 30 - Incorporation of step down subsidiary in vietnam",
+        "period": "",
+        "fileName": "VSL - Reg 30 -  Incorporation of step down subsidiary in vietnam.pdf",
+        "filePath": "/files/Stock_Exchange_Pdfs/VSL - Reg 30 -  Incorporation of step down subsidiary in vietnam.pdf"
+      },
+      {
+        "id": 9,
         "title": "Copy of Newspaper Advertisement - Special Window for Transfer and Dematerialisation of Physical Securities",
         "period": "",
         "fileName": "Special Window for Transfer and Dematerialisation of Physical Securities.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Special Window for Transfer and Dematerialisation of Physical Securities.pdf"
       },
       {
-        "id": 2,
+        "id": 10,
         "title": "Change in Senior Management",
         "period": "",
         "fileName": "Change in Senior Management.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Change in Senior Management.pdf"
       },
       {
-        "id": 3,
+        "id": 11,
         "title": "ESOP Allotment – October 08 2026",
         "period": "",
         "fileName": "VSL - Allotment of Equity Shares under ESOP.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/VSL - Allotment of Equity Shares under ESOP.pdf"
       },
       {
-        "id": 4,
+        "id": 12,
         "title": "Completion of acquisition of BioForLife Italia S.r.l",
         "period": "",
         "fileName": "VSL - Reg 30 - Completion of acquisition of BioForLife Italia S.r.l.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/VSL - Reg 30 - Completion of acquisition of BioForLife Italia S.r.l.pdf"
       },
       {
-        "id": 5,
+        "id": 13,
         "title": "Closure of Trading Window for Quarter ended September 30, 2026",
         "period": "",
         "fileName": "Closure of Trading Window for Quarter ended September-30-2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Closure of Trading Window for Quarter ended September-30-2026.pdf"
       },
       {
-        "id": 6,
+        "id": 14,
         "title": "SE Intimation: Update on BioForLife Italia S.r.l. acquisition",
         "period": "",
         "fileName": "SE Intimation.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE Intimation.pdf"
       },
       {
-        "id": 7,
+        "id": 15,
         "title": "Outcome of 41st AGM",
         "period": "",
         "fileName": "SE AGM Outcome.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE AGM Outcome.pdf"
       },
       {
-        "id": 8,
+        "id": 16,
         "title": "Press Release Q1 FY27 Results",
         "period": "",
         "fileName": "Press Release26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Press Release26.pdf"
       },
       {
-        "id": 9,
+        "id": 17,
         "title": "ESOP Allotment - August 11, 2026",
         "period": "",
         "fileName": "ESOPAllotmentAugust11-2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/ESOPAllotmentAugust11-2026.pdf"
       },
       {
-        "id": 10,
+        "id": 18,
         "title": "Outcome of Board Meeting August 11, 2026",
         "period": "",
         "fileName": "OutcomefinalBoard Meeting August.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/OutcomefinalBoard Meeting August.pdf"
       },
       {
-        "id": 11,
+        "id": 19,
         "title": "BM Intimation August 11, 2026",
         "period": "",
         "fileName": "SE Intimation Board Meeting August 2026signed.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE Intimation Board Meeting August 2026signed.pdf"
       },
       {
-        "id": 12,
+        "id": 20,
         "title": "Earning Call Intimation",
         "period": "",
         "fileName": "SEEarningCallIntimationQ1FY27.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEEarningCallIntimationQ1FY27.pdf"
       },
       {
-        "id": 13,
+        "id": 21,
         "title": "Project Equinox: SPA Signed",
         "period": "",
         "fileName": "SPA-Signed.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SPA-Signed.pdf"
       },
       {
-        "id": 14,
+        "id": 22,
         "title": "Newspaper Publication -41st AGM notice",
         "period": "",
         "fileName": "Newspaper_Publication.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Newspaper_Publication.pdf"
       },
       {
-        "id": 15,
+        "id": 23,
         "title": "Letter to Shareholders - Annual Report",
         "period": "",
         "fileName": "shareholder_Letter.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/shareholder_Letter.pdf"
       },
       {
-        "id": 16,
+        "id": 24,
         "title": "Newspaper publication - AGM Notice",
         "period": "",
         "fileName": "SEIntimationsigned.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEIntimationsigned.pdf"
       },
       {
-        "id": 17,
+        "id": 25,
         "title": "SE Intimation: SEBI Warning letter",
         "period": "",
         "fileName": "SEintimationWL.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEintimationWL.pdf"
       },
       {
-        "id": 18,
+        "id": 26,
         "title": "Postal ballot Result Dt. June 28, 2026",
         "period": "",
         "fileName": "PostalballotResult.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/PostalballotResult.pdf"
       },
       {
-        "id": 19,
+        "id": 27,
         "title": "Closure of Trading Window June 30, 2026",
         "period": "",
         "fileName": "ClosureofTrading.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/ClosureofTrading.pdf"
       },
       {
-        "id": 20,
+        "id": 28,
         "title": "Viyash Investor Day",
         "period": "",
         "fileName": "ViyashInvestorDay.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/ViyashInvestorDay.pdf"
       },
       {
-        "id": 21,
+        "id": 29,
         "title": "SE Viyash Investor Day 2026",
         "period": "",
         "fileName": "ViyashInvestorDay2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/ViyashInvestorDay2026.pdf"
       },
       {
-        "id": 22,
+        "id": 30,
         "title": "SE Intimation: BioForLife Italia s.r.l. Acquisition",
         "period": "",
         "fileName": "StockExchangeCorrespondenceIntimation.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceIntimation.pdf"
       },
       {
-        "id": 23,
+        "id": 31,
         "title": "Press Release: BioForLife Italia s.r.l. Acquisition",
         "period": "",
         "fileName": "StockExchangeCorrespondencePressrelease.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondencePressrelease.pdf"
       },
       {
-        "id": 24,
+        "id": 32,
         "title": "RPT Q4 FY 26",
         "period": "Q4",
         "fileName": "rptQ4FY26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/rptQ4FY26.pdf"
       },
       {
-        "id": 25,
+        "id": 33,
         "title": "RPT Q2 FY 26",
         "period": "Q2",
         "fileName": "rptQ2FY26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/rptQ2FY26.pdf"
       },
       {
-        "id": 26,
+        "id": 34,
         "title": "SE Intimation: Postal Ballot Notice",
         "period": "",
         "fileName": "SEIntimation26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEIntimation26.pdf"
       },
       {
-        "id": 27,
+        "id": 35,
         "title": "Postal Ballot Notice: Appointment of NEDs",
         "period": "",
         "fileName": "VSL_Postal-Ballot-Notice-may26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/VSL_Postal-Ballot-Notice-may26.pdf"
       },
       {
-        "id": 28,
+        "id": 36,
         "title": "Newspaper Publication IEPF",
         "period": "",
         "fileName": "SE-Covering-newspaper-Publication-IEPF.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE-Covering-newspaper-Publication-IEPF.pdf"
       },
       {
-        "id": 29,
+        "id": 37,
         "title": "Credit Rating withdrawal- (Ind-Ra)",
         "period": "",
         "fileName": "Credit-Rating-withdrawal-Ind-Ra.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Credit-Rating-withdrawal-Ind-Ra.pdf"
       },
       {
-        "id": 30,
+        "id": 38,
         "title": "Newspaper publication-Audited Financial Results",
         "period": "",
         "fileName": "FinancialResults20052026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/FinancialResults20052026.pdf"
       },
       {
-        "id": 31,
+        "id": 39,
         "title": "Outcome of Board Meeting May 19, 2026",
         "period": "",
         "fileName": "IFQF4-Quarterly_Financial_4.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/IFQF4-Quarterly_Financial_4.pdf"
       },
       {
-        "id": 32,
+        "id": 40,
         "title": "ESOP Allotment-April 28, 2026",
         "period": "",
         "fileName": "SOP-Allotment-April-28-2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SOP-Allotment-April-28-2026.pdf"
       },
       {
-        "id": 33,
+        "id": 41,
         "title": "SE Intimation-Change in Company Website",
         "period": "",
         "fileName": "SE Intimation-Change in Company Website.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE Intimation-Change in Company Website.pdf"
       },
       {
-        "id": 34,
+        "id": 42,
         "title": "ESOP Allotment – April 02, 2026",
         "period": "",
         "fileName": "ESOP-SE-intimation-April-2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/ESOP-SE-intimation-April-2026.pdf"
       },
       {
-        "id": 35,
+        "id": 43,
         "title": "NED Resignation",
         "period": "",
         "fileName": "SE-Intimation-Fabian-Resignationsigned.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SE-Intimation-Fabian-Resignationsigned.pdf"
       },
       {
-        "id": 36,
+        "id": 44,
         "title": "Closure of Trading Window",
         "period": "",
         "fileName": "SEIntimationClosingofTradingindow.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEIntimationClosingofTradingindow.pdf"
       },
       {
-        "id": 37,
+        "id": 45,
         "title": "SE Intimation : Credit Rating Letter",
         "period": "2026",
         "fileName": "StockExchangeCorrespondenceData0.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData0.pdf"
       },
       {
-        "id": 38,
+        "id": 46,
         "title": "Postal Ballot Results – Appointment of MD and change in Designation",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData1.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData1.pdf"
       },
       {
-        "id": 39,
+        "id": 47,
         "title": "RPT-Q4 2024-25",
         "period": "Q4 2024-2025",
         "fileName": "StockExchangeCorrespondenceData2.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData2.pdf"
       },
       {
-        "id": 40,
+        "id": 48,
         "title": "RPT-Q2 2025-26",
         "period": "Q2 2025-2026",
         "fileName": "StockExchangeCorrespondenceData3.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData3.pdf"
       },
       {
-        "id": 41,
+        "id": 49,
         "title": "SE Intimation: ESOP Allotment",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData4.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData4.pdf"
       },
       {
-        "id": 42,
+        "id": 50,
         "title": "Newspaper Publication – Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData5.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData5.pdf"
       },
       {
-        "id": 43,
+        "id": 51,
         "title": "SE Intimation: Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData6.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData6.pdf"
       },
       {
-        "id": 44,
+        "id": 52,
         "title": "Newspaper Publication of Q3 Unaudited Results",
         "period": "2025-2026",
         "fileName": "StockExchangeCorrespondenceData7.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData7.pdf"
       },
       {
-        "id": 45,
+        "id": 53,
         "title": "Investor Presentation",
         "period": "Q3 2025-2026",
         "fileName": "StockExchangeCorrespondenceData8.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData8.pdf"
       },
       {
-        "id": 46,
+        "id": 54,
         "title": "Outcome of Board Meeting February 05",
         "period": "2026",
         "fileName": "StockExchangeCorrespondenceData9.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData9.pdf"
       },
       {
-        "id": 47,
+        "id": 55,
         "title": "BM Intimation February 05",
         "period": "2026",
         "fileName": "StockExchangeCorrespondenceData10.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData10.pdf"
       },
       {
-        "id": 48,
+        "id": 56,
         "title": "Withdrawn the credit rating – Symed Labs Limited",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData11.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData11.pdf"
       },
       {
-        "id": 49,
+        "id": 57,
         "title": "Intimation of Change of Name",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData12.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData12.pdf"
       },
       {
-        "id": 50,
+        "id": 58,
         "title": "SE Intimation : ESOP Allotment December 30",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData13.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData13.pdf"
       },
       {
-        "id": 51,
+        "id": 59,
         "title": "Postal Ballot Results : Change of Name and Object Clause",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData14.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData14.pdf"
       },
       {
-        "id": 52,
+        "id": 60,
         "title": "Closure of Trading Window December",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData15.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData15.pdf"
       },
       {
-        "id": 53,
+        "id": 61,
         "title": "Outcome of Board – Effectiveness of scheme and Change in management",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData16.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData16.pdf"
       },
       {
-        "id": 54,
+        "id": 62,
         "title": "SE Intimation : ESOP Allotment December 11",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData17.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData17.pdf"
       },
       {
-        "id": 55,
+        "id": 63,
         "title": "Newspaper Publication – Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData18.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData18.pdf"
       },
       {
-        "id": 56,
+        "id": 64,
         "title": "Notice of Postal Ballot – Change of Name and Alteration of MOA",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData19.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData19.pdf"
       },
       {
-        "id": 57,
+        "id": 65,
         "title": "Amendments to MOA and AOA",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData20.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData20.pdf"
       },
       {
-        "id": 58,
+        "id": 66,
         "title": "Earnings call transcript",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData21.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData21.pdf"
       },
       {
-        "id": 59,
+        "id": 67,
         "title": "Newspaper Publication of Results for Q1",
         "period": "FY 2025-26",
         "fileName": "StockExchangeCorrespondenceData22.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData22.pdf"
       },
       {
-        "id": 60,
+        "id": 68,
         "title": "Outcome of BM November 14",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData23.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData23.pdf"
       },
       {
-        "id": 61,
+        "id": 69,
         "title": "SE Intimation: ESOP Allotment",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData24.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData24.pdf"
       },
       {
-        "id": 62,
+        "id": 70,
         "title": "Proposal for change of name of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData25.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData25.pdf"
       },
       {
-        "id": 63,
+        "id": 71,
         "title": "Outcome of postal ballot – Result and Scrutinizer Report – Appointment of Mr. Anuj Poddar.",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData26.pdf"
       },
       {
-        "id": 64,
+        "id": 72,
         "title": "Board Meeting Intimation-14th November",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData27.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData27.pdf"
       },
       {
-        "id": 65,
+        "id": 73,
         "title": "SE Intimation – Tax Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData28.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData28.pdf"
       },
       {
-        "id": 66,
+        "id": 74,
         "title": "SE Intimation: ESOP Allotment",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData29.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData29.pdf"
       },
       {
-        "id": 67,
+        "id": 75,
         "title": "Newspaper Publication: Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData30.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData30.pdf"
       },
       {
-        "id": 68,
+        "id": 76,
         "title": "SE Intimation: Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData31.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData31.pdf"
       },
       {
-        "id": 69,
+        "id": 77,
         "title": "Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData32.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData32.pdf"
       },
       {
-        "id": 70,
+        "id": 78,
         "title": "Newspaper Publication: Re-lodgement of Shares",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData33.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData33.pdf"
       },
       {
-        "id": 71,
+        "id": 79,
         "title": "Closure of Trading Window September",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData34.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData34.pdf"
       },
       {
-        "id": 72,
+        "id": 80,
         "title": "SE Intimation: ESOP Allotment",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData35.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData35.pdf"
       },
       {
-        "id": 73,
+        "id": 81,
         "title": "Announcement under Regulation 30 – Update",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData36.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData36.pdf"
       },
       {
-        "id": 74,
+        "id": 82,
         "title": "SE Intimation: Outcome of BM September 05",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData37.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData37.pdf"
       },
       {
-        "id": 75,
+        "id": 83,
         "title": "SE Intimation: Appointment of NED",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData38.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData38.pdf"
       },
       {
-        "id": 76,
+        "id": 84,
         "title": "Proceedings of 40th Annual General Meeting of the Company",
         "period": "Q1 2025-2026",
         "fileName": "StockExchangeCorrespondenceData39.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData39.pdf"
       },
       {
-        "id": 77,
+        "id": 85,
         "title": "Newspaper Publication of Financial Results for Q1 FY 2025-26",
         "period": "Q1 2025-2026",
         "fileName": "StockExchangeCorrespondenceData40.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData40.pdf"
       },
       {
-        "id": 78,
+        "id": 86,
         "title": "AGM Results August 8, 2025",
         "period": "2024-2025",
         "fileName": "StockExchangeCorrespondenceData41.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData41.pdf"
       },
       {
-        "id": 79,
+        "id": 87,
         "title": "Intimation under Regulations 30 -Proposed change in Management structure",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData42.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData42.pdf"
       },
       {
-        "id": 80,
+        "id": 88,
         "title": "Investor Presentation Q1 FY26",
         "period": "Q1 2025-2026",
         "fileName": "StockExchangeCorrespondenceData43.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData43.pdf"
       },
       {
-        "id": 81,
+        "id": 89,
         "title": "Outcome of BM August 08",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData44.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData44.pdf"
       },
       {
-        "id": 82,
+        "id": 90,
         "title": "SE Intimation-NCLT Notice to Shareholders and Creditors",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData45.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData45.pdf"
       },
       {
-        "id": 83,
+        "id": 91,
         "title": "Intimation under Regulation 30",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData46.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData46.pdf"
       },
       {
-        "id": 84,
+        "id": 92,
         "title": "Post-Annual report Dispatch Newspaper Notice",
         "period": "Q2 2025-2026",
         "fileName": "StockExchangeCorrespondenceData47.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData47.pdf"
       },
       {
-        "id": 85,
+        "id": 93,
         "title": "Letter to Shareholder- SE Disclosure",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData48.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData48.pdf"
       },
       {
-        "id": 86,
+        "id": 94,
         "title": "Pre AGM Newspaper Advertisement- SE Disclosure",
         "period": "Q2 2025-2026",
         "fileName": "StockExchangeCorrespondenceData49.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData49.pdf"
       },
       {
-        "id": 87,
+        "id": 95,
         "title": "Board Approval – ID Re-appointment",
         "period": "Q1 2025-2026",
         "fileName": "StockExchangeCorrespondenceData50.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData50.pdf"
       },
       {
-        "id": 88,
+        "id": 96,
         "title": "Closure of Trading Window June",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData51.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData51.pdf"
       },
       {
-        "id": 89,
+        "id": 97,
         "title": "Allotment of shares under Sequent ESOP",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData52.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData52.pdf"
       },
       {
-        "id": 90,
+        "id": 98,
         "title": "Allotment of Equity shares under SeQuent ESOP",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData53.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData53.pdf"
       },
       {
-        "id": 91,
+        "id": 99,
         "title": "Sequent_ Secretarial Compliance Report _FY",
         "period": "2024-25",
         "fileName": "StockExchangeCorrespondenceData54.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData54.pdf"
       },
       {
-        "id": 92,
+        "id": 100,
         "title": "Newspaper Publication of Financial Results for Q4 FY 2024-25",
         "period": "Q4 2024-2025",
         "fileName": "StockExchangeCorrespondenceData55.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData55.pdf"
       },
       {
-        "id": 93,
+        "id": 101,
         "title": "Outcome of Board Meeting May 20",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData56.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData56.pdf"
       },
       {
-        "id": 94,
+        "id": 102,
         "title": "Investor Conference intimation 21st May 2025",
         "period": "Q4 2024-2025",
         "fileName": "StockExchangeCorrespondenceData57.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData57.pdf"
       },
       {
-        "id": 95,
+        "id": 103,
         "title": "Board Meeting intimation-20th May",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData58.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData58.pdf"
       },
       {
-        "id": 96,
+        "id": 104,
         "title": "Investor Meet Intimation April 29",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData59.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData59.pdf"
       },
       {
-        "id": 97,
+        "id": 105,
         "title": "Shifting of Registered office from Maharashtra to Telangana",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData60.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData60.pdf"
       },
       {
-        "id": 98,
+        "id": 106,
         "title": "Sequent_Secretarial Compliance Report_FY",
         "period": "2023-24",
         "fileName": "StockExchangeCorrespondenceData61.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData61.pdf"
       },
       {
-        "id": 99,
+        "id": 107,
         "title": "Trading window closure",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData62.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData62.pdf"
       },
       {
-        "id": 100,
+        "id": 108,
         "title": "Report of Scrutinizer- Appointment of Ms. Revati Parag Kasture",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData63.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData63.pdf"
       },
       {
-        "id": 101,
+        "id": 109,
         "title": "Investor meet Intimation February 13",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData64.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData64.pdf"
       },
       {
-        "id": 102,
+        "id": 110,
         "title": "Board Meeting Intimation – February 11",
         "period": "2025",
         "fileName": "StockExchangeCorrespondenceData65.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData65.pdf"
       },
       {
-        "id": 103,
+        "id": 111,
         "title": "Notice of postal ballot- Appointment of Independent Director",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData66.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData66.pdf"
       },
       {
-        "id": 104,
+        "id": 112,
         "title": "Trading window closure",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData67.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData67.pdf"
       },
       {
-        "id": 105,
+        "id": 113,
         "title": "Update on change in Directorate and Key Managerial Personnel",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData68.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData68.pdf"
       },
       {
-        "id": 106,
+        "id": 114,
         "title": "Newspaper publication for shifting of Registered office",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData69.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData69.pdf"
       },
       {
-        "id": 107,
+        "id": 115,
         "title": "Report of Scrutinizer-Shifting of Registered office",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData70.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData70.pdf"
       },
       {
-        "id": 108,
+        "id": 116,
         "title": "Acquisition of (i) N-VET AB, Sweden (ii) Alivira Italia SRL, Italy",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData71.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData71.pdf"
       },
       {
-        "id": 109,
+        "id": 117,
         "title": "Investor Presentation Q2 FY25",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData72.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData72.pdf"
       },
       {
-        "id": 110,
+        "id": 118,
         "title": "Outcome of Board Meeting November 13",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData73.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData73.pdf"
       },
       {
-        "id": 111,
+        "id": 119,
         "title": "Intimation of Board Meeting – November 13",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData74.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData74.pdf"
       },
       {
-        "id": 112,
+        "id": 120,
         "title": "Investor Meet Intimation -November 14",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData75.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData75.pdf"
       },
       {
-        "id": 113,
+        "id": 121,
         "title": "Newspaper Advertisement – Notice of postal ballot for shifting of RO",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData76.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData76.pdf"
       },
       {
-        "id": 114,
+        "id": 122,
         "title": "Notice of postal ballot – SSL Change of RO – October 29",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData77.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData77.pdf"
       },
       {
-        "id": 115,
+        "id": 123,
         "title": "Press Release- August 19",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData78.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData78.pdf"
       },
       {
-        "id": 116,
+        "id": 124,
         "title": "Newspaper Advertisement – Extract of unaudited Financial results – June 30",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData79.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData79.pdf"
       },
       {
-        "id": 117,
+        "id": 125,
         "title": "ESOP Grant under SeQuent Scientific Employee Stock Option Plan 2020 dated September 06",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData80.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData80.pdf"
       },
       {
-        "id": 118,
+        "id": 126,
         "title": "Proceedings of Thirty NINTH Annual General Meeting of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData81.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData81.pdf"
       },
       {
-        "id": 119,
+        "id": 127,
         "title": "Closure of trading window",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData82.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData82.pdf"
       },
       {
-        "id": 120,
+        "id": 128,
         "title": "Investor meet Intimation – October 09",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData83.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData83.pdf"
       },
       {
-        "id": 121,
+        "id": 129,
         "title": "Shifting of Registered Office and amendment in MOA",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData84.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData84.pdf"
       },
       {
-        "id": 122,
+        "id": 130,
         "title": "Intimation of Board Meeting – August 14",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData85.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData85.pdf"
       },
       {
-        "id": 123,
+        "id": 131,
         "title": "Investor Meet Intimation – August 14",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData86.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData86.pdf"
       },
       {
-        "id": 124,
+        "id": 132,
         "title": "Sequent Intimation Schedule of Analyst or Institutional Investors Meeting",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData87.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData87.pdf"
       },
       {
-        "id": 125,
+        "id": 133,
         "title": "Outcome of Postal Ballot – Results and Scrutinizer Report",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData88.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData88.pdf"
       },
       {
-        "id": 126,
+        "id": 134,
         "title": "Sequent Intimation Schedule of Analyst or Institutional Investors Meeting",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData89.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData89.pdf"
       },
       {
-        "id": 127,
+        "id": 135,
         "title": "Intimation for Closure of Trading Window – July 01",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData90.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData90.pdf"
       },
       {
-        "id": 128,
+        "id": 136,
         "title": "Newspaper Advertisement – Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData91.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData91.pdf"
       },
       {
-        "id": 129,
+        "id": 137,
         "title": "Notice of postal Ballot dated 13-06",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData92.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData92.pdf"
       },
       {
-        "id": 130,
+        "id": 138,
         "title": "Disclosure of Related Party Transactions for the half year ended September 30",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData93.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData93.pdf"
       },
       {
-        "id": 131,
+        "id": 139,
         "title": "Outcome of a Board Meeting May 15",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData94.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData94.pdf"
       },
       {
-        "id": 132,
+        "id": 140,
         "title": "Investor Meet Intimation – May 16",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData95.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData95.pdf"
       },
       {
-        "id": 133,
+        "id": 141,
         "title": "Intimation of Board Meeting – May 15",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData96.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData96.pdf"
       },
       {
-        "id": 134,
+        "id": 142,
         "title": "Clarification w.r.t Outcome of Board meeting April 16",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData97.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData97.pdf"
       },
       {
-        "id": 135,
+        "id": 143,
         "title": "Outcome of a Board Meeting February 13",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData98.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData98.pdf"
       },
       {
-        "id": 136,
+        "id": 144,
         "title": "Outcome of a Board Meeting February 05",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData99.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData99.pdf"
       },
       {
-        "id": 137,
+        "id": 145,
         "title": "Outcome of a Board Meeting November 06",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData100.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData100.pdf"
       },
       {
-        "id": 138,
+        "id": 146,
         "title": "Outcome of a Board Meeting September 14",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData101.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData101.pdf"
       },
       {
-        "id": 139,
+        "id": 147,
         "title": "Outcome of a Board Meeting August 10",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData102.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData102.pdf"
       },
       {
-        "id": 140,
+        "id": 148,
         "title": "Newspaper Publication of Financial Results for Q3",
         "period": "FY 2023-24",
         "fileName": "StockExchangeCorrespondenceData103.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData103.pdf"
       },
       {
-        "id": 141,
+        "id": 149,
         "title": "Intimation of Board Meeting Feb 13",
         "period": "2024",
         "fileName": "StockExchangeCorrespondenceData104.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData104.pdf"
       },
       {
-        "id": 142,
+        "id": 150,
         "title": "Intimation of Board Meeting Nov 06",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData105.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData105.pdf"
       },
       {
-        "id": 143,
+        "id": 151,
         "title": "Intimation of Board Meeting Aug 10",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData106.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData106.pdf"
       },
       {
-        "id": 144,
+        "id": 152,
         "title": "Resignation of Joint Managing Director",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData107.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData107.pdf"
       },
       {
-        "id": 145,
+        "id": 153,
         "title": "Outcome of Postal Ballot – Results and Scrutinizer Report",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData108.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData108.pdf"
       },
       {
-        "id": 146,
+        "id": 154,
         "title": "Newspaper Advertisement – Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData109.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData109.pdf"
       },
       {
-        "id": 147,
+        "id": 155,
         "title": "Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData110.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData110.pdf"
       },
       {
-        "id": 148,
+        "id": 156,
         "title": "Amalgamation of Vila_Vina with Comercial Vila Vetrinaria",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData111.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData111.pdf"
       },
       {
-        "id": 149,
+        "id": 157,
         "title": "Appointment of Chief Financial Officer of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData112.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData112.pdf"
       },
       {
-        "id": 150,
+        "id": 158,
         "title": "Disclosure for USFDA observation",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData113.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData113.pdf"
       },
       {
-        "id": 151,
+        "id": 159,
         "title": "Discontinuation of Tarapur Operations",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData114.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData114.pdf"
       },
       {
-        "id": 152,
+        "id": 160,
         "title": "Resignation of Chief Financial Officer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData115.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData115.pdf"
       },
       {
-        "id": 153,
+        "id": 161,
         "title": "Revision in Credit Rating",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData116.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData116.pdf"
       },
       {
-        "id": 154,
+        "id": 162,
         "title": "Sale of Land",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData117.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData117.pdf"
       },
       {
-        "id": 155,
+        "id": 163,
         "title": "Secretarial Compliance Report",
         "period": "FY 2022-23",
         "fileName": "StockExchangeCorrespondenceData118.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData118.pdf"
       },
       {
-        "id": 156,
+        "id": 164,
         "title": "SE Resignation of CS",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData119.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData119.pdf"
       },
       {
-        "id": 157,
+        "id": 165,
         "title": "Earning Call Transcript",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData120.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData120.pdf"
       },
       {
-        "id": 158,
+        "id": 166,
         "title": "SeQuent Q1FY24 Con call Invite",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData121.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData121.pdf"
       },
       {
-        "id": 159,
+        "id": 167,
         "title": "AGM Notice – August 30",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData122.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData122.pdf"
       },
       {
-        "id": 160,
+        "id": 168,
         "title": "Disclosure under Regulation 30 -Earning Call Transcript",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData123.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData123.pdf"
       },
       {
-        "id": 161,
+        "id": 169,
         "title": "Newspaper Publication of Financial Results for Q4",
         "period": "FY 2022-23",
         "fileName": "StockExchangeCorrespondenceData124.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData124.pdf"
       },
       {
-        "id": 162,
+        "id": 170,
         "title": "Investor Meet Outcome – May 23",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData125.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData125.pdf"
       },
       {
-        "id": 163,
+        "id": 171,
         "title": "Investor Meet Intimation– May 24",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData126.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData126.pdf"
       },
       {
-        "id": 164,
+        "id": 172,
         "title": "Outcome of Board Meeting – May 23",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData127.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData127.pdf"
       },
       {
-        "id": 165,
+        "id": 173,
         "title": "Intimation of Board Meeting – May 23",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData128.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData128.pdf"
       },
       {
-        "id": 166,
+        "id": 174,
         "title": "Intimation for Closure of Trading Window – April 01",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData129.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData129.pdf"
       },
       {
-        "id": 167,
+        "id": 175,
         "title": "Disclosure under Regulation 30 -Earning Call Transcript",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData130.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData130.pdf"
       },
       {
-        "id": 168,
+        "id": 176,
         "title": "Newspaper Publication of Financial Results for Q3",
         "period": "FY 2022-23",
         "fileName": "StockExchangeCorrespondenceData131.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData131.pdf"
       },
       {
-        "id": 169,
+        "id": 177,
         "title": "Investor Meet Outcome – February 15",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData132.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData132.pdf"
       },
       {
-        "id": 170,
+        "id": 178,
         "title": "Outcome of Board Meeting – February 14",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData133.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData133.pdf"
       },
       {
-        "id": 171,
+        "id": 179,
         "title": "Investor Meet Intimation – February 15, 2023.",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData134.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData134.pdf"
       },
       {
-        "id": 172,
+        "id": 180,
         "title": "Intimation of Board Meeting – February 14, 2023.",
         "period": "2023",
         "fileName": "StockExchangeCorrespondenceData135.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData135.pdf"
       },
       {
-        "id": 173,
+        "id": 181,
         "title": "Outcome of Postal Ballot – Results and Scrutinizer Report.",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData136.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData136.pdf"
       },
       {
-        "id": 174,
+        "id": 182,
         "title": "Announcement under Regulation 30 – Resignation of Director.",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData137.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData137.pdf"
       },
       {
-        "id": 175,
+        "id": 183,
         "title": "Newspaper Advertisement – Completion of dispatch of Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData138.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData138.pdf"
       },
       {
-        "id": 176,
+        "id": 184,
         "title": "Disclosure of Related Party Transactions for the half year ended September 30, 2022.",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData139.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData139.pdf"
       },
       {
-        "id": 177,
+        "id": 185,
         "title": "Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData140.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData140.pdf"
       },
       {
-        "id": 178,
+        "id": 186,
         "title": "Outcome of Board Meeting – November 07",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData141.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData141.pdf"
       },
       {
-        "id": 179,
+        "id": 187,
         "title": "Disclosures under Regulation 30.",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData142.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData142.pdf"
       },
       {
-        "id": 180,
+        "id": 188,
         "title": "Investor Meet Intimation – November 08, 2022.",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData143.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData143.pdf"
       },
       {
-        "id": 181,
+        "id": 189,
         "title": "Intimation of Board Meeting – November 07, 2022.",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData144.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData144.pdf"
       },
       {
-        "id": 182,
+        "id": 190,
         "title": "AGM Proceedings – FY 2022.",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData145.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData145.pdf"
       },
       {
-        "id": 183,
+        "id": 191,
         "title": "Newspaper Advertisement-Post Dispatch of Notice of AGM",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData146.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData146.pdf"
       },
       {
-        "id": 184,
+        "id": 192,
         "title": "Newspaper Advertisement – 37th AGM to be held through VC / OAV",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData147.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData147.pdf"
       },
       {
-        "id": 185,
+        "id": 193,
         "title": "Newspaper Publication of Financial Results for Q1 FY 2022-23.",
         "period": "FY 2022-23",
         "fileName": "StockExchangeCorrespondenceData148.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData148.pdf"
       },
       {
-        "id": 186,
+        "id": 194,
         "title": "Re-constitution of Materiality Committee.",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData149.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData149.pdf"
       },
       {
-        "id": 187,
+        "id": 195,
         "title": "Outcome of Board Meeting held on August 08",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData150.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData150.pdf"
       },
       {
-        "id": 188,
+        "id": 196,
         "title": "Grant of Options under SeQuent ESOP",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData151.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData151.pdf"
       },
       {
-        "id": 189,
+        "id": 197,
         "title": "Appointment of Chief Financial Officer of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData152.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData152.pdf"
       },
       {
-        "id": 190,
+        "id": 198,
         "title": "Disclosure of Related Party Transactions for the half year ended March 31",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData153.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData153.pdf"
       },
       {
-        "id": 191,
+        "id": 199,
         "title": "Secretarial Compliance Report",
         "period": "FY 2021-22",
         "fileName": "StockExchangeCorrespondenceData154.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData154.pdf"
       },
       {
-        "id": 192,
+        "id": 200,
         "title": "Newspaper Publication of Financial Results for Q4",
         "period": "FY 2021-22",
         "fileName": "StockExchangeCorrespondenceData155.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData155.pdf"
       },
       {
-        "id": 193,
+        "id": 201,
         "title": "Outcome of Board Meeting held on May 25",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData157.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData157.pdf"
       },
       {
-        "id": 194,
+        "id": 202,
         "title": "Investor Meet Intimation – May 26",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData158.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData158.pdf"
       },
       {
-        "id": 195,
+        "id": 203,
         "title": "Intimation of Board Meeting – May 25",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData159.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData159.pdf"
       },
       {
-        "id": 196,
+        "id": 204,
         "title": "Fire Incident at wholly owned subsidiary's Unit",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData160.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData160.pdf"
       },
       {
-        "id": 197,
+        "id": 205,
         "title": "Allotment of Equity Shares under SeQuent ESOP",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData161.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData161.pdf"
       },
       {
-        "id": 198,
+        "id": 206,
         "title": "Resignation of Chief Financial Officer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData162.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData162.pdf"
       },
       {
-        "id": 199,
+        "id": 207,
         "title": "Grant of Options under SeQuent ESOP",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData163.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData163.pdf"
       },
       {
-        "id": 200,
+        "id": 208,
         "title": "Outcome of Board Meeting held on February 11",
         "period": "2022",
         "fileName": "StockExchangeCorrespondenceData164.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData164.pdf"
       },
       {
-        "id": 201,
+        "id": 209,
         "title": "Change in Managing Director and Chief Executive Officer of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData165.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData165.pdf"
       },
       {
-        "id": 202,
+        "id": 210,
         "title": "Consolidation of residual stake in Evance Group, Brazil",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData166.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData166.pdf"
       },
       {
-        "id": 203,
+        "id": 211,
         "title": "Acquisition of Nourrie",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData167.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData167.pdf"
       },
       {
-        "id": 204,
+        "id": 212,
         "title": "Intimation of Strike off Elysian Life Science Private Limited, a wholly owned subsidiary of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData168.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData168.pdf"
       },
       {
-        "id": 205,
+        "id": 213,
         "title": "Investor Meet Intimation – November 18 and 19",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData169.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData169.pdf"
       },
       {
-        "id": 206,
+        "id": 214,
         "title": "Outcome of Board Meeting held on November 01",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData170.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData170.pdf"
       },
       {
-        "id": 207,
+        "id": 215,
         "title": "Investor Meet Intimation – November 02",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData171.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData171.pdf"
       },
       {
-        "id": 208,
+        "id": 216,
         "title": "Intimation of Board Meeting – November 01",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData172.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData172.pdf"
       },
       {
-        "id": 209,
+        "id": 217,
         "title": "Intimation for Closure of Trading Window – October 01",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData173.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData173.pdf"
       },
       {
-        "id": 210,
+        "id": 218,
         "title": "Newspaper Advertisement – Extract of unaudited Financial results – June 30",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData174.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData174.pdf"
       },
       {
-        "id": 211,
+        "id": 219,
         "title": "Intimation of Board Meeting – June 30",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData175.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData175.pdf"
       },
       {
-        "id": 212,
+        "id": 220,
         "title": "Proceedings of Thirty Sixth Annual General Meeting of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData176.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData176.pdf"
       },
       {
-        "id": 213,
+        "id": 221,
         "title": "Post Newspaper AGM Intimation",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData177.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData177.pdf"
       },
       {
-        "id": 214,
+        "id": 222,
         "title": "Newspaper Advertisement – 36th AGM to be held through VC / OAV",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData178.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData178.pdf"
       },
       {
-        "id": 215,
+        "id": 223,
         "title": "Outcome of Board Meeting held on August 10",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData179.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData179.pdf"
       },
       {
-        "id": 216,
+        "id": 224,
         "title": "Investor Meet Intimation – August 11",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData180.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData180.pdf"
       },
       {
-        "id": 217,
+        "id": 225,
         "title": "Intimation of Board Meeting – August 10",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData182.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData182.pdf"
       },
       {
-        "id": 218,
+        "id": 226,
         "title": "Newspaper Advertisement – Extract of Audited Financial results – March 31",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData183.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData183.pdf"
       },
       {
-        "id": 219,
+        "id": 227,
         "title": "SeQuent announced EUGMP approval for its tablets dosage form in Turkey",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData184.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData184.pdf"
       },
       {
-        "id": 220,
+        "id": 228,
         "title": "Intimation for Closure of Trading Window – July 01",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData185.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData185.pdf"
       },
       {
-        "id": 221,
+        "id": 229,
         "title": "Outcome of Board Meeting held on June 30",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData186.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData186.pdf"
       },
       {
-        "id": 222,
+        "id": 230,
         "title": "Intimation for Closure of Trading Window – April 01",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData187.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData187.pdf"
       },
       {
-        "id": 223,
+        "id": 231,
         "title": "Related Party Transactions for the half year ended March 31",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData188.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData188.pdf"
       },
       {
-        "id": 224,
+        "id": 232,
         "title": "Related Party Transactions for the half year ended September 30",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData189.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData189.pdf"
       },
       {
-        "id": 225,
+        "id": 233,
         "title": "Newspaper Advertisement – Notice of Postal Ballot",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData190.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData190.pdf"
       },
       {
-        "id": 226,
+        "id": 234,
         "title": "Newspaper Advertisement – Extract of Unaudited Financial results – December 31",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData191.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData191.pdf"
       },
       {
-        "id": 227,
+        "id": 235,
         "title": "Press Release-January 28",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData192.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData192.pdf"
       },
       {
-        "id": 228,
+        "id": 236,
         "title": "Newspaper Advertisement – January 28",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData193.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData193.pdf"
       },
       {
-        "id": 229,
+        "id": 237,
         "title": "Investor Meet Intimation – February 4",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData194.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData194.pdf"
       },
       {
-        "id": 230,
+        "id": 238,
         "title": "Intimation of Board Meeting – February 3",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData195.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData195.pdf"
       },
       {
-        "id": 231,
+        "id": 239,
         "title": "Intimation for Closure of Trading Window – January 1",
         "period": "2021",
         "fileName": "StockExchangeCorrespondenceData196.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData196.pdf"
       },
       {
-        "id": 232,
+        "id": 240,
         "title": "Schedule of meeting with investors/analysts – December 22",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData197.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData197.pdf"
       },
       {
-        "id": 233,
+        "id": 241,
         "title": "Outcome of Board Meeting held on December 14",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData198.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData198.pdf"
       },
       {
-        "id": 234,
+        "id": 242,
         "title": "Change in Director – Appointment of Dr. Fabian Kausche",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData199.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData199.pdf"
       },
       {
-        "id": 235,
+        "id": 243,
         "title": "Press Release – SeQuent announced launch of Citramox® LA in EU",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData200.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData200.pdf"
       },
       {
-        "id": 236,
+        "id": 244,
         "title": "Press Release – SeQuent announced launch of inhouse developed Halofusol® in EU",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData201.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData201.pdf"
       },
       {
-        "id": 237,
+        "id": 245,
         "title": "Related Party Transactions for the half year ended September 30",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData202.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData202.pdf"
       },
       {
-        "id": 238,
+        "id": 246,
         "title": "Newspaper Advertisement – Extract of Unaudited Financial results – September 30",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData203.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData203.pdf"
       },
       {
-        "id": 239,
+        "id": 247,
         "title": "Change in Directorate",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData204.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData204.pdf"
       },
       {
-        "id": 240,
+        "id": 248,
         "title": "Intimation pursuant to Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations",
         "period": "2015",
         "fileName": "StockExchangeCorrespondenceData205.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData205.pdf"
       },
       {
-        "id": 241,
+        "id": 249,
         "title": "Intimation of Analysts/ Investors Conference call (Reschedule)",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData206.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData206.pdf"
       },
       {
-        "id": 242,
+        "id": 250,
         "title": "Update on Consolidation of Shareholding in Fendigo BV, Netherlands to make Fendigo BV a Wholly Owned Subsidiary of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData207.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData207.pdf"
       },
       {
-        "id": 243,
+        "id": 251,
         "title": "Investor Meet Intimation – November 6",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData208.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData208.pdf"
       },
       {
-        "id": 244,
+        "id": 252,
         "title": "Intimation of Board Meeting – November 6",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData209.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData209.pdf"
       },
       {
-        "id": 245,
+        "id": 253,
         "title": "Revision in Credit Rating",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData210.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData210.pdf"
       },
       {
-        "id": 246,
+        "id": 254,
         "title": "Completion of Sale of Investments held in Strides Pharma Science Limited",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData211.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData211.pdf"
       },
       {
-        "id": 247,
+        "id": 255,
         "title": "Request for reclassification of shareholding from 'Promoter and Promoter Group' to 'Public' Category'",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData212.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData212.pdf"
       },
       {
-        "id": 248,
+        "id": 256,
         "title": "Consolidation of shareholding in Provet Veteriner Urunleri San. Ve Tic. A. S., Turkey",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData213.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData213.pdf"
       },
       {
-        "id": 249,
+        "id": 257,
         "title": "Post Offer Advertisement",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData214.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData214.pdf"
       },
       {
-        "id": 250,
+        "id": 258,
         "title": "Pre-Offer Advertisement",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData215.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData215.pdf"
       },
       {
-        "id": 251,
+        "id": 259,
         "title": "Proceedings of Thirty Fifth Annual General Meeting of the Company",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData216.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData216.pdf"
       },
       {
-        "id": 252,
+        "id": 260,
         "title": "Board reconstitution",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData217.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData217.pdf"
       },
       {
-        "id": 253,
+        "id": 261,
         "title": "Press Release on Board reconstitution",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData218.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData218.pdf"
       },
       {
-        "id": 254,
+        "id": 262,
         "title": "Letter of Offer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData219.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData219.pdf"
       },
       {
-        "id": 255,
+        "id": 263,
         "title": "Outcome of Board Meeting held on August 17",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData220.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData220.pdf"
       },
       {
-        "id": 256,
+        "id": 264,
         "title": "Change in Directorship",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData221.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData221.pdf"
       },
       {
-        "id": 257,
+        "id": 265,
         "title": "Withdrawal of Resolution No. 2 of the Notice dated July 30, 2020 convening the Thirty Fifth Annual General Meeting of the Company",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData222.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData222.pdf"
       },
       {
-        "id": 258,
+        "id": 266,
         "title": "Detailed Public Statement – Second Corrigendum",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData223.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData223.pdf"
       },
       {
-        "id": 259,
+        "id": 267,
         "title": "Recommendations of the Committee of Independent Directors (IDC) on the Open Offer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData224.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData224.pdf"
       },
       {
-        "id": 260,
+        "id": 268,
         "title": "Outcome of Board Meeting held on August 12, 2020 and Press Release",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData225.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData225.pdf"
       },
       {
-        "id": 261,
+        "id": 269,
         "title": "Detailed Public Statement – Corrigendum",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData226.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData226.pdf"
       },
       {
-        "id": 262,
+        "id": 270,
         "title": "Newspaper Advertisement – Post dispatch of Notice of 35th AGM to be held through VC / OAVM",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData227.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData227.pdf"
       },
       {
-        "id": 263,
+        "id": 271,
         "title": "Newspaper Advertisement – Extract of Unaudited Financial results – June 30",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData228.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData228.pdf"
       },
       {
-        "id": 264,
+        "id": 272,
         "title": "Change in Directorate – Expiry of term of Mr. Narendra Mairpady, Independent Director",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData229.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData229.pdf"
       },
       {
-        "id": 265,
+        "id": 273,
         "title": "Newspaper Advertisement – 35th AGM to be held through VC / OAVM",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData230.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData230.pdf"
       },
       {
-        "id": 266,
+        "id": 274,
         "title": "Investor Meet Intimation – July 31",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData231.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData231.pdf"
       },
       {
-        "id": 267,
+        "id": 275,
         "title": "Intimation of Board Meeting – July 30",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData232.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData232.pdf"
       },
       {
-        "id": 268,
+        "id": 276,
         "title": "Intimation for Closure of Trading Window – July 1",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData233.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData233.pdf"
       },
       {
-        "id": 269,
+        "id": 277,
         "title": "Related Party Transactions for the year ended March 31",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData234.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData234.pdf"
       },
       {
-        "id": 270,
+        "id": 278,
         "title": "Draft Letter of Offer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData235.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData235.pdf"
       },
       {
-        "id": 271,
+        "id": 279,
         "title": "Detailed Public Statement",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData236.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData236.pdf"
       },
       {
-        "id": 272,
+        "id": 280,
         "title": "Rescheduled Investor Meet Intimation – May 12",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData237.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData237.pdf"
       },
       {
-        "id": 273,
+        "id": 281,
         "title": "Intimation of Board Meeting – May 12",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData238.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData238.pdf"
       },
       {
-        "id": 274,
+        "id": 282,
         "title": "Investor Meet Intimation – May 12",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData239.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData239.pdf"
       },
       {
-        "id": 275,
+        "id": 283,
         "title": "Press Release – The Carlyle Group Enters into Binding Agreements to Acquire a Majority Stake in SeQuent",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData240.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData240.pdf"
       },
       {
-        "id": 276,
+        "id": 284,
         "title": "Intimation of Open Offer",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData241.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData241.pdf"
       },
       {
-        "id": 277,
+        "id": 285,
         "title": "Outcome of Board Meeting held on May 8",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData242.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData242.pdf"
       },
       {
-        "id": 278,
+        "id": 286,
         "title": "Press Release – Sequent Scientific provides Covid-19 Update",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData243.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData243.pdf"
       },
       {
-        "id": 279,
+        "id": 287,
         "title": "Intimation for Closure of Trading Window – April 1",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData244.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData244.pdf"
       },
       {
-        "id": 280,
+        "id": 288,
         "title": "Press Release – Sequent Scientific announces WHO-Geneva approval for its Vizag facility",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData245.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData245.pdf"
       },
       {
-        "id": 281,
+        "id": 289,
         "title": "Press Release – Sequent Scientific announces addition of new state-of-art Animal Health R&D Centre at Mumbai",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData246.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData246.pdf"
       },
       {
-        "id": 282,
+        "id": 290,
         "title": "Extract of Unaudited Financial Results in newspaper – December 31",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData247.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData247.pdf"
       },
       {
-        "id": 283,
+        "id": 291,
         "title": "Investor Meet Intimation – January 28",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData248.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData248.pdf"
       },
       {
-        "id": 284,
+        "id": 292,
         "title": "Intimation of Board Meeting – January 28",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData249.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData249.pdf"
       },
       {
-        "id": 285,
+        "id": 293,
         "title": "Intimation for Closure of Trading Window – January 1",
         "period": "2020",
         "fileName": "StockExchangeCorrespondenceData250.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData250.pdf"
       },
       {
-        "id": 286,
+        "id": 294,
         "title": "Outcome of Board Meeting – November 13",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData251.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData251.pdf"
       },
       {
-        "id": 287,
+        "id": 295,
         "title": "Board Meeting – November 13",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData252.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData252.pdf"
       },
       {
-        "id": 288,
+        "id": 296,
         "title": "Disclosure of reasons for encumbrance by Promoters under regulation 31(1) read with Regulation 28(3) of SEBI (SAST) Regulations",
         "period": "2011",
         "fileName": "StockExchangeCorrespondenceData253.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData253.pdf"
       },
       {
-        "id": 289,
+        "id": 297,
         "title": "Outcome of Board Meeting – July 31",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData254.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData254.pdf"
       },
       {
-        "id": 290,
+        "id": 298,
         "title": "Intimation of Board Meeting – July 31",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData255.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData255.pdf"
       },
       {
-        "id": 291,
+        "id": 299,
         "title": "Investor Meet – July 31",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData256.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData256.pdf"
       },
       {
-        "id": 292,
+        "id": 300,
         "title": "Withdrawal of Credit Rating",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData257.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData257.pdf"
       },
       {
-        "id": 293,
+        "id": 301,
         "title": "Submission of half yearly disclosure on Related Party Transactions",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData258.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData258.pdf"
       },
       {
-        "id": 294,
+        "id": 302,
         "title": "Published Financials – May 14",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData259.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData259.pdf"
       },
       {
-        "id": 295,
+        "id": 303,
         "title": "Intimation of Board Meeeting – May 14",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData260.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData260.pdf"
       },
       {
-        "id": 296,
+        "id": 304,
         "title": "Investor Meet – May 14",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData261.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData261.pdf"
       },
       {
-        "id": 297,
+        "id": 305,
         "title": "Intimation of Credit Rating",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData262.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData262.pdf"
       },
       {
-        "id": 298,
+        "id": 306,
         "title": "Allotment of Shares",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData263.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData263.pdf"
       },
       {
-        "id": 299,
+        "id": 307,
         "title": "Change in RTA",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData264.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData264.pdf"
       },
       {
-        "id": 300,
+        "id": 308,
         "title": "Published Financials February 2",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData265.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData265.pdf"
       },
       {
-        "id": 301,
+        "id": 309,
         "title": "Intimation of Board Meeting – February 01",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData266.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData266.pdf"
       },
       {
-        "id": 302,
+        "id": 310,
         "title": "Investor Meet – February 01",
         "period": "2019",
         "fileName": "StockExchangeCorrespondenceData267.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData267.pdf"
       },
       {
-        "id": 303,
+        "id": 311,
         "title": "SRL receives EIR from USFDA",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData268.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData268.pdf"
       },
       {
-        "id": 304,
+        "id": 312,
         "title": "Analyst Meet",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData269.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData269.pdf"
       },
       {
-        "id": 305,
+        "id": 313,
         "title": "Investor Meet – November 02",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData270.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData270.pdf"
       },
       {
-        "id": 306,
+        "id": 314,
         "title": "Intimation of Board Meeting – November 02",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData271.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData271.pdf"
       },
       {
-        "id": 307,
+        "id": 315,
         "title": "AGM Proceedings",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData272.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData272.pdf"
       },
       {
-        "id": 308,
+        "id": 316,
         "title": "Published Financials",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData273.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData273.pdf"
       },
       {
-        "id": 309,
+        "id": 317,
         "title": "Investor Meet – August 10",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData274.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData274.pdf"
       },
       {
-        "id": 310,
+        "id": 318,
         "title": "Intimation of Board Meeting – August 09",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData275.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData275.pdf"
       },
       {
-        "id": 311,
+        "id": 319,
         "title": "Investor Meet – May 25",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData276.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData276.pdf"
       },
       {
-        "id": 312,
+        "id": 320,
         "title": "Intimation of Board Meeting – May 24",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData277.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData277.pdf"
       },
       {
-        "id": 313,
+        "id": 321,
         "title": "Outcome of Board Meeting – May 24",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData278.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData278.pdf"
       },
       {
-        "id": 314,
+        "id": 322,
         "title": "Outcome of Board Meeting – February 9",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData279.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData279.pdf"
       },
       {
-        "id": 315,
+        "id": 323,
         "title": "Sequent Board Meeting Intimation – February 9",
         "period": "2018",
         "fileName": "StockExchangeCorrespondenceData280.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData280.pdf"
       },
       {
-        "id": 316,
+        "id": 324,
         "title": "Investors complaint Statement – 2017 -18 Quarter ended 3",
         "period": "2017-18",
         "fileName": "StockExchangeCorrespondenceData281.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData281.pdf"
       },
       {
-        "id": 317,
+        "id": 325,
         "title": "Investors complaint Statement – 2017 -18 Quarter ended 2",
         "period": "2017-18",
         "fileName": "StockExchangeCorrespondenceData282.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData282.pdf"
       },
       {
-        "id": 318,
+        "id": 326,
         "title": "Outcome of Tribunal Convened Meeting December 26",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData283.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData283.pdf"
       },
       {
-        "id": 319,
+        "id": 327,
         "title": "Outcome of Board Meeting November 9",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData284.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData284.pdf"
       },
       {
-        "id": 320,
+        "id": 328,
         "title": "Sequent Board Meeting Intiamtion – November 09",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData285.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData285.pdf"
       },
       {
-        "id": 321,
+        "id": 329,
         "title": "Sequent Board Meeting Intiamtion – August 03",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData286.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData286.pdf"
       },
       {
-        "id": 322,
+        "id": 330,
         "title": "Sequent Board Meeting Intiamtion – May 23",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData287.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData287.pdf"
       },
       {
-        "id": 323,
+        "id": 331,
         "title": "Sequent Board Meeting Intiamtion – Feb 10",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData288.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData288.pdf"
       },
       {
-        "id": 324,
+        "id": 332,
         "title": "Outcome of Board Meeting August 3",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData289.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData289.pdf"
       },
       {
-        "id": 325,
+        "id": 333,
         "title": "Outcome of Board Meeting May 23",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData290.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData290.pdf"
       },
       {
-        "id": 326,
+        "id": 334,
         "title": "Outcome of Postal Ballot – Results",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData291.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData291.pdf"
       },
       {
-        "id": 327,
+        "id": 335,
         "title": "Outcome of Board Meeting March 20",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData292.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData292.pdf"
       },
       {
-        "id": 328,
+        "id": 336,
         "title": "Outcome of Board Meeting February 10",
         "period": "2017",
         "fileName": "StockExchangeCorrespondenceData293.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData293.pdf"
       },
       {
-        "id": 329,
+        "id": 337,
         "title": "Sequent Outcome of Meeting November 10",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData294.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData294.pdf"
       },
       {
-        "id": 330,
+        "id": 338,
         "title": "Sequent Board Meeting Intimation November 10",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData295.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData295.pdf"
       },
       {
-        "id": 331,
+        "id": 339,
         "title": "Sequent Proceedings of AGM September 23",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData296.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData296.pdf"
       },
       {
-        "id": 332,
+        "id": 340,
         "title": "Sequent Outcome of Meeting September 23",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData297.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData297.pdf"
       },
       {
-        "id": 333,
+        "id": 341,
         "title": "Sequent AGM Advertisement September 1",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData298.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData298.pdf"
       },
       {
-        "id": 334,
+        "id": 342,
         "title": "Intimation to SE AGM September 23",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData299.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData299.pdf"
       },
       {
-        "id": 335,
+        "id": 343,
         "title": "Sequent Intimation to SE Book Closure",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData300.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData300.pdf"
       },
       {
-        "id": 336,
+        "id": 344,
         "title": "Sequent Form C Reg 7(2) SEBI (Prohibition of Insider Trading) Regulations, 2015 August 9",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData301.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData301.pdf"
       },
       {
-        "id": 337,
+        "id": 345,
         "title": "Sequent Form C Reg 7(2) SEBI (Prohibition of Insider Trading) Regulations 2015 May 17",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData302.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData302.pdf"
       },
       {
-        "id": 338,
+        "id": 346,
         "title": "Sequent Board Meeting Intimation August 12",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData303.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData303.pdf"
       },
       {
-        "id": 339,
+        "id": 347,
         "title": "Submission of Consolidated Financials",
         "period": "2016-17",
         "fileName": "StockExchangeCorrespondenceData304.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData304.pdf"
       },
       {
-        "id": 340,
+        "id": 348,
         "title": "Update on Acquisition of Karizoo Group Spain",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData305.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData305.pdf"
       },
       {
-        "id": 341,
+        "id": 349,
         "title": "Sequent Intimation Alivira to acquire majority stake in Karizoo Group Spain",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData306.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData306.pdf"
       },
       {
-        "id": 342,
+        "id": 350,
         "title": "Grant of Employee Stock Options under SSL ESOP Scheme – 2010 of the Company",
         "period": "2010",
         "fileName": "StockExchangeCorrespondenceData307.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData307.pdf"
       },
       {
-        "id": 343,
+        "id": 351,
         "title": "Sequent Outcome of Board Meeting May 14",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData308.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData308.pdf"
       },
       {
-        "id": 344,
+        "id": 352,
         "title": "Sequent Board Meeting Intimation May 14",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData309.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData309.pdf"
       },
       {
-        "id": 345,
+        "id": 353,
         "title": "Alivira to acquire controlling interest in Interchange Brazil",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData310.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData310.pdf"
       },
       {
-        "id": 346,
+        "id": 354,
         "title": "Sequent Intimation Schedule of Analyst or Institutional Investors Meeting",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData311.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData311.pdf"
       },
       {
-        "id": 347,
+        "id": 355,
         "title": "Sequent Update on Increase in Foreign Investment Limit March 14",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData312.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData312.pdf"
       },
       {
-        "id": 348,
+        "id": 356,
         "title": "Sequent Intimation for Record Date Equity Shares",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData313.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData313.pdf"
       },
       {
-        "id": 349,
+        "id": 357,
         "title": "Sequent Intimation for Appointment of Director",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData314.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData314.pdf"
       },
       {
-        "id": 350,
+        "id": 358,
         "title": "Sequent Intimation for Cessation from Directorship",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData315.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData315.pdf"
       },
       {
-        "id": 351,
+        "id": 359,
         "title": "Sequent Intimation to BSE Update on Vizag Plant February 5",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData316.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData316.pdf"
       },
       {
-        "id": 352,
+        "id": 360,
         "title": "Board Meeting Intimation February 11",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData317.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData317.pdf"
       },
       {
-        "id": 353,
+        "id": 361,
         "title": "Sequent Intimation to BSE Update on Vizag Plant January 29",
         "period": "2016",
         "fileName": "StockExchangeCorrespondenceData319.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData319.pdf"
       },
       {
-        "id": 354,
+        "id": 362,
         "title": "Sequent Scientific to acquire controlling stake in Indo Phyto Chemicals Forays into steroids and hormones for Female Healthcare",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData320.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData320.pdf"
       },
       {
-        "id": 355,
+        "id": 363,
         "title": "Grant of Employee Stock Options under SSL ESOP Scheme",
         "period": "2010",
         "fileName": "StockExchangeCorrespondenceData321.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData321.pdf"
       },
       {
-        "id": 356,
+        "id": 364,
         "title": "Intimation Dispatch of Postal Ballot Notice",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData322.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData322.pdf"
       },
       {
-        "id": 357,
+        "id": 365,
         "title": "Authorised KMPs to determine materiality of events/information",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData323.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData323.pdf"
       },
       {
-        "id": 358,
+        "id": 366,
         "title": "Completion of acquisition of Topkim, Turkey",
         "period": "",
         "fileName": "StockExchangeCorrespondenceData324.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData324.pdf"
       },
       {
-        "id": 359,
+        "id": 367,
         "title": "Investor Conference call intimation Dt. May 20, 2026",
         "period": "",
         "fileName": "SEEarningCallIntimationQ4FY26.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEEarningCallIntimationQ4FY26.pdf"
       },
       {
-        "id": 360,
+        "id": 368,
         "title": "BM Intimation May 19, 2026",
         "period": "",
         "fileName": "SEIntimationBoardMeeting_May_2026.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SEIntimationBoardMeeting_May_2026.pdf"
       },
       {
-        "id": "auto-1794427828764-7f2evu",
+        "id": "auto-1794910725159-qq9975",
         "title": "SignedFinancialsAugust",
         "fileName": "SignedFinancialsAugust.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SignedFinancialsAugust.pdf",
@@ -7971,7 +8067,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828764-hzzhdv",
+        "id": "auto-1794910725159-1ils9q",
         "title": "StockExchangeCorrespondenceData156",
         "fileName": "StockExchangeCorrespondenceData156.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData156.pdf",
@@ -7983,7 +8079,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828764-jn5906",
+        "id": "auto-1794910725159-jjnihz",
         "title": "StockExchangeCorrespondenceData318",
         "fileName": "StockExchangeCorrespondenceData318.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData318.pdf",
@@ -7995,7 +8091,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-82zfhx",
+        "id": "auto-1794910725159-643d5g",
         "title": "Transcriptsigned2627",
         "fileName": "Transcriptsigned2627.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Transcriptsigned2627.pdf",
@@ -8007,7 +8103,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-0pphg2",
+        "id": "auto-1794910725159-gnvkk4",
         "title": "stock exchange index",
         "fileName": "stock-exchange-index.json",
         "filePath": "/files/Stock_Exchange_Pdfs/stock-exchange-index.json",
@@ -8147,7 +8243,7 @@
         "filePath": "/files/policies/EHS Policy.pdf"
       },
       {
-        "id": "auto-1794427828765-117b5i",
+        "id": "auto-1794910725159-7nla0u",
         "title": "1. Policy on Determination of Material Subsidiaries",
         "fileName": "1.-Policy-on-Determination-of-Material-Subsidiaries.pdf",
         "filePath": "/files/policies/1.-Policy-on-Determination-of-Material-Subsidiaries.pdf",
@@ -8159,7 +8255,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-07vhif",
+        "id": "auto-1794910725159-ll3ibp",
         "title": "10. Viyash Code of Conduct for Prohibition of Insider Trading",
         "fileName": "10.-Viyash_Code-of-Conduct-for-Prohibition-of-Insider-Trading.pdf",
         "filePath": "/files/policies/10.-Viyash_Code-of-Conduct-for-Prohibition-of-Insider-Trading.pdf",
@@ -8171,7 +8267,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-pt9x73",
+        "id": "auto-1794910725159-q5lh8b",
         "title": "11. Viyash Policy on Determination of Materiality for Disclosure of Events or Information",
         "fileName": "11.-Viyash-Policy-on-Determination-of-Materiality-for-Disclosure-of-Events-or-Information.pdf",
         "filePath": "/files/policies/11.-Viyash-Policy-on-Determination-of-Materiality-for-Disclosure-of-Events-or-Information.pdf",
@@ -8183,7 +8279,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-4zyaye",
+        "id": "auto-1794910725159-5hcsov",
         "title": "3. Whistle Blower Policy",
         "fileName": "3.-Whistle-Blower-Policy.pdf",
         "filePath": "/files/policies/3.-Whistle-Blower-Policy.pdf",
@@ -8195,7 +8291,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-qrxw35",
+        "id": "auto-1794910725159-6qb5ud",
         "title": "4. Viyash Policy on Preservation and Archival of Documents 1",
         "fileName": "4.-Viyash-Policy-on-Preservation-and-Archival-of-Documents-1.pdf",
         "filePath": "/files/policies/4.-Viyash-Policy-on-Preservation-and-Archival-of-Documents-1.pdf",
@@ -8207,7 +8303,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-77m661",
+        "id": "auto-1794910725159-j9d5m1",
         "title": "5. Related Party Transactions",
         "fileName": "5.-Related-Party-Transactions.pdf",
         "filePath": "/files/policies/5.-Related-Party-Transactions.pdf",
@@ -8219,7 +8315,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-wnq1af",
+        "id": "auto-1794910725159-0x5k5d",
         "title": "5. Viyash Dividend Distribution Policy",
         "fileName": "5.-Viyash_Dividend_Distribution_Policy.pdf",
         "filePath": "/files/policies/5.-Viyash_Dividend_Distribution_Policy.pdf",
@@ -8231,7 +8327,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-5f56qf",
+        "id": "auto-1794910725159-cdk3av",
         "title": "6. Viyash Policy on Director Appointment and Remuneration",
         "fileName": "6.-Viyash_Policy-on-Director-Appointment-and-Remuneration.pdf",
         "filePath": "/files/policies/6.-Viyash_Policy-on-Director-Appointment-and-Remuneration.pdf",
@@ -8243,7 +8339,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-buvie5",
+        "id": "auto-1794910725159-wlscvn",
         "title": "7. Risk Management Policy",
         "fileName": "7.-Risk-Management-Policy.pdf",
         "filePath": "/files/policies/7.-Risk-Management-Policy.pdf",
@@ -8255,7 +8351,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-cew1u5",
+        "id": "auto-1794910725159-1xyyl0",
         "title": "8. Viyash Board Diversity Policy",
         "fileName": "8.-Viyash_Board-Diversity-Policy.pdf",
         "filePath": "/files/policies/8.-Viyash_Board-Diversity-Policy.pdf",
@@ -8267,7 +8363,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-dyiat1",
+        "id": "auto-1794910725159-3nqir5",
         "title": "9. Code of Conduct for fair Disclosure of Unpublished Price Sensitive Information",
         "fileName": "9.-Code-of-Conduct-for-fair-Disclosure-of-Unpublished-Price-Sensitive-Information.pdf",
         "filePath": "/files/policies/9.-Code-of-Conduct-for-fair-Disclosure-of-Unpublished-Price-Sensitive-Information.pdf",
@@ -8279,7 +8375,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-20qjyw",
+        "id": "auto-1794910725159-c6wa7m",
         "title": "ANTI DISCRIMINATION POLICY",
         "fileName": "ANTI-DISCRIMINATION POLICY.pdf",
         "filePath": "/files/policies/ANTI-DISCRIMINATION POLICY.pdf",
@@ -8291,7 +8387,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-hcp7ek",
+        "id": "auto-1794910725159-oyhgfr",
         "title": "Corporate Social Responsibility CSR Policy 1",
         "fileName": "Corporate-Social-Responsibility-CSR-Policy-1.pdf",
         "filePath": "/files/policies/Corporate-Social-Responsibility-CSR-Policy-1.pdf",
@@ -8303,7 +8399,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-ty7d5s",
+        "id": "auto-1794910725159-r3r10f",
         "title": "POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH)",
         "fileName": "POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH).pdf",
         "filePath": "/files/policies/POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH).pdf",
@@ -8315,7 +8411,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-u22lec",
+        "id": "auto-1794910725159-6jr8hk",
         "title": "SEIntimationBoardMeeting May 2026",
         "fileName": "SEIntimationBoardMeeting_May_2026.pdf",
         "filePath": "/files/policies/SEIntimationBoardMeeting_May_2026.pdf",
@@ -8327,7 +8423,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-a0rtt2",
+        "id": "auto-1794910725159-oetl1s",
         "title": "Sequent Scientific Limited Employee Stock option Plan 2020",
         "fileName": "Sequent-Scientific-Limited-Employee-Stock-option-Plan-2020.pdf",
         "filePath": "/files/policies/Sequent-Scientific-Limited-Employee-Stock-option-Plan-2020.pdf",
@@ -8339,7 +8435,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-b3gpfj",
+        "id": "auto-1794910725159-mb5qfb",
         "title": "independent directors familiarization program",
         "fileName": "independent-directors-familiarization-program.pdf",
         "filePath": "/files/policies/independent-directors-familiarization-program.pdf",
@@ -8351,7 +8447,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794427828765-3bq9tp",
+        "id": "auto-1794910725159-mzu9sj",
         "title": "policies index",
         "fileName": "policies-index.json",
         "filePath": "/files/policies/policies-index.json",

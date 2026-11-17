@@ -4,6 +4,36 @@
 export const quarterlyFinancialList = [
   {
     "id": "qf-1",
+    "title": "Earnings call audio recording",
+    "quarter": "Q2",
+    "period": "2026-2027",
+    "year": "2026-2027",
+    "type": "audio",
+    "fileName": "Earnings_call_Audio_Recording.mp3",
+    "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Earnings_call_Audio_Recording.mp3"
+  },
+  {
+    "id": "qf-2",
+    "title": "Investor Presentation",
+    "quarter": "Q2",
+    "period": "2026-2027",
+    "year": "2026-2027",
+    "type": "pdf",
+    "fileName": "Investor-Presentation-Q2FY27.pdf",
+    "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q2FY27.pdf"
+  },
+  {
+    "id": "qf-3",
+    "title": "Signed Financials",
+    "quarter": "Q2",
+    "period": "2026-2027",
+    "year": "2026-2027",
+    "type": "pdf",
+    "fileName": "SignedFinancialsNovember.pdf",
+    "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsNovember.pdf"
+  },
+  {
+    "id": "qf-4",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -13,7 +43,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Transcriptsigned2627.pdf"
   },
   {
-    "id": "qf-2",
+    "id": "qf-5",
     "title": "Earnings call audio recording",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -23,7 +53,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/EarningsCallQ12627.mp3"
   },
   {
-    "id": "qf-3",
+    "id": "qf-6",
     "title": "Investor Presentation",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -33,7 +63,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/Investor-Presentation-Q1FY27.pdf"
   },
   {
-    "id": "qf-4",
+    "id": "qf-7",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2026-2027",
@@ -43,7 +73,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2026-2027/SignedFinancialsAugust.pdf"
   },
   {
-    "id": "qf-5",
+    "id": "qf-8",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -53,7 +83,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/CallTranscript-Q4.pdf"
   },
   {
-    "id": "qf-6",
+    "id": "qf-9",
     "title": "Earnings call audio recording",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -63,7 +93,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Earnings-call-audio-recording0526.mp3"
   },
   {
-    "id": "qf-7",
+    "id": "qf-10",
     "title": "Investor Presentation",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -73,7 +103,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Investor-Presentation-Q4-2526.pdf"
   },
   {
-    "id": "qf-8",
+    "id": "qf-11",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -83,7 +113,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/IFQF4-Quarterly_Financial_4.pdf"
   },
   {
-    "id": "qf-9",
+    "id": "qf-12",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -93,7 +123,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_1.pdf"
   },
   {
-    "id": "qf-10",
+    "id": "qf-13",
     "title": "Earnings Call Recording",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -103,7 +133,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_2.mp3"
   },
   {
-    "id": "qf-11",
+    "id": "qf-14",
     "title": "Investor Presentation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -113,7 +143,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_3.pdf"
   },
   {
-    "id": "qf-12",
+    "id": "qf-15",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -123,7 +153,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_4.pdf"
   },
   {
-    "id": "qf-13",
+    "id": "qf-16",
     "title": "Revised Earnings Call Intimation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -133,7 +163,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_5.pdf"
   },
   {
-    "id": "qf-14",
+    "id": "qf-17",
     "title": "Earnings Call Intimation",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -143,7 +173,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_6.pdf"
   },
   {
-    "id": "qf-15",
+    "id": "qf-18",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -153,7 +183,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_7.pdf"
   },
   {
-    "id": "qf-16",
+    "id": "qf-19",
     "title": "Earning call Recording",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -163,7 +193,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_8.mp3"
   },
   {
-    "id": "qf-17",
+    "id": "qf-20",
     "title": "Revised Investor call conference Intimation Nov 19, 2025",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -173,7 +203,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_9.pdf"
   },
   {
-    "id": "qf-18",
+    "id": "qf-21",
     "title": "Investor Presentation Q2 FY26",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -183,7 +213,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_10.pdf"
   },
   {
-    "id": "qf-19",
+    "id": "qf-22",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -193,7 +223,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_11.pdf"
   },
   {
-    "id": "qf-20",
+    "id": "qf-23",
     "title": "Investor call conferences Intimation Nov 17, 2025",
     "quarter": "Q2",
     "period": "2025-2026",
@@ -203,7 +233,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_12.pdf"
   },
   {
-    "id": "qf-21",
+    "id": "qf-24",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -213,7 +243,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_13.pdf"
   },
   {
-    "id": "qf-22",
+    "id": "qf-25",
     "title": "Earning call Audio Recording",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -223,7 +253,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_14.mp3"
   },
   {
-    "id": "qf-23",
+    "id": "qf-26",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -233,7 +263,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_15.pdf"
   },
   {
-    "id": "qf-24",
+    "id": "qf-27",
     "title": "Investor Presentation Q1 FY26",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -243,7 +273,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_16.pdf"
   },
   {
-    "id": "qf-25",
+    "id": "qf-28",
     "title": "Investor call conference intimation Aug 11, 2025",
     "quarter": "Q1",
     "period": "2025-2026",
@@ -253,7 +283,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2025-2026/Quarterly_Financial_17.pdf"
   },
   {
-    "id": "qf-26",
+    "id": "qf-29",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -263,7 +293,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_18.pdf"
   },
   {
-    "id": "qf-27",
+    "id": "qf-30",
     "title": "Earning Call Audio Recording",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -273,7 +303,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_19.mp3"
   },
   {
-    "id": "qf-28",
+    "id": "qf-31",
     "title": "Investor Presentation Q4 FY 25",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -283,7 +313,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_20.pdf"
   },
   {
-    "id": "qf-29",
+    "id": "qf-32",
     "title": "Financial Results FY 2024-25",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -293,7 +323,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_21.pdf"
   },
   {
-    "id": "qf-30",
+    "id": "qf-33",
     "title": "Investor Conference intimation 21st May 2025",
     "quarter": "Q4",
     "period": "2024-2025",
@@ -303,7 +333,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_22.pdf"
   },
   {
-    "id": "qf-31",
+    "id": "qf-34",
     "title": "Call transcript",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -313,7 +343,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_23.pdf"
   },
   {
-    "id": "qf-32",
+    "id": "qf-35",
     "title": "Investor Call Recording",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -323,7 +353,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_24.mp3"
   },
   {
-    "id": "qf-33",
+    "id": "qf-36",
     "title": "Newspaper Publication for Q3 Financial results",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -333,7 +363,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_25.pdf"
   },
   {
-    "id": "qf-34",
+    "id": "qf-37",
     "title": "Financials",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -343,7 +373,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_26.pdf"
   },
   {
-    "id": "qf-35",
+    "id": "qf-38",
     "title": "Investor Presentation",
     "quarter": "Q3",
     "period": "2024-2025",
@@ -353,7 +383,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_27.pdf"
   },
   {
-    "id": "qf-36",
+    "id": "qf-39",
     "title": "Call transcript",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -363,7 +393,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_28.pdf"
   },
   {
-    "id": "qf-37",
+    "id": "qf-40",
     "title": "Newspaper",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -373,7 +403,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_29.pdf"
   },
   {
-    "id": "qf-38",
+    "id": "qf-41",
     "title": "Financial",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -383,7 +413,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_30.pdf"
   },
   {
-    "id": "qf-39",
+    "id": "qf-42",
     "title": "Investor presentation",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -393,7 +423,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_31.pdf"
   },
   {
-    "id": "qf-40",
+    "id": "qf-43",
     "title": "Investor call recording",
     "quarter": "Q2",
     "period": "2024-2025",
@@ -403,7 +433,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_32.mp3"
   },
   {
-    "id": "qf-41",
+    "id": "qf-44",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -413,7 +443,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_33.pdf"
   },
   {
-    "id": "qf-42",
+    "id": "qf-45",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -423,7 +453,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_34.mp3"
   },
   {
-    "id": "qf-43",
+    "id": "qf-46",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -433,7 +463,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_35.pdf"
   },
   {
-    "id": "qf-44",
+    "id": "qf-47",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2024-2025",
@@ -443,7 +473,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2024-2025/Quarterly_Financial_36.pdf"
   },
   {
-    "id": "qf-45",
+    "id": "qf-48",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -453,7 +483,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_37.pdf"
   },
   {
-    "id": "qf-46",
+    "id": "qf-49",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -463,7 +493,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_38.pdf"
   },
   {
-    "id": "qf-47",
+    "id": "qf-50",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -473,7 +503,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_39.mp3"
   },
   {
-    "id": "qf-48",
+    "id": "qf-51",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2023-2024",
@@ -483,7 +513,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_40.pdf"
   },
   {
-    "id": "qf-49",
+    "id": "qf-52",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -493,7 +523,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_41.pdf"
   },
   {
-    "id": "qf-50",
+    "id": "qf-53",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -503,7 +533,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_42.pdf"
   },
   {
-    "id": "qf-51",
+    "id": "qf-54",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -513,7 +543,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_43.mp3"
   },
   {
-    "id": "qf-52",
+    "id": "qf-55",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2023-2024",
@@ -523,7 +553,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_44.pdf"
   },
   {
-    "id": "qf-53",
+    "id": "qf-56",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -533,7 +563,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_45.pdf"
   },
   {
-    "id": "qf-54",
+    "id": "qf-57",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -543,7 +573,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_46.pdf"
   },
   {
-    "id": "qf-55",
+    "id": "qf-58",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -553,7 +583,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_47.mp3"
   },
   {
-    "id": "qf-56",
+    "id": "qf-59",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2023-2024",
@@ -563,7 +593,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_48.pdf"
   },
   {
-    "id": "qf-57",
+    "id": "qf-60",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -573,7 +603,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_49.pdf"
   },
   {
-    "id": "qf-58",
+    "id": "qf-61",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -583,7 +613,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_50.pdf"
   },
   {
-    "id": "qf-59",
+    "id": "qf-62",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -593,7 +623,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_51.mp3"
   },
   {
-    "id": "qf-60",
+    "id": "qf-63",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2023-2024",
@@ -603,7 +633,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2023-2024/Quarterly_Financial_52.pdf"
   },
   {
-    "id": "qf-61",
+    "id": "qf-64",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -613,7 +643,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_53.pdf"
   },
   {
-    "id": "qf-62",
+    "id": "qf-65",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -623,7 +653,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_54.pdf"
   },
   {
-    "id": "qf-63",
+    "id": "qf-66",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -633,7 +663,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_55.mp3"
   },
   {
-    "id": "qf-64",
+    "id": "qf-67",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2022-2023",
@@ -643,7 +673,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_56.pdf"
   },
   {
-    "id": "qf-65",
+    "id": "qf-68",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -653,7 +683,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_57.pdf"
   },
   {
-    "id": "qf-66",
+    "id": "qf-69",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -663,7 +693,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_58.pdf"
   },
   {
-    "id": "qf-67",
+    "id": "qf-70",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -673,7 +703,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_59.mp3"
   },
   {
-    "id": "qf-68",
+    "id": "qf-71",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2022-2023",
@@ -683,7 +713,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_60.pdf"
   },
   {
-    "id": "qf-69",
+    "id": "qf-72",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -693,7 +723,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_61.pdf"
   },
   {
-    "id": "qf-70",
+    "id": "qf-73",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -703,7 +733,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_62.pdf"
   },
   {
-    "id": "qf-71",
+    "id": "qf-74",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -713,7 +743,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_63.mp3"
   },
   {
-    "id": "qf-72",
+    "id": "qf-75",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2022-2023",
@@ -723,7 +753,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_64.pdf"
   },
   {
-    "id": "qf-73",
+    "id": "qf-76",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -733,7 +763,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_65.pdf"
   },
   {
-    "id": "qf-74",
+    "id": "qf-77",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -743,7 +773,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_66.pdf"
   },
   {
-    "id": "qf-75",
+    "id": "qf-78",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -753,7 +783,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_67.mp3"
   },
   {
-    "id": "qf-76",
+    "id": "qf-79",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2022-2023",
@@ -763,7 +793,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2022-2023/Quarterly_Financial_68.pdf"
   },
   {
-    "id": "qf-77",
+    "id": "qf-80",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -773,7 +803,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_69.pdf"
   },
   {
-    "id": "qf-78",
+    "id": "qf-81",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -783,7 +813,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_70.pdf"
   },
   {
-    "id": "qf-79",
+    "id": "qf-82",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2021-2022",
@@ -793,7 +823,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_71.pdf"
   },
   {
-    "id": "qf-80",
+    "id": "qf-83",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -803,7 +833,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_72.pdf"
   },
   {
-    "id": "qf-81",
+    "id": "qf-84",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -813,7 +843,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_73.pdf"
   },
   {
-    "id": "qf-82",
+    "id": "qf-85",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2021-2022",
@@ -823,7 +853,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_74.pdf"
   },
   {
-    "id": "qf-83",
+    "id": "qf-86",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -833,7 +863,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_75.pdf"
   },
   {
-    "id": "qf-84",
+    "id": "qf-87",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -843,7 +873,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_76.pdf"
   },
   {
-    "id": "qf-85",
+    "id": "qf-88",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2021-2022",
@@ -853,7 +883,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_77.pdf"
   },
   {
-    "id": "qf-86",
+    "id": "qf-89",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -863,7 +893,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_78.pdf"
   },
   {
-    "id": "qf-87",
+    "id": "qf-90",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -873,7 +903,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_79.pdf"
   },
   {
-    "id": "qf-88",
+    "id": "qf-91",
     "title": "Earnings Call Audio Recording",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -883,7 +913,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_80.mp3"
   },
   {
-    "id": "qf-89",
+    "id": "qf-92",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2021-2022",
@@ -893,7 +923,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2021-2022/Quarterly_Financial_81.pdf"
   },
   {
-    "id": "qf-90",
+    "id": "qf-93",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -903,7 +933,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_82.pdf"
   },
   {
-    "id": "qf-91",
+    "id": "qf-94",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -913,7 +943,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_83.pdf"
   },
   {
-    "id": "qf-92",
+    "id": "qf-95",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2020-2021",
@@ -923,7 +953,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_84.pdf"
   },
   {
-    "id": "qf-93",
+    "id": "qf-96",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -933,7 +963,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_85.pdf"
   },
   {
-    "id": "qf-94",
+    "id": "qf-97",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -943,7 +973,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_86.pdf"
   },
   {
-    "id": "qf-95",
+    "id": "qf-98",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2020-2021",
@@ -953,7 +983,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_87.pdf"
   },
   {
-    "id": "qf-96",
+    "id": "qf-99",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -963,7 +993,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_88.pdf"
   },
   {
-    "id": "qf-97",
+    "id": "qf-100",
     "title": "Earning Presentation",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -973,7 +1003,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_89.pdf"
   },
   {
-    "id": "qf-98",
+    "id": "qf-101",
     "title": "Call Transcript",
     "quarter": "Q3",
     "period": "2020-2021",
@@ -983,7 +1013,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_90.pdf"
   },
   {
-    "id": "qf-99",
+    "id": "qf-102",
     "title": "Signed Financials",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -993,7 +1023,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_91.pdf"
   },
   {
-    "id": "qf-100",
+    "id": "qf-103",
     "title": "Earning Presentation",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -1003,7 +1033,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_92.pdf"
   },
   {
-    "id": "qf-101",
+    "id": "qf-104",
     "title": "Call Transcript",
     "quarter": "Q4",
     "period": "2020-2021",
@@ -1013,7 +1043,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2020-2021/Quarterly_Financial_93.pdf"
   },
   {
-    "id": "qf-102",
+    "id": "qf-105",
     "title": "Signed Financials",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1023,7 +1053,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_94.pdf"
   },
   {
-    "id": "qf-103",
+    "id": "qf-106",
     "title": "Earning Presentation",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1033,7 +1063,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_95.pdf"
   },
   {
-    "id": "qf-104",
+    "id": "qf-107",
     "title": "Call Transcript",
     "quarter": "Q1",
     "period": "2019-2020",
@@ -1043,7 +1073,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_96.pdf"
   },
   {
-    "id": "qf-105",
+    "id": "qf-108",
     "title": "Signed Financials",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1053,7 +1083,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_97.pdf"
   },
   {
-    "id": "qf-106",
+    "id": "qf-109",
     "title": "Earning Presentation",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1063,7 +1093,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_98.pdf"
   },
   {
-    "id": "qf-107",
+    "id": "qf-110",
     "title": "Call Transcript",
     "quarter": "Q2",
     "period": "2019-2020",
@@ -1073,7 +1103,7 @@ export const quarterlyFinancialList = [
     "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_FY_2019-2020/Quarterly_Financial_99.pdf"
   },
   {
-    "id": "qf-108",
+    "id": "qf-111",
     "title": "Signed Financials",
     "quarter": "Q3",
     "period": "2019-2020",
@@ -1087,6 +1117,16 @@ export const quarterlyFinancialList = [
 export const pressReleaseList = [
   {
     "id": "pr-1",
+    "title": "Press Release Q2 FY27 Results",
+    "quarter": "Q2",
+    "period": "2026-2027",
+    "year": "2026-2027",
+    "type": "pdf",
+    "fileName": "Press-Release-Q2FY27.pdf",
+    "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2026-2027/Press-Release-Q2FY27.pdf"
+  },
+  {
+    "id": "pr-2",
     "title": "Press Release on Audited Financials Q4 FY26",
     "quarter": "Q4",
     "period": "2025-2026",
@@ -1096,7 +1136,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Q4F526-Press_Releases_1.pdf"
   },
   {
-    "id": "pr-2",
+    "id": "pr-3",
     "title": "Press release on Unaudited Financials Q3 FY26 (2025-26)",
     "quarter": "Q3",
     "period": "2025-2026",
@@ -1106,7 +1146,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_1.pdf"
   },
   {
-    "id": "pr-3",
+    "id": "pr-4",
     "title": "Viyash Scientific announces partnership with Boehringer Ingelheim",
     "quarter": "",
     "period": "2025-2026",
@@ -1116,7 +1156,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_2.pdf"
   },
   {
-    "id": "pr-4",
+    "id": "pr-5",
     "title": "Sequent -Viyash merger pronouncement of order by NCLT",
     "quarter": "",
     "period": "2025-2026",
@@ -1126,7 +1166,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_3.pdf"
   },
   {
-    "id": "pr-5",
+    "id": "pr-6",
     "title": "SeQuent-Viyash Merger Receives Stock Exchange Approvals",
     "quarter": "",
     "period": "2025-2026",
@@ -1136,7 +1176,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2025-2026/Press_Releases_4.pdf"
   },
   {
-    "id": "pr-6",
+    "id": "pr-7",
     "title": "Press Release and Investor Presentation",
     "quarter": "",
     "period": "2024-2025",
@@ -1146,7 +1186,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_5.pdf"
   },
   {
-    "id": "pr-7",
+    "id": "pr-8",
     "title": "Sequent Scientific Limited Receives Prequalification Approval from World Health Organization (WHO) for Albendazole API",
     "quarter": "",
     "period": "2024-2025",
@@ -1156,7 +1196,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_6.pdf"
   },
   {
-    "id": "pr-8",
+    "id": "pr-9",
     "title": "SeQuent Scientific and Viyash Lifesciences Announce Strategic Merger to Create a Global Animal Health Leader with End-to-End Integrated Capabilities",
     "quarter": "",
     "period": "2024-2025",
@@ -1166,7 +1206,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2024-2025/Press_Releases_7.pdf"
   },
   {
-    "id": "pr-9",
+    "id": "pr-10",
     "title": "SeQuent Scientific Appoints Pharmaceutical Industry Leader Rajaram Narayanan as Managing Director and CEO",
     "quarter": "",
     "period": "2021-2022",
@@ -1176,7 +1216,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_8.pdf"
   },
   {
-    "id": "pr-10",
+    "id": "pr-11",
     "title": "Acquisition of Nourrie",
     "quarter": "",
     "period": "2021-2022",
@@ -1186,7 +1226,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_9.pdf"
   },
   {
-    "id": "pr-11",
+    "id": "pr-12",
     "title": "SeQuent announced EUGMP approval for its tablets dosage form in Turkey",
     "quarter": "",
     "period": "2021-2022",
@@ -1196,7 +1236,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2021-2022/Press_Releases_10.pdf"
   },
   {
-    "id": "pr-12",
+    "id": "pr-13",
     "title": "SeQuent Scientific Ltd Press Release Q4 FY21",
     "quarter": "",
     "period": "2020-2021",
@@ -1206,7 +1246,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_11.pdf"
   },
   {
-    "id": "pr-13",
+    "id": "pr-14",
     "title": "SeQuent received CEP approval for Diclazuril API",
     "quarter": "",
     "period": "2020-2021",
@@ -1216,7 +1256,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_12.pdf"
   },
   {
-    "id": "pr-14",
+    "id": "pr-15",
     "title": "Corporate update \u2013 December 22, 2020",
     "quarter": "",
     "period": "2020-2021",
@@ -1226,7 +1266,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_13.pdf"
   },
   {
-    "id": "pr-15",
+    "id": "pr-16",
     "title": "Investors/analysts Conference Call \u2013 Corporate Update \u2013 December 22, 2020",
     "quarter": "",
     "period": "2020-2021",
@@ -1236,7 +1276,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_14.pdf"
   },
   {
-    "id": "pr-16",
+    "id": "pr-17",
     "title": "SeQuent announced launch of Citramox\u00ae LA in EU",
     "quarter": "",
     "period": "2020-2021",
@@ -1246,7 +1286,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_15.pdf"
   },
   {
-    "id": "pr-17",
+    "id": "pr-18",
     "title": "Launch of inhouse developed Halofusol\u00ae in EU",
     "quarter": "",
     "period": "2020-2021",
@@ -1256,7 +1296,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_16.pdf"
   },
   {
-    "id": "pr-18",
+    "id": "pr-19",
     "title": "SeQuent Scientific Ltd PR Q2 FY21",
     "quarter": "",
     "period": "2020-2021",
@@ -1266,7 +1306,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_17.pdf"
   },
   {
-    "id": "pr-19",
+    "id": "pr-20",
     "title": "SeQuent Announces Reconstitution of Board",
     "quarter": "",
     "period": "2020-2021",
@@ -1276,7 +1316,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_18.pdf"
   },
   {
-    "id": "pr-20",
+    "id": "pr-21",
     "title": "SeQuent Scientific provides Covid-19 and Business Update",
     "quarter": "",
     "period": "2020-2021",
@@ -1286,7 +1326,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2020-2021/Press_Releases_19.pdf"
   },
   {
-    "id": "pr-21",
+    "id": "pr-22",
     "title": "Sequent Scientific announces WHO-Geneva approval for its Vizag facility",
     "quarter": "",
     "period": "2019-2020",
@@ -1296,7 +1336,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_20.pdf"
   },
   {
-    "id": "pr-22",
+    "id": "pr-23",
     "title": "Sequent Scientific announces addition of new state-of-art Animal Health R&D Centre at Mumbai",
     "quarter": "",
     "period": "2019-2020",
@@ -1306,7 +1346,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_21.pdf"
   },
   {
-    "id": "pr-23",
+    "id": "pr-24",
     "title": "SeQuent Scientific receives EIR from US FDA for its Analytical Laboratory at Bengaluru",
     "quarter": "",
     "period": "2019-2020",
@@ -1316,7 +1356,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_22.pdf"
   },
   {
-    "id": "pr-24",
+    "id": "pr-25",
     "title": "Earnings Transcript May 14, 2019",
     "quarter": "",
     "period": "2019-2020",
@@ -1326,7 +1366,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_23.pdf"
   },
   {
-    "id": "pr-25",
+    "id": "pr-26",
     "title": "SeQuent Scientific Announces Q4 and Annual FY19 Financial",
     "quarter": "",
     "period": "2019-2020",
@@ -1336,7 +1376,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_24.pdf"
   },
   {
-    "id": "pr-26",
+    "id": "pr-27",
     "title": "Change in Credit Rating",
     "quarter": "",
     "period": "2019-2020",
@@ -1346,7 +1386,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2019-2020/Press_Releases_25.pdf"
   },
   {
-    "id": "pr-27",
+    "id": "pr-28",
     "title": "Earning Transcripts February 1, 2019",
     "quarter": "",
     "period": "2018-2019",
@@ -1356,7 +1396,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_26.pdf"
   },
   {
-    "id": "pr-28",
+    "id": "pr-29",
     "title": "Sequent financials press release SeQuent Scientific Announces Q3 FY19 Financial Results",
     "quarter": "",
     "period": "2018-2019",
@@ -1366,7 +1406,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_27.pdf"
   },
   {
-    "id": "pr-29",
+    "id": "pr-30",
     "title": "SeQuent Scientific Ltd. receives EIR from USDFA for its Analytical Lab at Mangalore",
     "quarter": "",
     "period": "2018-2019",
@@ -1376,7 +1416,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_28.pdf"
   },
   {
-    "id": "pr-30",
+    "id": "pr-31",
     "title": "Earning Transcripts November 2, 2018",
     "quarter": "",
     "period": "2018-2019",
@@ -1386,7 +1426,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_29.pdf"
   },
   {
-    "id": "pr-31",
+    "id": "pr-32",
     "title": "SeQuent Scientific Announces Q2 FY19 Financial Results",
     "quarter": "",
     "period": "2018-2019",
@@ -1396,7 +1436,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_30.pdf"
   },
   {
-    "id": "pr-32",
+    "id": "pr-33",
     "title": "Earning Transcripts August 10 2018",
     "quarter": "",
     "period": "2018-2019",
@@ -1406,7 +1446,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_31.pdf"
   },
   {
-    "id": "pr-33",
+    "id": "pr-34",
     "title": "SeQuent Scientific Announces Q1 FY19 Financial Results",
     "quarter": "",
     "period": "2018-2019",
@@ -1416,7 +1456,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2018-2019/Press_Releases_32.pdf"
   },
   {
-    "id": "pr-34",
+    "id": "pr-35",
     "title": "Sequent Scientific Earnings Transcript Q4 FY 18 Financial Results",
     "quarter": "",
     "period": "2017-2018",
@@ -1426,7 +1466,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_33.pdf"
   },
   {
-    "id": "pr-35",
+    "id": "pr-36",
     "title": "SeQuent Scientific Announces Q4 FY18 Financial Results alongwith Investors Presentation",
     "quarter": "",
     "period": "2017-2018",
@@ -1436,7 +1476,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_34.pdf"
   },
   {
-    "id": "pr-36",
+    "id": "pr-37",
     "title": "SeQuent Scientific Announces Q3 FY18 Financial Results",
     "quarter": "",
     "period": "2017-2018",
@@ -1446,7 +1486,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_35.pdf"
   },
   {
-    "id": "pr-37",
+    "id": "pr-38",
     "title": "Sequent Scientific Announces Q2 FY 18 Financial Results",
     "quarter": "",
     "period": "2017-2018",
@@ -1456,7 +1496,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_36.pdf"
   },
   {
-    "id": "pr-38",
+    "id": "pr-39",
     "title": "Sequent Scientific Announces Q1 FY 18 Financial Results",
     "quarter": "",
     "period": "2017-2018",
@@ -1466,7 +1506,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_37.pdf"
   },
   {
-    "id": "pr-39",
+    "id": "pr-40",
     "title": "SeQuent Scientific announces FY17 Financial Results",
     "quarter": "",
     "period": "2017-2018",
@@ -1476,7 +1516,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_38.pdf"
   },
   {
-    "id": "pr-40",
+    "id": "pr-41",
     "title": "Establishment Inspection Report \u2013 Visakhapatnam (Vizag) Plant",
     "quarter": "",
     "period": "2017-2018",
@@ -1486,7 +1526,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2017-2018/Press_Releases_39.pdf"
   },
   {
-    "id": "pr-41",
+    "id": "pr-42",
     "title": "SeQuent Scientific announces Q3FY17 Financial Results",
     "quarter": "",
     "period": "2016-2017",
@@ -1496,7 +1536,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_40.pdf"
   },
   {
-    "id": "pr-42",
+    "id": "pr-43",
     "title": "SeQuent Scientific to become a pur-play Animal Health Company",
     "quarter": "",
     "period": "2016-2017",
@@ -1506,7 +1546,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_41.pdf"
   },
   {
-    "id": "pr-43",
+    "id": "pr-44",
     "title": "SeQuent Scientific announces Q2FY17 Financial Results",
     "quarter": "",
     "period": "2016-2017",
@@ -1516,7 +1556,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_42.pdf"
   },
   {
-    "id": "pr-44",
+    "id": "pr-45",
     "title": "SeQuent Scientific announces Q1FY17 Financial Results",
     "quarter": "",
     "period": "2016-2017",
@@ -1526,7 +1566,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_43.pdf"
   },
   {
-    "id": "pr-45",
+    "id": "pr-46",
     "title": "Alivira completes the acquisition of 70% stake in Interchange, Brazil",
     "quarter": "",
     "period": "2016-2017",
@@ -1536,7 +1576,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_44.pdf"
   },
   {
-    "id": "pr-46",
+    "id": "pr-47",
     "title": "Alivira to acquire majority stake in Karizoo Group Spain",
     "quarter": "",
     "period": "2016-2017",
@@ -1546,7 +1586,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_45.pdf"
   },
   {
-    "id": "pr-47",
+    "id": "pr-48",
     "title": "SeQuent Scientific announces FY16 Financial Results",
     "quarter": "",
     "period": "2016-2017",
@@ -1556,7 +1596,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_46.pdf"
   },
   {
-    "id": "pr-48",
+    "id": "pr-49",
     "title": "Alivira to acquire controlling interest in Interchange Brazil",
     "quarter": "",
     "period": "2016-2017",
@@ -1566,7 +1606,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2016-2017/Press_Releases_47.pdf"
   },
   {
-    "id": "pr-49",
+    "id": "pr-50",
     "title": "SeQuent Scientific Mahad Facility Receives Environment Clearance from SEIAA",
     "quarter": "",
     "period": "2015-2016",
@@ -1576,7 +1616,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_48.pdf"
   },
   {
-    "id": "pr-50",
+    "id": "pr-51",
     "title": "SeQuent Scientific announces Q3FY16 Financial Results",
     "quarter": "",
     "period": "2015-2016",
@@ -1586,7 +1626,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_49.pdf"
   },
   {
-    "id": "pr-51",
+    "id": "pr-52",
     "title": "Sequent Scientific to acquire controlling stake in Indo Phyto Chemicals Forays into steroids and hormones for Female Healthcare",
     "quarter": "",
     "period": "2015-2016",
@@ -1596,7 +1636,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_50.pdf"
   },
   {
-    "id": "pr-52",
+    "id": "pr-53",
     "title": "Alivira forays into European Veterinary Market",
     "quarter": "",
     "period": "2015-2016",
@@ -1606,7 +1646,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_51.pdf"
   },
   {
-    "id": "pr-53",
+    "id": "pr-54",
     "title": "Alivira to acquire Topkim, Turkey Will make Alivira the largest Animal Health Company of Turkey",
     "quarter": "",
     "period": "2015-2016",
@@ -1616,7 +1656,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_52.pdf"
   },
   {
-    "id": "pr-54",
+    "id": "pr-55",
     "title": "SeQuent receives Establishment Inspection Report from US FDA for its API Drug Manufacturing Facility at Mangalore",
     "quarter": "",
     "period": "2015-2016",
@@ -1626,7 +1666,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_53.pdf"
   },
   {
-    "id": "pr-55",
+    "id": "pr-56",
     "title": "SeQuent Scientific announces Q2FY16 Financial Results",
     "quarter": "",
     "period": "2015-2016",
@@ -1636,7 +1676,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_54.pdf"
   },
   {
-    "id": "pr-56",
+    "id": "pr-57",
     "title": "SeQuent Scientific completes acquisition of Animal Health business of Lyka Exports",
     "quarter": "",
     "period": "2015-2016",
@@ -1646,7 +1686,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_55.pdf"
   },
   {
-    "id": "pr-57",
+    "id": "pr-58",
     "title": "SeQuent Scientific to acquire Animal Health business of Lyka Exports",
     "quarter": "",
     "period": "2015-2016",
@@ -1656,7 +1696,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_56.pdf"
   },
   {
-    "id": "pr-58",
+    "id": "pr-59",
     "title": "SeQuent Scientific announces Q1FY16 Financial Results",
     "quarter": "",
     "period": "2015-2016",
@@ -1666,7 +1706,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2015-2016/Press_Releases_57.pdf"
   },
   {
-    "id": "pr-59",
+    "id": "pr-60",
     "title": "SeQuent Scientific announces Q1FY16 Financial Results",
     "quarter": "",
     "period": "2014-2015",
@@ -1676,7 +1716,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_58.pdf"
   },
   {
-    "id": "pr-60",
+    "id": "pr-61",
     "title": "SeQuent Scientific completes fund raise of INR 4,000 mn through Qualified Institutional Placement",
     "quarter": "",
     "period": "2014-2015",
@@ -1686,7 +1726,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_59.pdf"
   },
   {
-    "id": "pr-61",
+    "id": "pr-62",
     "title": "SeQuent Scientific announces Q4 \u2013 FY 2014-15 Results",
     "quarter": "",
     "period": "2014-2015",
@@ -1696,7 +1736,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_60.pdf"
   },
   {
-    "id": "pr-62",
+    "id": "pr-63",
     "title": "SeQuent Scientific announces Q3 \u2013 FY 2014-15 Results",
     "quarter": "",
     "period": "2014-2015",
@@ -1706,7 +1746,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_61.pdf"
   },
   {
-    "id": "pr-63",
+    "id": "pr-64",
     "title": "SeQuent Scientific announces Q2 \u2013 FY 2014-15 Results",
     "quarter": "",
     "period": "2014-2015",
@@ -1716,7 +1756,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_62.pdf"
   },
   {
-    "id": "pr-64",
+    "id": "pr-65",
     "title": "SeQuent Scientific announces Q1 \u2013 FY 2014-15 Results",
     "quarter": "",
     "period": "2014-2015",
@@ -1726,7 +1766,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2014-2015/Press_Releases_63.pdf"
   },
   {
-    "id": "pr-65",
+    "id": "pr-66",
     "title": "Sequent Scientific announces licensing agreement with Gilead Sciences, Inc for new Hepatitis C drug",
     "quarter": "",
     "period": "2013-2014",
@@ -1736,7 +1776,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_64.pdf"
   },
   {
-    "id": "pr-66",
+    "id": "pr-67",
     "title": "Alivira Animal Health to acquire majority stake in Provet Veterinary Products AS of Turkey",
     "quarter": "",
     "period": "2013-2014",
@@ -1746,7 +1786,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_65.pdf"
   },
   {
-    "id": "pr-67",
+    "id": "pr-68",
     "title": "SeQuent Scientific Limited announces completion of Sale of Specialty Chemicals division to Songwon Industrial Group",
     "quarter": "",
     "period": "2013-2014",
@@ -1756,7 +1796,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_66.pdf"
   },
   {
-    "id": "pr-68",
+    "id": "pr-69",
     "title": "SeQuent Scientific announces FY 2013-14 Results",
     "quarter": "",
     "period": "2013-2014",
@@ -1766,7 +1806,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_67.pdf"
   },
   {
-    "id": "pr-69",
+    "id": "pr-70",
     "title": "SeQuent Scientific to acquire the business of Arvee Synthesis",
     "quarter": "",
     "period": "2013-2014",
@@ -1776,7 +1816,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_68.pdf"
   },
   {
-    "id": "pr-70",
+    "id": "pr-71",
     "title": "Songwon Industrial Group to acquire Specialty Chemicals Division of SeQuent Scientific Limited",
     "quarter": "",
     "period": "2013-2014",
@@ -1786,7 +1826,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_69.pdf"
   },
   {
-    "id": "pr-71",
+    "id": "pr-72",
     "title": "SeQuent Scientific to acquire the business of Arvee Synthesis Acquisition to provide impetus to Human API business",
     "quarter": "",
     "period": "2013-2014",
@@ -1796,7 +1836,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_70.pdf"
   },
   {
-    "id": "pr-72",
+    "id": "pr-73",
     "title": "Songwon Industrial Group to acquire Specialty Chemicals Division of SeQuent Scientific Limited",
     "quarter": "",
     "period": "2013-2014",
@@ -1806,7 +1846,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2013-2014/Press_Releases_71.pdf"
   },
   {
-    "id": "pr-73",
+    "id": "pr-74",
     "title": "Sequent Scientific Ltd & Shasun Pharmaceuticals Ltd Announce Joint Venture To Create Leading Animal Health Company",
     "quarter": "",
     "period": "2012-2013",
@@ -1816,7 +1856,7 @@ export const pressReleaseList = [
     "filePath": "/files/Financials_Pdfs/tb_press_release/lb_FY_2012-2013/Press_Releases_72.pdf"
   },
   {
-    "id": "pr-74",
+    "id": "pr-75",
     "title": "Sequent Scientific Receives Us Fda Approval For Its Api Drug Manufacturing Facility At Mangalore",
     "quarter": "",
     "period": "2012-2013",

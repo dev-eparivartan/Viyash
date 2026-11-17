@@ -42,7 +42,7 @@ const Engine = () => {
     },
     {
       id: 2,
-      value: '225+',
+      value: '335+',
       title: 'Scientists',
       tag: 'Multi-disciplinary scientific team',
       color: '#9333EA',

@@ -25,6 +25,7 @@ import imgRamon      from './assets/leadership/ramon.webp';
 import imgSamson     from './assets/leadership/samson.webp';
 import imgMallikharjuna from './assets/leadership/mallikharjuna.webp';
 import imgPankajLohan   from './assets/leadership/pankaj-lohan.webp';
+import imgPeddanna    from './assets/leadership/peddanna.webp';
 import imgPlaceholder from './assets/leadership/placeholder.svg';
 
 /* ── Arrow icon SVG ─────────────────────────────────────────────────────── */
@@ -169,7 +170,7 @@ const LEADERSHIP = [
     id: 8,
     name: 'Mr. Peddanna Gumudavelli',
     position: 'Chief Operating Officer, Human Health',
-    img: imgPlaceholder,
+    img: imgPeddanna,
     bio: 'Peddanna has been associated with Appco for over 12 years. Before taking on the COO role in 2025, he led Quality Assurance and Regulatory Affairs for more than a decade, building the site’s quality systems and US FDA regulatory track record.\n\nHe has more than 38 years of experience in the pharmaceutical industry, spanning formulation development, quality, regulatory compliance and operations. Before Appco, he held senior roles at Cispharma, Ohm Laboratories, MPI Pharma and AstraZeneca, India.\n\nPeddanna holds a Master’s degree in Pharmaceutics from the University College of Pharmaceutical Sciences, Kakatiya University.'
   },
   {

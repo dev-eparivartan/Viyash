@@ -7,7 +7,7 @@ import './Footer.css';
  * Footer Component
  */
 const Footer = ({
-  companyName = 'Viyash Pharmaceuticals',
+  companyName = 'Viyash Scientific Limited',
   year = 2026,
   className = '',
   ...rest

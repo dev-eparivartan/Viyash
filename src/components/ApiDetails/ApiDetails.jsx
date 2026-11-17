@@ -461,7 +461,8 @@ const ApiDetails = () => {
           </div>
         </div>
 
-        {/* 8. FAQ Accordion Section */}
+        {/* 8. FAQ Accordion Section - Hidden */}
+        {/*
         <div className="api-faq-section">
           <SecHeading
             title="FAQ"
@@ -507,6 +508,7 @@ const ApiDetails = () => {
             })}
           </div>
         </div>
+        */}
 
         {/* 9. Legal Disclaimer */}
         <div className="api-disclaimer-section">

@@ -41,7 +41,7 @@ const InvestorsContact = () => {
         'India - 500 032',
       ],
       tel: '+91-910 009 4099',
-      email: 'einward.ris@karvy.com',
+      email: 'einward.ris@kfintech.com',
       extra: 'Contact: 1800 309 4001 (Toll free)',
     },
     {
