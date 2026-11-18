@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
 import './Offices.css';
 import buildingImg from './assets/image-1.webp';
@@ -6,10 +6,13 @@ import plantImg from './assets/image-2.webp';
 
 const OFFICES = [
   {
-    id: 'corporate-hq',
-    chip: 'Corporate HQ',
-    title: 'Head Office - India',
-    image: buildingImg,
+    id: 'head-office-registered-office',
+    chips: [
+      { text: 'Corporate HQ', theme: 'blue' },
+      { text: 'Registered Office', theme: 'green' },
+    ],
+    title: 'Head Office / Registered Office - India',
+    images: [buildingImg, plantImg],
     theme: 'blue',
     company: 'Viyash Scientific Limited',
     address: [
@@ -22,26 +25,10 @@ const OFFICES = [
     mapsUrl: 'https://maps.google.com/?q=Plot+No.290+Srivallis+Corporate+Madhapur+Hyderabad',
   },
   {
-    id: 'registered-office',
-    chip: 'Registered Office',
-    title: 'Registered Office',
-    image: plantImg,
-    theme: 'green',
-    company: 'Viyash Scientific Limited',
-    address: [
-      "Plot No. 290, Srivalli's Corporate,",
-      'Road No. 6, Madhapur, Hyderabad - 500081,',
-      'Telangana State, India.',
-    ],
-    phone: '+91 40 2363 5000',
-    email: 'info@viyash.com',
-    mapsUrl: 'https://maps.google.com/?q=Plot+No.290+Srivallis+Corporate+Madhapur+Hyderabad',
-  },
-  {
     id: 'thane-office',
-    chip: 'Corporate Office',
+    chips: [{ text: 'Corporate Office', theme: 'blue' }],
     title: 'Thane Office',
-    image: buildingImg,
+    images: [buildingImg],
     theme: 'blue',
     company: 'Viyash Scientific Limited',
     address: [
@@ -55,9 +42,9 @@ const OFFICES = [
   },
   {
     id: 'rd-center',
-    chip: 'R&D Center',
+    chips: [{ text: 'R&D Center', theme: 'green' }],
     title: 'R&D Center',
-    image: plantImg,
+    images: [plantImg],
     theme: 'green',
     company: 'Viyash Scientific Limited',
     address: [
@@ -145,6 +132,124 @@ const MailIcon = () => (
   </svg>
 );
 
+const OfficeCardBanner = ({ office }) => {
+  const images = office.images || [];
+  const [currentIdx, setCurrentIdx] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    if (images.length <= 1 || isPaused) return;
+    const timer = setInterval(() => {
+      setCurrentIdx((prev) => (prev + 1) % images.length);
+    }, 4500);
+    return () => clearInterval(timer);
+  }, [images.length, isPaused]);
+
+  const handlePrev = (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setCurrentIdx((prev) => (prev - 1 + images.length) % images.length);
+  };
+
+  const handleNext = (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setCurrentIdx((prev) => (prev + 1) % images.length);
+  };
+
+  return (
+    <div
+      className="office-card-image"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+    >
+      {/* Background Slides */}
+      <div className="office-carousel-slides">
+        {images.map((img, idx) => (
+          <div
+            key={idx}
+            className={`office-carousel-slide ${idx === currentIdx ? 'active' : ''}`}
+            style={{ backgroundImage: `url(${img})` }}
+          />
+        ))}
+      </div>
+
+      <div className="office-card-gradient" />
+
+      {/* Chips Header */}
+      <div className="office-chips-group">
+        {office.chips.map((chip, idx) => (
+          <span key={idx} className={`office-chip office-chip--${chip.theme}`}>
+            {chip.text}
+          </span>
+        ))}
+      </div>
+
+      {/* Carousel Controls if multiple images */}
+      {images.length > 1 && (
+        <>
+          <button
+            type="button"
+            className="office-carousel-btn office-carousel-btn--prev"
+            onClick={handlePrev}
+            aria-label="Previous office image"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            className="office-carousel-btn office-carousel-btn--next"
+            onClick={handleNext}
+            aria-label="Next office image"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+          <div className="office-carousel-dots">
+            {images.map((_, dotIdx) => (
+              <button
+                key={dotIdx}
+                type="button"
+                className={`office-carousel-dot ${dotIdx === currentIdx ? 'active' : ''}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  setCurrentIdx(dotIdx);
+                }}
+                aria-label={`Go to image ${dotIdx + 1}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
+
+      {/* Title */}
+      <h3 className="office-image-title">{office.title}</h3>
+    </div>
+  );
+};
+
 const Offices = () => {
   return (
     <section className="offices-section" aria-label="Our Offices">
@@ -163,17 +268,8 @@ const Offices = () => {
               key={office.id}
               className={`office-card office-card--${office.theme}`}
             >
-              {/* Card Image Banner */}
-              <div
-                className="office-card-image"
-                style={{ backgroundImage: `url(${office.image})` }}
-              >
-                <div className="office-card-gradient" />
-                <span className={`office-chip office-chip--${office.theme}`}>
-                  {office.chip}
-                </span>
-                <h3 className="office-image-title">{office.title}</h3>
-              </div>
+              {/* Card Image Banner / Carousel */}
+              <OfficeCardBanner office={office} />
 
               {/* Bottom Card Content */}
               <div className="office-card-content">
