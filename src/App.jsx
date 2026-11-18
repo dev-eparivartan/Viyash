@@ -23,11 +23,13 @@ import Terms from './pages/Terms/Terms'
 import ApiDetails from './components/ApiDetails/ApiDetails'
 import Footer from './components/Footer/Footer'
 import ScrollToTop from './components/ScrollToTop/ScrollToTop'
+import RouteSEO from './components/SEO/RouteSEO'
 import './App.css'
 
 function App() {
   return (
     <Router>
+      <RouteSEO />
       <ScrollToTop />
       <Header />
       <Routes>
