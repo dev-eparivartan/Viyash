@@ -4,7 +4,7 @@
     "tabPrefix": "tb_",
     "labelPrefix": "lb_"
   },
-  "generatedAt": "2026-11-17T17:35:44.407Z",
+  "generatedAt": "2026-11-19T09:29:02.163Z",
   "pages": {
     "financials": {
       "quarterly_financial": [
@@ -2023,7 +2023,7 @@
           "filePath": "/files/Financials_Pdfs/tb_presentations/Investors Presentation.pdf"
         },
         {
-          "id": "auto-1794936944403-xguaca",
+          "id": "auto-1795080542160-n0drgh",
           "title": "Credit Rating withdrawal Ind Ra",
           "fileName": "Credit-Rating-withdrawal-Ind-Ra.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/Credit-Rating-withdrawal-Ind-Ra.pdf",
@@ -2035,7 +2035,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-gbap4l",
+          "id": "auto-1795080542160-wfx978",
           "title": "FinancialResults20052026",
           "fileName": "FinancialResults20052026.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/FinancialResults20052026.pdf",
@@ -2047,7 +2047,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-q7a8ys",
+          "id": "auto-1795080542161-cza7ta",
           "title": "SE Covering newspaper Publication IEPF",
           "fileName": "SE-Covering-newspaper-Publication-IEPF.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/SE-Covering-newspaper-Publication-IEPF.pdf",
@@ -2059,7 +2059,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-dotnn9",
+          "id": "auto-1795080542161-a5f8j9",
           "title": "SEIntimation26",
           "fileName": "SEIntimation26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/SEIntimation26.pdf",
@@ -2071,7 +2071,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-c793r7",
+          "id": "auto-1795080542161-q4r99q",
           "title": "VSL Postal Ballot Notice may26",
           "fileName": "VSL_Postal-Ballot-Notice-may26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/VSL_Postal-Ballot-Notice-may26.pdf",
@@ -2083,7 +2083,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-5nj599",
+          "id": "auto-1795080542161-hrsotk",
           "title": "rptQ2FY26",
           "fileName": "rptQ2FY26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/rptQ2FY26.pdf",
@@ -2095,7 +2095,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-tnlu5t",
+          "id": "auto-1795080542161-fhlvxv",
           "title": "rptQ4FY26",
           "fileName": "rptQ4FY26.pdf",
           "filePath": "/files/Financials_Pdfs/tb_quarterly_financial/lb_extras/rptQ4FY26.pdf",
@@ -3689,7 +3689,7 @@
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/lb_FY_2013-2014/Postal Ballot_Voting Results_Dec 10, 2013.pdf"
         },
         {
-          "id": "auto-1794936944403-9yhwui",
+          "id": "auto-1795080542161-vrp7kb",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/README.md",
@@ -3701,7 +3701,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944403-vw07yj",
+          "id": "auto-1795080542161-6wm395",
           "title": "agm postal ballot index",
           "fileName": "agm-postal-ballot-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_agm/agm-postal-ballot-index.json",
@@ -3713,7 +3713,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944404-4985td",
+          "id": "auto-1795080542161-exb6gz",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/README.md",
@@ -3725,7 +3725,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944404-xvnzkx",
+          "id": "auto-1795080542161-5sowtq",
           "title": "annual reports index",
           "fileName": "annual-reports-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/annual-reports-index.json",
@@ -3737,7 +3737,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944404-37n2s8",
+          "id": "auto-1795080542161-jago81",
           "title": "README",
           "fileName": "README.md",
           "filePath": "/files/Annual_Reports_Pdfs/tb_subsidiary_financials/README.md",
@@ -3749,7 +3749,7 @@
           "quarter": ""
         },
         {
-          "id": "auto-1794936944404-o6qn7a",
+          "id": "auto-1795080542162-axhwdd",
           "title": "subsidiary financials index",
           "fileName": "subsidiary-financials-index.json",
           "filePath": "/files/Annual_Reports_Pdfs/tb_subsidiary_financials/subsidiary-financials-index.json",
@@ -5475,7 +5475,7 @@
         "filePath": "/files/Composite_Scheme_Pdfs/Brief Details of Companies.pdf"
       },
       {
-        "id": "auto-1794936944405-o5ju0e",
+        "id": "auto-1795080542163-o4bbt5",
         "title": "composite scheme index",
         "fileName": "composite-scheme-index.json",
         "filePath": "/files/Composite_Scheme_Pdfs/composite-scheme-index.json",
@@ -8065,7 +8065,7 @@
         "filePath": "/files/Stock_Exchange_Pdfs/SEIntimationBoardMeeting_May_2026.pdf"
       },
       {
-        "id": "auto-1794936944405-oikft2",
+        "id": "auto-1795080542163-kg7foa",
         "title": "SignedFinancialsAugust",
         "fileName": "SignedFinancialsAugust.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/SignedFinancialsAugust.pdf",
@@ -8077,7 +8077,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-3h36ig",
+        "id": "auto-1795080542163-183f85",
         "title": "StockExchangeCorrespondenceData156",
         "fileName": "StockExchangeCorrespondenceData156.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData156.pdf",
@@ -8089,7 +8089,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-icsuj4",
+        "id": "auto-1795080542163-04667c",
         "title": "StockExchangeCorrespondenceData318",
         "fileName": "StockExchangeCorrespondenceData318.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/StockExchangeCorrespondenceData318.pdf",
@@ -8101,7 +8101,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-62fsy6",
+        "id": "auto-1795080542163-gb8p39",
         "title": "Transcriptsigned2627",
         "fileName": "Transcriptsigned2627.pdf",
         "filePath": "/files/Stock_Exchange_Pdfs/Transcriptsigned2627.pdf",
@@ -8113,7 +8113,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-yppuid",
+        "id": "auto-1795080542163-adwgd1",
         "title": "stock exchange index",
         "fileName": "stock-exchange-index.json",
         "filePath": "/files/Stock_Exchange_Pdfs/stock-exchange-index.json",
@@ -8253,7 +8253,7 @@
         "filePath": "/files/policies/EHS Policy.pdf"
       },
       {
-        "id": "auto-1794936944406-kvdyhc",
+        "id": "auto-1795080542163-iqbsf6",
         "title": "1. Policy on Determination of Material Subsidiaries",
         "fileName": "1.-Policy-on-Determination-of-Material-Subsidiaries.pdf",
         "filePath": "/files/policies/1.-Policy-on-Determination-of-Material-Subsidiaries.pdf",
@@ -8265,7 +8265,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-pr4rf7",
+        "id": "auto-1795080542163-6ps20g",
         "title": "10. Viyash Code of Conduct for Prohibition of Insider Trading",
         "fileName": "10.-Viyash_Code-of-Conduct-for-Prohibition-of-Insider-Trading.pdf",
         "filePath": "/files/policies/10.-Viyash_Code-of-Conduct-for-Prohibition-of-Insider-Trading.pdf",
@@ -8277,7 +8277,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-6vp6oj",
+        "id": "auto-1795080542163-qgbz1d",
         "title": "11. Viyash Policy on Determination of Materiality for Disclosure of Events or Information",
         "fileName": "11.-Viyash-Policy-on-Determination-of-Materiality-for-Disclosure-of-Events-or-Information.pdf",
         "filePath": "/files/policies/11.-Viyash-Policy-on-Determination-of-Materiality-for-Disclosure-of-Events-or-Information.pdf",
@@ -8289,7 +8289,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-11nsd3",
+        "id": "auto-1795080542163-5wykrm",
         "title": "3. Whistle Blower Policy",
         "fileName": "3.-Whistle-Blower-Policy.pdf",
         "filePath": "/files/policies/3.-Whistle-Blower-Policy.pdf",
@@ -8301,7 +8301,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-yt5ocl",
+        "id": "auto-1795080542163-hshhxf",
         "title": "4. Viyash Policy on Preservation and Archival of Documents 1",
         "fileName": "4.-Viyash-Policy-on-Preservation-and-Archival-of-Documents-1.pdf",
         "filePath": "/files/policies/4.-Viyash-Policy-on-Preservation-and-Archival-of-Documents-1.pdf",
@@ -8313,7 +8313,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-70ay4w",
+        "id": "auto-1795080542163-obncox",
         "title": "5. Related Party Transactions",
         "fileName": "5.-Related-Party-Transactions.pdf",
         "filePath": "/files/policies/5.-Related-Party-Transactions.pdf",
@@ -8325,7 +8325,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-667wje",
+        "id": "auto-1795080542163-8t12mi",
         "title": "5. Viyash Dividend Distribution Policy",
         "fileName": "5.-Viyash_Dividend_Distribution_Policy.pdf",
         "filePath": "/files/policies/5.-Viyash_Dividend_Distribution_Policy.pdf",
@@ -8337,7 +8337,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-ziko8t",
+        "id": "auto-1795080542163-s4g1d2",
         "title": "6. Viyash Policy on Director Appointment and Remuneration",
         "fileName": "6.-Viyash_Policy-on-Director-Appointment-and-Remuneration.pdf",
         "filePath": "/files/policies/6.-Viyash_Policy-on-Director-Appointment-and-Remuneration.pdf",
@@ -8349,7 +8349,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-u0nz8g",
+        "id": "auto-1795080542163-rkfp43",
         "title": "7. Risk Management Policy",
         "fileName": "7.-Risk-Management-Policy.pdf",
         "filePath": "/files/policies/7.-Risk-Management-Policy.pdf",
@@ -8361,7 +8361,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-78dwk3",
+        "id": "auto-1795080542163-nnzdr2",
         "title": "8. Viyash Board Diversity Policy",
         "fileName": "8.-Viyash_Board-Diversity-Policy.pdf",
         "filePath": "/files/policies/8.-Viyash_Board-Diversity-Policy.pdf",
@@ -8373,7 +8373,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-ttp4rg",
+        "id": "auto-1795080542163-kzo84w",
         "title": "9. Code of Conduct for fair Disclosure of Unpublished Price Sensitive Information",
         "fileName": "9.-Code-of-Conduct-for-fair-Disclosure-of-Unpublished-Price-Sensitive-Information.pdf",
         "filePath": "/files/policies/9.-Code-of-Conduct-for-fair-Disclosure-of-Unpublished-Price-Sensitive-Information.pdf",
@@ -8385,7 +8385,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944406-xwhtat",
+        "id": "auto-1795080542163-xumwar",
         "title": "ANTI DISCRIMINATION POLICY",
         "fileName": "ANTI-DISCRIMINATION POLICY.pdf",
         "filePath": "/files/policies/ANTI-DISCRIMINATION POLICY.pdf",
@@ -8397,7 +8397,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-cjonh5",
+        "id": "auto-1795080542163-av5erp",
         "title": "Corporate Social Responsibility CSR Policy 1",
         "fileName": "Corporate-Social-Responsibility-CSR-Policy-1.pdf",
         "filePath": "/files/policies/Corporate-Social-Responsibility-CSR-Policy-1.pdf",
@@ -8409,7 +8409,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-4y3099",
+        "id": "auto-1795080542163-m7bhi9",
         "title": "POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH)",
         "fileName": "POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH).pdf",
         "filePath": "/files/policies/POLICY OF PREVENTION OF SEXUAL HARASSMENT OF WOMEN (POSH).pdf",
@@ -8421,7 +8421,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-tc7oow",
+        "id": "auto-1795080542163-e5rgrp",
         "title": "SEIntimationBoardMeeting May 2026",
         "fileName": "SEIntimationBoardMeeting_May_2026.pdf",
         "filePath": "/files/policies/SEIntimationBoardMeeting_May_2026.pdf",
@@ -8433,7 +8433,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-q2x2mu",
+        "id": "auto-1795080542163-1lgjjk",
         "title": "Sequent Scientific Limited Employee Stock option Plan 2020",
         "fileName": "Sequent-Scientific-Limited-Employee-Stock-option-Plan-2020.pdf",
         "filePath": "/files/policies/Sequent-Scientific-Limited-Employee-Stock-option-Plan-2020.pdf",
@@ -8445,7 +8445,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-ymygkf",
+        "id": "auto-1795080542163-9brp8d",
         "title": "independent directors familiarization program",
         "fileName": "independent-directors-familiarization-program.pdf",
         "filePath": "/files/policies/independent-directors-familiarization-program.pdf",
@@ -8457,7 +8457,7 @@
         "quarter": ""
       },
       {
-        "id": "auto-1794936944407-ykcabm",
+        "id": "auto-1795080542163-ndpcuy",
         "title": "policies index",
         "fileName": "policies-index.json",
         "filePath": "/files/policies/policies-index.json",

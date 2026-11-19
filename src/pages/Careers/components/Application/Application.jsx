@@ -223,16 +223,20 @@ const Application = () => {
         body: requestData,
       });
 
-      if (!response.ok) {
+      let resData = null;
+      try {
+        resData = await response.json();
+      } catch (_) {}
+
+      if (!response.ok || resData?.status === 'error') {
         let errMsg = 'Failed to submit the application. Please try again later.';
-        try {
-          const errBody = await response.json();
-          if (errBody?.errors?.length) {
-            errMsg = errBody.errors.join('\n');
-          } else if (errBody?.message) {
-            errMsg = errBody.message;
-          }
-        } catch (_) {}
+        if (resData?.errors?.length) {
+          errMsg = resData.errors.join('\n');
+        } else if (resData?.message) {
+          errMsg = resData.message;
+        } else if (resData?.error) {
+          errMsg = resData.error;
+        }
         throw new Error(errMsg);
       }
 

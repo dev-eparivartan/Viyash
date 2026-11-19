@@ -703,38 +703,45 @@ const ContactForm = () => {
     setIsSubmitting(true);
 
     try {
-      const fullPhoneNumber = `${formData.countryCode} ${formData.phone}`.trim();
+      const cleanPhone = formData.phone.replace(/[\s\-()]/g, '');
+      const fullPhoneNumber = `${formData.countryCode}${cleanPhone}`;
 
-      const payload = {
-        fullName: formData.fullName.trim(),
-        company: (formData.companyName || '').trim(),
-        email: formData.email.trim(),
-        phoneNumber: fullPhoneNumber,
-        country: formData.country,
-        etype: formData.enquiryType,
-        subject: (formData.subject || '').trim(),
-        Message: formData.message.trim().replace(/[\r\n]+/g, ' '),
-      };
+      const requestData = new FormData();
+      requestData.append('fullName', formData.fullName.trim());
+      requestData.append('company', (formData.companyName || '').trim());
+      requestData.append('email', formData.email.trim());
+      requestData.append('phoneNumber', fullPhoneNumber);
+      requestData.append('country', formData.country);
+      requestData.append('etype', formData.enquiryType);
+      requestData.append('subject', (formData.subject || '').trim());
+      requestData.append('Message', formData.message.trim().replace(/[\r\n]+/g, ' '));
+
+      if (attachedFile) {
+        requestData.append('resume', attachedFile);
+        requestData.append('document', attachedFile);
+      }
 
       const response = await fetch(CONTACT_API_ENDPOINT, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify(payload),
+        body: requestData,
       });
 
-      if (!response.ok) {
+      let resData = null;
+      try {
+        resData = await response.json();
+      } catch (_) {
+        // Non-JSON response
+      }
+
+      if (!response.ok || resData?.status === 'error') {
         let errMsg = 'Failed to submit the form. Please try again later.';
-        try {
-          const errBody = await response.json();
-          if (errBody?.errors?.length) {
-            errMsg = errBody.errors.join('\n');
-          } else if (errBody?.message) {
-            errMsg = errBody.message;
-          }
-        } catch (_) {}
+        if (resData?.errors?.length) {
+          errMsg = resData.errors.join('\n');
+        } else if (resData?.message) {
+          errMsg = resData.message;
+        } else if (resData?.error) {
+          errMsg = resData.error;
+        }
         throw new Error(errMsg);
       }
 
