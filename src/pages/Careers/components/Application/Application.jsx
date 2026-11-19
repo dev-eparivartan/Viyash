@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
+import { CAREERS_API_ENDPOINT } from '../../../../config/apiConfig';
 import './Application.css';
 
 const Application = () => {
@@ -20,6 +21,9 @@ const Application = () => {
   const [resumeFile, setResumeFile] = useState(null);
   const [coverLetterFile, setCoverLetterFile] = useState(null);
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [errors, setErrors] = useState({});
 
   const [positionDropdownOpen, setPositionDropdownOpen] = useState(false);
   const [experienceDropdownOpen, setExperienceDropdownOpen] = useState(false);
@@ -63,31 +67,199 @@ const Application = () => {
 
   const handleInputChange = (e) => {
     const { name, value, type, checked } = e.target;
-    setFormData((prev) => ({
-      ...prev,
-      [name]: type === 'checkbox' ? checked : value,
-    }));
+    if (name === 'fullName') {
+      const cleanedValue = value.replace(/[^A-Za-z ]/g, '');
+      setFormData((prev) => ({ ...prev, [name]: cleanedValue }));
+    } else if (name === 'phone') {
+      const cleanedValue = value.replace(/\D/g, '').slice(0, 15);
+      setFormData((prev) => ({ ...prev, [name]: cleanedValue }));
+    } else {
+      setFormData((prev) => ({
+        ...prev,
+        [name]: type === 'checkbox' ? checked : value,
+      }));
+    }
+
+    if (errors[name]) {
+      setErrors((prev) => ({ ...prev, [name]: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
   };
 
   const handleResumeChange = (e) => {
-    if (e.target.files && e.target.files[0]) {
-      setResumeFile(e.target.files[0]);
+    const file = e.target.files && e.target.files[0];
+    if (file) {
+      const MAX_FILE_SIZE = 2 * 1024 * 1024; // 2MB
+      if (file.size > MAX_FILE_SIZE) {
+        setErrors((prev) => ({ ...prev, resume: 'File size must be strictly less than 2MB' }));
+        e.target.value = null;
+        setResumeFile(null);
+        return;
+      }
+      setResumeFile(file);
+      if (errors.resume) {
+        setErrors((prev) => ({ ...prev, resume: '' }));
+      }
+    } else {
+      setResumeFile(null);
+    }
+    if (submitError) {
+      setSubmitError('');
     }
   };
 
   const handleCoverLetterChange = (e) => {
-    if (e.target.files && e.target.files[0]) {
-      setCoverLetterFile(e.target.files[0]);
+    const file = e.target.files && e.target.files[0];
+    if (file) {
+      const MAX_FILE_SIZE = 2 * 1024 * 1024; // 2MB
+      if (file.size > MAX_FILE_SIZE) {
+        setErrors((prev) => ({ ...prev, coverLetter: 'File size must be strictly less than 2MB' }));
+        e.target.value = null;
+        setCoverLetterFile(null);
+        return;
+      }
+      setCoverLetterFile(file);
+      if (errors.coverLetter) {
+        setErrors((prev) => ({ ...prev, coverLetter: '' }));
+      }
+    } else {
+      setCoverLetterFile(null);
+    }
+    if (submitError) {
+      setSubmitError('');
     }
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
+  const validateForm = () => {
+    const newErrors = {};
+
+    if (!formData.fullName.trim()) {
+      newErrors.fullName = 'Full name is required';
+    } else if (!/^[A-Za-z\s]+$/.test(formData.fullName.trim())) {
+      newErrors.fullName = 'Only letters and spaces allowed';
+    }
+
+    if (!formData.email.trim()) {
+      newErrors.email = 'Email address is required';
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      newErrors.email = 'Please enter a valid email address';
+    }
+
+    const digits = formData.phone.replace(/\D/g, '');
+    if (!formData.phone.trim()) {
+      newErrors.phone = 'Phone number is required';
+    } else if (digits.length < 7 || digits.length > 15) {
+      newErrors.phone = 'Phone number must be between 7 and 15 digits';
+    }
+
     if (!formData.position) {
-      setPositionDropdownOpen(true);
+      newErrors.position = 'Please select a position applying for';
+    }
+
+    if (!resumeFile) {
+      newErrors.resume = 'Resume (PDF / DOC / DOCX) is required';
+    }
+
+    if (
+      formData.linkedin.trim() &&
+      !/^(https?:\/\/)?([a-z0-9-]+\.)?linkedin\.com\/.+/i.test(formData.linkedin.trim())
+    ) {
+      newErrors.linkedin = 'Please enter a valid LinkedIn URL (e.g. linkedin.com/in/username)';
+    }
+
+    if (!formData.consent) {
+      newErrors.consent = 'Please agree to the privacy policy';
+    }
+
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setSubmitError('');
+
+    if (!validateForm()) {
+      if (!formData.position) {
+        setPositionDropdownOpen(true);
+      }
       return;
     }
-    setSubmitted(true);
+
+    setIsSubmitting(true);
+
+    try {
+      const requestData = new FormData();
+
+      // Sanitized position: letters and spaces only
+      const rawPosition = formData.position || '';
+      const sanitizedPosition = rawPosition.trim().replace(/[^A-Za-z\s]/g, '').replace(/\s+/g, ' ').trim();
+
+      // Sanitized experience: strip special characters
+      const safeExperience = (formData.experience || '').replace(/[^A-Za-z0-9\s]/g, '').trim();
+
+      requestData.append('fullName', formData.fullName.trim());
+      requestData.append('firstName', formData.fullName.trim());
+      requestData.append('email', formData.email.trim());
+      requestData.append('phoneNumber', formData.phone.trim());
+      requestData.append('location', (formData.location || '').trim());
+      requestData.append('applying', sanitizedPosition);
+      requestData.append('experience', safeExperience);
+      requestData.append('company', (formData.company || '').trim());
+      requestData.append('linkedIn', (formData.linkedin || '').trim());
+      requestData.append('whyJoin', (formData.motivation || '').trim().replace(/[\r\n]+/g, ' '));
+
+      if (resumeFile) {
+        requestData.append('resume', resumeFile);
+      }
+      if (coverLetterFile) {
+        requestData.append('coverLetter', coverLetterFile);
+      }
+
+      const response = await fetch(CAREERS_API_ENDPOINT, {
+        method: 'POST',
+        body: requestData,
+      });
+
+      if (!response.ok) {
+        let errMsg = 'Failed to submit the application. Please try again later.';
+        try {
+          const errBody = await response.json();
+          if (errBody?.errors?.length) {
+            errMsg = errBody.errors.join('\n');
+          } else if (errBody?.message) {
+            errMsg = errBody.message;
+          }
+        } catch (_) {}
+        throw new Error(errMsg);
+      }
+
+      setSubmitted(true);
+      setFormData({
+        fullName: '',
+        email: '',
+        phone: '',
+        location: '',
+        position: '',
+        experience: '',
+        company: '',
+        linkedin: '',
+        motivation: '',
+        consent: true,
+      });
+      setResumeFile(null);
+      setCoverLetterFile(null);
+      if (resumeInputRef.current) resumeInputRef.current.value = null;
+      if (coverLetterInputRef.current) coverLetterInputRef.current.value = null;
+      setErrors({});
+    } catch (error) {
+      console.error('Careers form submission error:', error);
+      setSubmitError(error.message || 'Failed to submit the application. Please try again later.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -147,13 +319,17 @@ const Application = () => {
               <button
                 type="button"
                 className="application-reset-btn"
-                onClick={() => setSubmitted(false)}
+                onClick={() => {
+                  setSubmitted(false);
+                  setSubmitError('');
+                  setErrors({});
+                }}
               >
                 Submit Another Application
               </button>
             </div>
           ) : (
-            <form className="application-form" onSubmit={handleSubmit}>
+            <form className="application-form" onSubmit={handleSubmit} noValidate>
               <div className="application-form-grid">
                 {/* Full Name */}
                 <div className="application-field">
@@ -173,9 +349,10 @@ const Application = () => {
                       value={formData.fullName}
                       onChange={handleInputChange}
                       required
-                      className="application-input"
+                      className={`application-input ${errors.fullName ? 'has-error' : ''}`}
                     />
                   </div>
+                  {errors.fullName && <span className="application-field-error">{errors.fullName}</span>}
                 </div>
 
                 {/* Email Address */}
@@ -196,9 +373,10 @@ const Application = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      className="application-input"
+                      className={`application-input ${errors.email ? 'has-error' : ''}`}
                     />
                   </div>
+                  {errors.email && <span className="application-field-error">{errors.email}</span>}
                 </div>
 
                 {/* Phone Number */}
@@ -218,9 +396,10 @@ const Application = () => {
                       value={formData.phone}
                       onChange={handleInputChange}
                       required
-                      className="application-input"
+                      className={`application-input ${errors.phone ? 'has-error' : ''}`}
                     />
                   </div>
+                  {errors.phone && <span className="application-field-error">{errors.phone}</span>}
                 </div>
 
                 {/* Current Location */}
@@ -257,7 +436,7 @@ const Application = () => {
                     </svg>
                     <button
                       type="button"
-                      className={`application-input custom-dropdown-btn ${!formData.position ? 'is-placeholder' : ''} ${positionDropdownOpen ? 'open' : ''}`}
+                      className={`application-input custom-dropdown-btn ${!formData.position ? 'is-placeholder' : ''} ${positionDropdownOpen ? 'open' : ''} ${errors.position ? 'has-error' : ''}`}
                       onClick={() => setPositionDropdownOpen((prev) => !prev)}
                       aria-expanded={positionDropdownOpen}
                     >
@@ -276,6 +455,9 @@ const Application = () => {
                             className={`custom-dropdown-option ${formData.position === opt ? 'selected' : ''}`}
                             onClick={() => {
                               setFormData((prev) => ({ ...prev, position: opt }));
+                              if (errors.position) {
+                                setErrors((prev) => ({ ...prev, position: '' }));
+                              }
                               setPositionDropdownOpen(false);
                             }}
                             role="menuitem"
@@ -291,6 +473,7 @@ const Application = () => {
                       </div>
                     )}
                   </div>
+                  {errors.position && <span className="application-field-error">{errors.position}</span>}
                 </div>
 
                 {/* Total Experience */}
@@ -386,9 +569,10 @@ const Application = () => {
                       placeholder="linkedin.com/in/yourprofile"
                       value={formData.linkedin}
                       onChange={handleInputChange}
-                      className="application-input"
+                      className={`application-input ${errors.linkedin ? 'has-error' : ''}`}
                     />
                   </div>
+                  {errors.linkedin && <span className="application-field-error">{errors.linkedin}</span>}
                 </div>
 
                 {/* Upload Resume Box */}
@@ -404,7 +588,7 @@ const Application = () => {
                     style={{ display: 'none' }}
                   />
                   <div
-                    className="application-upload-box"
+                    className={`application-upload-box ${errors.resume ? 'has-error' : ''}`}
                     onClick={() => resumeInputRef.current && resumeInputRef.current.click()}
                   >
                     <div className="upload-icon-circle">
@@ -424,6 +608,7 @@ const Application = () => {
                       )}
                     </p>
                   </div>
+                  {errors.resume && <span className="application-field-error">{errors.resume}</span>}
                 </div>
 
                 {/* Cover Letter Box */}
@@ -461,6 +646,7 @@ const Application = () => {
                       )}
                     </p>
                   </div>
+                  {errors.coverLetter && <span className="application-field-error">{errors.coverLetter}</span>}
                 </div>
 
                 {/* Motivation / Textarea (Full Width) */}
@@ -494,16 +680,33 @@ const Application = () => {
                       I agree to the <Link to="/privacy" target="_blank" className="privacy-link">Privacy Policy</Link> and consent to Viyash Scientific Limited processing my personal data for recruitment purposes. Data will be stored for a maximum of 12 months per applicable regulations.
                     </span>
                   </label>
+                  {errors.consent && <span className="application-field-error" style={{ marginTop: '8px' }}>{errors.consent}</span>}
                 </div>
+
+                {/* Error Banner */}
+                {submitError && (
+                  <div className="application-field full-width">
+                    <div className="application-error-banner" role="alert">
+                      <span>⚠️</span>
+                      <span>{submitError}</span>
+                    </div>
+                  </div>
+                )}
 
                 {/* Submit Button (Full Width) */}
                 <div className="application-field application-submit-wrap full-width">
-                  <button type="submit" className="application-submit-btn">
-                    Submit Application
-                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <line x1="5" y1="12" x2="19" y2="12"/>
-                      <polyline points="12 5 19 12 12 19"/>
-                    </svg>
+                  <button type="submit" className="application-submit-btn" disabled={isSubmitting}>
+                    {isSubmitting ? (
+                      <span>Submitting Application...</span>
+                    ) : (
+                      <>
+                        <span>Submit Application</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                          <line x1="5" y1="12" x2="19" y2="12"/>
+                          <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                      </>
+                    )}
                   </button>
                 </div>
 

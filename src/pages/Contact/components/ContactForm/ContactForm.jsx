@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
+import { CONTACT_API_ENDPOINT } from '../../../../config/apiConfig';
 import './ContactForm.css';
 
 const BuildingHeaderIcon = () => (
@@ -215,7 +216,7 @@ const enquiryTypeOptions = [
   { value: 'General Enquiry', label: 'General Enquiry' },
 ];
 
-const CustomSelect = ({ id, name, value, onChange, options, placeholder, required, searchable = false }) => {
+const CustomSelect = ({ id, name, value, onChange, options, placeholder, required, searchable = false, hasError = false }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const containerRef = useRef(null);
@@ -262,7 +263,7 @@ const CustomSelect = ({ id, name, value, onChange, options, placeholder, require
       <button
         type="button"
         id={id}
-        className={`custom-select-trigger ${!value ? 'is-placeholder' : ''}`}
+        className={`custom-select-trigger ${!value ? 'is-placeholder' : ''} ${hasError ? 'has-error' : ''}`}
         onClick={() => setIsOpen(!isOpen)}
         aria-haspopup="listbox"
         aria-expanded={isOpen}
@@ -447,7 +448,7 @@ const countryCodes = [
   { code: '+973', country: 'Bahrain', flag: '🇧🇭', iso: 'BH' },
 ];
 
-const PhoneInputWithCountry = ({ value, onChange, countryCode, onCountryCodeChange }) => {
+const PhoneInputWithCountry = ({ value, onChange, countryCode, onCountryCodeChange, hasError = false }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const containerRef = useRef(null);
@@ -485,7 +486,7 @@ const PhoneInputWithCountry = ({ value, onChange, countryCode, onCountryCodeChan
   };
 
   return (
-    <div className={`phone-input-container ${isOpen ? 'is-open' : ''}`} ref={containerRef}>
+    <div className={`phone-input-container ${isOpen ? 'is-open' : ''} ${hasError ? 'has-error' : ''}`} ref={containerRef}>
       {/* Country Selector Button */}
       <button
         type="button"
@@ -572,6 +573,9 @@ const ContactForm = () => {
 
   const [attachedFile, setAttachedFile] = useState(null);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [errors, setErrors] = useState({});
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
@@ -579,18 +583,68 @@ const ContactForm = () => {
       ...prev,
       [name]: type === 'checkbox' ? checked : value,
     }));
+    if (errors[name]) {
+      setErrors((prev) => ({ ...prev, [name]: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
+  };
+
+  const handlePhoneChange = (e) => {
+    const val = e.target.value;
+    setFormData((prev) => ({ ...prev, phone: val }));
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
+  };
+
+  const handleCountryCodeChange = (newCode) => {
+    setFormData((prev) => ({ ...prev, countryCode: newCode }));
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
   };
 
   const handleFileChange = (e) => {
-    if (e.target.files && e.target.files[0]) {
-      setAttachedFile(e.target.files[0]);
+    const file = e.target.files && e.target.files[0];
+    if (file) {
+      const MAX_FILE_SIZE = 2 * 1024 * 1024; // 2MB
+      if (file.size > MAX_FILE_SIZE) {
+        setErrors((prev) => ({ ...prev, document: 'File size must be strictly less than 2MB' }));
+        e.target.value = null;
+        setAttachedFile(null);
+        return;
+      }
+      setAttachedFile(file);
+      if (errors.document) {
+        setErrors((prev) => ({ ...prev, document: '' }));
+      }
+    } else {
+      setAttachedFile(null);
     }
   };
 
   const handleDrop = (e) => {
     e.preventDefault();
-    if (e.dataTransfer.files && e.dataTransfer.files[0]) {
-      setAttachedFile(e.dataTransfer.files[0]);
+    const file = e.dataTransfer.files && e.dataTransfer.files[0];
+    if (file) {
+      const MAX_FILE_SIZE = 2 * 1024 * 1024; // 2MB
+      if (file.size > MAX_FILE_SIZE) {
+        setErrors((prev) => ({ ...prev, document: 'File size must be strictly less than 2MB' }));
+        setAttachedFile(null);
+        return;
+      }
+      setAttachedFile(file);
+      if (errors.document) {
+        setErrors((prev) => ({ ...prev, document: '' }));
+      }
     }
   };
 
@@ -598,9 +652,113 @@ const ContactForm = () => {
     e.preventDefault();
   };
 
-  const handleSubmit = (e) => {
+  const validateForm = () => {
+    const newErrors = {};
+
+    if (!formData.fullName.trim()) {
+      newErrors.fullName = 'Full name is required';
+    }
+
+    if (!formData.email.trim()) {
+      newErrors.email = 'Email address is required';
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      newErrors.email = 'Please enter a valid email address';
+    }
+
+    const digitsOnly = formData.phone.replace(/\D/g, '');
+    if (!formData.phone.trim()) {
+      newErrors.phone = 'Phone number is required';
+    } else if (digitsOnly.length < 7) {
+      newErrors.phone = 'Please enter a valid phone number';
+    }
+
+    if (!formData.country) {
+      newErrors.country = 'Country is required';
+    }
+
+    if (!formData.enquiryType) {
+      newErrors.enquiryType = 'Enquiry type is required';
+    }
+
+    if (!formData.message.trim()) {
+      newErrors.message = 'Message is required';
+    }
+
+    if (!formData.agreed) {
+      newErrors.agreed = 'Please agree to the privacy policy';
+    }
+
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setIsSubmitted(true);
+    setSubmitError('');
+
+    if (!validateForm()) {
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    try {
+      const fullPhoneNumber = `${formData.countryCode} ${formData.phone}`.trim();
+
+      const payload = {
+        fullName: formData.fullName.trim(),
+        company: (formData.companyName || '').trim(),
+        email: formData.email.trim(),
+        phoneNumber: fullPhoneNumber,
+        country: formData.country,
+        etype: formData.enquiryType,
+        subject: (formData.subject || '').trim(),
+        Message: formData.message.trim().replace(/[\r\n]+/g, ' '),
+      };
+
+      const response = await fetch(CONTACT_API_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        let errMsg = 'Failed to submit the form. Please try again later.';
+        try {
+          const errBody = await response.json();
+          if (errBody?.errors?.length) {
+            errMsg = errBody.errors.join('\n');
+          } else if (errBody?.message) {
+            errMsg = errBody.message;
+          }
+        } catch (_) {}
+        throw new Error(errMsg);
+      }
+
+      setIsSubmitted(true);
+      setFormData({
+        fullName: '',
+        companyName: '',
+        email: '',
+        phone: '',
+        countryCode: '+91',
+        country: '',
+        enquiryType: '',
+        subject: '',
+        message: '',
+        agreed: false,
+      });
+      setAttachedFile(null);
+      setErrors({});
+    } catch (error) {
+      console.error('Contact form submission error:', error);
+      setSubmitError(error.message || 'Failed to submit the form. Please try again later.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -640,11 +798,14 @@ const ContactForm = () => {
               className="contact-submit-btn"
               onClick={() => {
                 setIsSubmitted(false);
+                setSubmitError('');
+                setErrors({});
                 setFormData({
                   fullName: '',
                   companyName: '',
                   email: '',
                   phone: '',
+                  countryCode: '+91',
                   country: '',
                   enquiryType: '',
                   subject: '',
@@ -658,7 +819,7 @@ const ContactForm = () => {
             </button>
           </div>
         ) : (
-          <form className="contact-form-body" onSubmit={handleSubmit}>
+          <form className="contact-form-body" onSubmit={handleSubmit} noValidate>
             {/* 2-Column Row 1: Full Name & Company Name */}
             <div className="contact-form-row">
               <div className="contact-field-group">
@@ -669,12 +830,13 @@ const ContactForm = () => {
                   type="text"
                   id="fullName"
                   name="fullName"
-                  className="contact-input-field"
+                  className={`contact-input-field ${errors.fullName ? 'has-error' : ''}`}
                   placeholder="Your full name"
                   value={formData.fullName}
                   onChange={handleChange}
                   required
                 />
+                {errors.fullName && <span className="contact-field-error">{errors.fullName}</span>}
               </div>
 
               <div className="contact-field-group">
@@ -703,12 +865,13 @@ const ContactForm = () => {
                   type="email"
                   id="email"
                   name="email"
-                  className="contact-input-field"
+                  className={`contact-input-field ${errors.email ? 'has-error' : ''}`}
                   placeholder="your@email.com"
                   value={formData.email}
                   onChange={handleChange}
                   required
                 />
+                {errors.email && <span className="contact-field-error">{errors.email}</span>}
               </div>
 
               <div className="contact-field-group">
@@ -717,12 +880,12 @@ const ContactForm = () => {
                 </label>
                 <PhoneInputWithCountry
                   value={formData.phone}
-                  onChange={handleChange}
+                  onChange={handlePhoneChange}
                   countryCode={formData.countryCode}
-                  onCountryCodeChange={(newCode) =>
-                    setFormData((prev) => ({ ...prev, countryCode: newCode }))
-                  }
+                  onCountryCodeChange={handleCountryCodeChange}
+                  hasError={!!errors.phone}
                 />
+                {errors.phone && <span className="contact-field-error">{errors.phone}</span>}
               </div>
             </div>
 
@@ -730,7 +893,7 @@ const ContactForm = () => {
             <div className="contact-form-row">
               <div className="contact-field-group">
                 <label className="contact-field-label" htmlFor="country">
-                  Country
+                  Country *
                 </label>
                 <CustomSelect
                   id="country"
@@ -740,12 +903,15 @@ const ContactForm = () => {
                   options={allCountries}
                   placeholder="Select Country"
                   searchable={true}
+                  required
+                  hasError={!!errors.country}
                 />
+                {errors.country && <span className="contact-field-error">{errors.country}</span>}
               </div>
 
               <div className="contact-field-group">
                 <label className="contact-field-label" htmlFor="enquiryType">
-                  Enquiry Type
+                  Enquiry Type *
                 </label>
                 <CustomSelect
                   id="enquiryType"
@@ -754,7 +920,10 @@ const ContactForm = () => {
                   onChange={handleChange}
                   options={enquiryTypeOptions}
                   placeholder="Select Enquiry Type"
+                  required
+                  hasError={!!errors.enquiryType}
                 />
+                {errors.enquiryType && <span className="contact-field-error">{errors.enquiryType}</span>}
               </div>
             </div>
 
@@ -782,12 +951,13 @@ const ContactForm = () => {
               <textarea
                 id="message"
                 name="message"
-                className="contact-textarea-field"
+                className={`contact-textarea-field ${errors.message ? 'has-error' : ''}`}
                 placeholder="Describe your enquiry in detail..."
                 value={formData.message}
                 onChange={handleChange}
                 required
               />
+              {errors.message && <span className="contact-field-error">{errors.message}</span>}
             </div>
 
             {/* File Upload Box */}
@@ -819,6 +989,7 @@ const ContactForm = () => {
                   </p>
                 )}
               </div>
+              {errors.document && <span className="contact-field-error" style={{ marginTop: '8px' }}>{errors.document}</span>}
             </div>
 
             {/* Terms Privacy Card */}
@@ -840,11 +1011,26 @@ const ContactForm = () => {
                 and consent to Viyash Scientific Limited processing my data for the purpose of responding to this enquiry. Data will not be shared with third parties without consent.
               </label>
             </div>
+            {errors.agreed && <span className="contact-field-error" style={{ marginBottom: '8px' }}>{errors.agreed}</span>}
+
+            {/* Error Banner */}
+            {submitError && (
+              <div className="contact-error-banner" role="alert">
+                <span>⚠️</span>
+                <span>{submitError}</span>
+              </div>
+            )}
 
             {/* Submit Button */}
-            <button type="submit" className="contact-submit-btn">
-              <span>Submit Enquiry</span>
-              <span aria-hidden="true">→</span>
+            <button type="submit" className="contact-submit-btn" disabled={isSubmitting}>
+              {isSubmitting ? (
+                <span>Submitting...</span>
+              ) : (
+                <>
+                  <span>Submit Enquiry</span>
+                  <span aria-hidden="true">→</span>
+                </>
+              )}
             </button>
 
             {/* Response Time Note */}

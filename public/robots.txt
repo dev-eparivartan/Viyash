@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viyash.com/sitemap.xml
+Sitemap: https://www.viyash.com/sitemap.xml

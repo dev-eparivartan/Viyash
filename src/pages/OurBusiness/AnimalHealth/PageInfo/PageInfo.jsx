@@ -45,7 +45,7 @@ const PageInfo = () => {
       id: 3,
       badge: '',
       number: '5',
-      tag: 'Manufacturing Sites (USFDA, EUGMP,\nMAPA, Turkish GMP)',
+      tag: 'Manufacturing Sites (EUGMP,\nMAPA, Turkish GMP)',
       color: '#0D9488',
       badgeBg: '#0D9488',
       cardBg: 'linear-gradient(135deg, #FFFFFF 50%, #F0FDFA 100%)',
