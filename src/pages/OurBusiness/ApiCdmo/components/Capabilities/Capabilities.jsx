@@ -123,7 +123,7 @@ const cards = [
           strokeWidth="2.125" strokeLinecap="round" strokeLinejoin="round" stroke="white"/>
       </svg>
     ),
-    value: '11+',
+    value: '10',
     title: 'Facilities',
     desc: 'Manufacturing at scale',
   },

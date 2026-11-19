@@ -25,7 +25,7 @@ const statCardsData = [
   },
   {
     id: 2,
-    value: '11',
+    value: '10',
     title: 'Global Regulatory Approved Facilities',
     tag: 'USFDA, EU GMP, WHO-GMP',
     color: '#9333EA',
