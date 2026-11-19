@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SecHeading from '../../../../components/SecHeading/SecHeading';
+import Toast from '../../../../components/common/Toast/Toast';
+import PhoneInputWithCountry from '../../../../components/common/PhoneInputWithCountry/PhoneInputWithCountry';
 import { CAREERS_API_ENDPOINT } from '../../../../config/apiConfig';
 import './Application.css';
 
@@ -9,6 +11,7 @@ const Application = () => {
     fullName: '',
     email: '',
     phone: '',
+    countryCode: '+91',
     location: '',
     position: '',
     experience: '',
@@ -24,6 +27,7 @@ const Application = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
   const [errors, setErrors] = useState({});
+  const [toast, setToast] = useState(null);
 
   const [positionDropdownOpen, setPositionDropdownOpen] = useState(false);
   const [experienceDropdownOpen, setExperienceDropdownOpen] = useState(false);
@@ -82,6 +86,27 @@ const Application = () => {
 
     if (errors[name]) {
       setErrors((prev) => ({ ...prev, [name]: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
+  };
+
+  const handlePhoneChange = (e) => {
+    const val = e.target.value.replace(/[^\d\s\-()]/g, '');
+    setFormData((prev) => ({ ...prev, phone: val }));
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
+    }
+  };
+
+  const handleCountryCodeChange = (newCode) => {
+    setFormData((prev) => ({ ...prev, countryCode: newCode }));
+    if (errors.phone) {
+      setErrors((prev) => ({ ...prev, phone: '' }));
     }
     if (submitError) {
       setSubmitError('');
@@ -185,6 +210,11 @@ const Application = () => {
       if (!formData.position) {
         setPositionDropdownOpen(true);
       }
+      setToast({
+        type: 'error',
+        title: 'Application Incomplete',
+        message: 'Please fill in all mandatory fields and attach your resume before submitting.',
+      });
       return;
     }
 
@@ -200,10 +230,13 @@ const Application = () => {
       // Sanitized experience: strip special characters
       const safeExperience = (formData.experience || '').replace(/[^A-Za-z0-9\s]/g, '').trim();
 
+      const cleanPhone = formData.phone.replace(/[\s\-()]/g, '');
+      const fullPhoneNumber = `${formData.countryCode || '+91'}${cleanPhone}`;
+
       requestData.append('fullName', formData.fullName.trim());
       requestData.append('firstName', formData.fullName.trim());
       requestData.append('email', formData.email.trim());
-      requestData.append('phoneNumber', formData.phone.trim());
+      requestData.append('phoneNumber', fullPhoneNumber);
       requestData.append('location', (formData.location || '').trim());
       requestData.append('applying', sanitizedPosition);
       requestData.append('experience', safeExperience);
@@ -241,10 +274,16 @@ const Application = () => {
       }
 
       setSubmitted(true);
+      setToast({
+        type: 'success',
+        title: 'Application Submitted Successfully!',
+        message: 'Thank you for applying. Our talent acquisition team will review your application shortly.',
+      });
       setFormData({
         fullName: '',
         email: '',
         phone: '',
+        countryCode: '+91',
         location: '',
         position: '',
         experience: '',
@@ -260,7 +299,13 @@ const Application = () => {
       setErrors({});
     } catch (error) {
       console.error('Careers form submission error:', error);
-      setSubmitError(error.message || 'Failed to submit the application. Please try again later.');
+      const errMsg = error.message || 'Failed to submit the application. Please try again later.';
+      setSubmitError(errMsg);
+      setToast({
+        type: 'error',
+        title: 'Submission Failed',
+        message: errMsg,
+      });
     } finally {
       setIsSubmitting(false);
     }
@@ -268,6 +313,7 @@ const Application = () => {
 
   return (
     <section className="application-section" id="apply-now" aria-label="Submit Your Application">
+      <Toast toast={toast} onClose={() => setToast(null)} />
       <div className="application-container">
         {/* Section Heading */}
         <SecHeading
@@ -388,21 +434,14 @@ const Application = () => {
                   <label htmlFor="phone" className="application-label">
                     Phone Number <span className="req">*</span>
                   </label>
-                  <div className="application-input-wrap">
-                    <svg className="field-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                    </svg>
-                    <input
-                      type="tel"
-                      id="phone"
-                      name="phone"
-                      placeholder="+91 XXXXX XXXXX"
-                      value={formData.phone}
-                      onChange={handleInputChange}
-                      required
-                      className={`application-input ${errors.phone ? 'has-error' : ''}`}
-                    />
-                  </div>
+                  <PhoneInputWithCountry
+                    value={formData.phone}
+                    onChange={handlePhoneChange}
+                    countryCode={formData.countryCode}
+                    onCountryCodeChange={handleCountryCodeChange}
+                    hasError={!!errors.phone}
+                    placeholder="98765 43210"
+                  />
                   {errors.phone && <span className="application-field-error">{errors.phone}</span>}
                 </div>
 
