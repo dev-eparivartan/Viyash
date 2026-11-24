@@ -81,7 +81,6 @@ const StockExchange = () => {
             <div className="card-header-bar">
               <div className="card-header-title-wrap">
                 <h3 className="card-header-title">Stock Exchange Correspondence</h3>
-                <span className="stock-result-count">{filteredDocuments.length} Documents</span>
               </div>
 
               {/* Search Control */}
@@ -132,7 +131,7 @@ const StockExchange = () => {
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
                 <span className="stock-group-label">
-                  Filings ({filteredDocuments.length} total • Showing page {currentPage} of {totalPages})
+                  Filings (Showing page {currentPage} of {totalPages})
                 </span>
               </div>
 

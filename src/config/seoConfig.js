@@ -1,77 +1,78 @@
-// Centralized SEO Configuration for all Viyash Life Sciences Pages
+// Centralized SEO Configuration for all Viyash Scientific Pages
+// Sourced from Viyash_Scientific_Website_SEO_Metadata.docx
 // Titles are strictly optimized (50-60 characters)
 // Descriptions are strictly optimized (145-160 characters)
 
 export const DEFAULT_SEO = {
-  title: 'Viyash Life Sciences | Integrated Pharma, APIs & CDMO Leader',
+  title: 'Viyash Scientific | Integrated APIs, Formulations & CDMO',
   description:
-    'Viyash Life Sciences is a global pharmaceutical enterprise offering high-potency APIs, custom CDMO services, and formulations across 15+ GMP facilities.',
+    'Integrated pharma company making intermediates, APIs and formulations for human and animal health, with 16 manufacturing sites and customers in 150+ countries.',
   keywords:
-    'Viyash Life Sciences, active pharmaceutical ingredients, API manufacturer, CDMO, formulations, animal health, Alivira, pharma India',
+    'Viyash Scientific, integrated pharmaceutical company, API manufacturer, CDMO services, human health formulations, animal health formulation, molecule to market',
 };
 
 export const SEO_PAGES = {
   // 1. Home
   home: {
-    title: 'Viyash Life Sciences | Integrated Pharma, APIs & CDMO Leader',
+    title: 'Viyash Scientific | Integrated APIs, Formulations & CDMO',
     description:
-      'Viyash Life Sciences is a global pharmaceutical enterprise offering high-potency APIs, custom CDMO services, and formulations across 15+ GMP facilities.',
+      'Integrated pharma company making intermediates, APIs and formulations for human and animal health, with 16 manufacturing sites and customers in 150+ countries.',
     keywords:
-      'Viyash Life Sciences, integrated pharmaceutical enterprise, CDMO leader, high potency APIs, global pharma manufacturing',
+      'Viyash Scientific, integrated pharmaceutical company, API manufacturer, CDMO services, human health formulations, animal health formulation, molecule to market',
   },
 
   // 2. About Us
   about: {
-    title: 'About Viyash | Global Pharmaceutical Innovation & Leadership',
+    title: 'About Viyash Scientific | Vision, Leadership & Our Journey',
     description:
-      'Discover Viyash Life Sciences, an innovation-driven pharmaceutical leader with 25+ years of excellence, global leadership, and backward integration.',
+      'Viyash Scientific unites Viyash Life Sciences and SeQuent Scientific into one human and animal health company, from intermediates and APIs to formulations.',
     keywords:
-      'About Viyash, pharmaceutical leadership, pharma innovation, backward integrated pharma, global life sciences company',
+      'About Viyash Scientific, Viyash leadership team, Viyash board of directors, SeQuent Scientific, Viyash vision and mission, Viyash history',
   },
 
   // 3. Manufacturing
   manufacturing: {
-    title: 'Global Manufacturing Facilities | USFDA & EU-GMP | Viyash',
+    title: 'Manufacturing Network | 16 Sites | Viyash',
     description:
-      "Explore Viyash's 15+ world-class, globally accredited USFDA & EU-GMP manufacturing facilities providing high-potency APIs and complex formulation scale.",
+      'Viyash runs 16 manufacturing sites across four continents: 10 API and 6 finished-dosage facilities approved by USFDA, EU-GMP, WHO-GMP, ANVISA and others.',
     keywords:
-      'USFDA approved pharma facilities, EU-GMP manufacturing, high potency API plants, pharma manufacturing India, commercial scale formulations',
+      'USFDA approved API facilities, EU-GMP manufacturing, high potency API manufacturing, cytotoxic OEB 4/5 containment, pharma manufacturing India, finished dosage facilities',
   },
 
   // 4. Research & Development
   research: {
-    title: 'Research & Development | Advanced Chemistry & Scale | Viyash',
+    title: 'Research & Development | API & Formulation R&D | Viyash',
     description:
-      'Driven by 335+ research scientists, Viyash R&D pioneers complex chemical synthesis, flow chemistry, and novel formulation development for global markets.',
+      "335+ scientists across 5 R&D centres in India, Spain, Turkey and Brazil drive Viyash's cytotoxic, complex API and formulation development with 190+ patents filed.",
     keywords:
-      'pharmaceutical R&D, 335+ scientists, flow chemistry, complex chemical synthesis, formulation development, process chemistry',
+      'Pharmaceutical R&D, 335+ scientists, cytotoxic API development, complex chemistry, formulation development, DMF filings, pharma patents, Animal Health',
   },
 
   // 5. API & CDMO
   apiCdmo: {
-    title: 'API & CDMO Solutions | Custom Chemical Synthesis | Viyash',
+    title: 'API & CDMO Services | Complex & Niche APIs | Viyash',
     description:
-      'End-to-end CDMO partner offering clinical-to-commercial scale, custom chemical synthesis, complex APIs, and global regulatory filings with speed and quality.',
+      '110+ commercial APIs, in-house intermediates and end-to-end CDMO from early development to commercial supply, from USFDA and EU-GMP approved facilities.',
     keywords:
-      'CDMO pharma services, custom chemical synthesis, active pharmaceutical ingredients, clinical to commercial scale, USDMF filings',
+      'API manufacturer, CDMO services, complex and niche APIs, backward integrated intermediates, contract manufacturing CMO, high potent cytotoxic APIs',
   },
 
   // 6. Human Health
   humanHealth: {
-    title: 'Human Health APIs & Formulations | Key Therapeutics | Viyash',
+    title: 'Human Health Formulations | USFDA-Approved US Site | Viyash',
     description:
-      "Explore Viyash's human health portfolio spanning essential APIs, oral solids, and injectables across cardiology, oncology, CNS, and anti-diabetic segments.",
+      "Viyash's USFDA-approved US facility offers 1.2bn+ solid-dose capacity, 35+ commercial products and Para IV filings, with CDMO, co-development and licensing.",
     keywords:
-      'human health APIs, finished formulations, cardiology APIs, oncology pharmaceuticals, CNS medications, oral solid dosage',
+      'finished formulations, US generics manufacturing, oral solid dosage CDMO, ANDA out-licensing, Paragraph IV filings, tariff-free US supply',
   },
 
   // 7. Animal Health
   animalHealth: {
-    title: 'Animal Health & Veterinary Formulations | Alivira Viyash',
+    title: 'Animal Health | Veterinary Formulations & APIs | Alivira',
     description:
-      'Through Alivira, Viyash delivers premier veterinary pharmaceuticals, animal health APIs, and formulations for livestock and companion animals worldwide.',
+      'Through Alivira Animal Health, Viyash offers 140+ veterinary formulations for cattle, poultry, swine and pets, made in India, Spain, Turkey and Brazil.',
     keywords:
-      'Alivira animal health, veterinary APIs, veterinary formulations, livestock healthcare, companion animal pharmaceuticals',
+      'Alivira Animal Health, veterinary formulations, veterinary APIs, cattle and poultry health, companion animal products, animal health manufacturing',
   },
 
   // 8. Product Catalog / API Details
@@ -85,29 +86,29 @@ export const SEO_PAGES = {
 
   // 9. Sustainability & CSR
   sustainability: {
-    title: 'Sustainability & ESG Commitments | Viyash Life Sciences',
+    title: 'Sustainability & ESG | ZLD, Solar & CSR | Viyash Scientific',
     description:
-      'Committed to sustainable pharma: GRI-aligned ESG reporting, SBTi targets, green chemistry, zero liquid discharge (ZLD), and community empowerment initiatives.',
+      "Viyash's ESG commitments: SBTi-validated targets, GRI-based reporting, zero liquid discharge, 2,780 kWp solar, ISO 14001 & 45001 and community CSR programmes.",
     keywords:
-      'ESG pharma, sustainable pharmaceutical manufacturing, SBTi targets, green chemistry, zero liquid discharge, CSR Viyash',
+      'pharma ESG, sustainable pharmaceutical manufacturing, SBTi validated targets, zero liquid discharge, Viyash ESG report, CSR Viyash',
   },
 
   // 10. Careers
   careers: {
-    title: 'Careers at Viyash | Join Our Science & Innovation Team',
+    title: 'Careers at Viyash Scientific | Join Our Science Team',
     description:
-      'Build a purpose-driven career in pharmaceuticals. Explore job openings in scientific research, quality assurance, engineering, and global manufacturing.',
+      'Build a pharma career with Viyash Scientific: 3,300+ people across 16 sites in human health, animal health, APIs and CDMO. Submit your application online.',
     keywords:
-      'pharma careers, life sciences jobs, pharmaceutical scientist hiring, QA jobs pharma, jobs at Viyash',
+      'Pharma careers, Viyash Scientific jobs, pharmaceutical jobs Hyderabad, API manufacturing jobs, Formulation manufacturing Job, life sciences careers, jobs at Viyash, Animal Formulation, Human Formulation, CDMO',
   },
 
   // 11. Contact Us
   contact: {
-    title: 'Contact Us | Headquarters & Global Office Locations | Viyash',
+    title: 'Contact Viyash Scientific | Hyderabad Head office, Thane & R&D Centre',
     description:
-      'Connect with Viyash Life Sciences. Contact our Hyderabad headquarters, Thane office, global manufacturing sites, or submit a business inquiry online.',
+      'Reach Viyash Scientific at our Hyderabad head office, Thane corporate office or Jeedimetla R&D centre, or send a business, investor or media enquiry online.',
     keywords:
-      'Contact Viyash Life Sciences, Viyash Hyderabad office, Thane office address, pharmaceutical supplier contact, business inquiry',
+      'Contact Viyash Scientific, Viyash Hyderabad office, Viyash Thane office, Viyash R&D centre Jeedimetla, pharmaceutical business enquiry',
   },
 
   // 12. Financials
@@ -184,18 +185,20 @@ export const SEO_PAGES = {
 
   // 20. Privacy Policy
   privacy: {
-    title: 'Privacy Policy | Data Protection & Cookies Notice | Viyash',
+    title: 'Privacy Policy | Data Protection & Cookies | Viyash',
     description:
-      'Read the Viyash Life Sciences privacy policy to understand how we collect, protect, process, and respect your personal information and online data.',
-    keywords: 'privacy policy, data protection, cookies notice, Viyash legal',
+      'Read the Viyash Scientific privacy policy: how we collect, use, share and protect your personal data, how we use cookies, and your rights over your data.',
+    keywords:
+      'privacy policy, data protection, cookies policy, personal data, Viyash legal',
   },
 
   // 21. Terms of Use
   terms: {
-    title: 'Terms of Use & Legal Disclaimer | Viyash Life Sciences',
+    title: 'Terms of Use & Legal Disclaimer | Viyash Scientific',
     description:
-      'Review the terms and conditions governing access, intellectual property, and use of the official Viyash Life Sciences website and online services.',
-    keywords: 'terms of use, terms and conditions, legal disclaimer, Viyash terms',
+      'Terms governing use of the Viyash Scientific website, including intellectual property, the product information disclaimer, liability and governing law.',
+    keywords:
+      'terms of use, terms and conditions, legal disclaimer, website terms, Viyash legal',
   },
 };
 
@@ -204,6 +207,7 @@ export const ROUTE_TO_SEO_KEY = {
   '/': 'home',
   '/about': 'about',
   '/about-us': 'about',
+  '/contact': 'contact',
   '/contact-us': 'contact',
   '/careers': 'careers',
   '/sustainability': 'sustainability',
@@ -231,6 +235,7 @@ export const ROUTE_TO_SEO_KEY = {
   '/cop-governance': 'copGovernance',
   '/CorporateGovernance': 'copGovernance',
   '/investors/disclosure-under-regulation-46': 'regulation',
+  '/disclosure-under-regulation-46': 'regulation',
   '/investors/stock-exchange-correspondence': 'stockExchange',
   '/stock-exchange': 'stockExchange',
   '/stock-exchange-correspondence': 'stockExchange',
@@ -271,7 +276,7 @@ export const getSeoForPath = (pathname) => {
         .join(' ');
       return {
         title: `${formattedSlug} API | Active Pharmaceutical Ingredient | Viyash`,
-        description: `Explore ${formattedSlug} API specifications, therapeutic categories, CAS details, and global regulatory filings from Viyash Life Sciences.`,
+        description: `Explore ${formattedSlug} API specifications, therapeutic categories, CAS details, and global regulatory filings from Viyash Scientific.`,
         keywords: `${formattedSlug} API, ${formattedSlug} manufacturer, active pharmaceutical ingredient, Viyash API catalog`,
       };
     }

@@ -51,7 +51,6 @@ const SchemeOfArrangement = () => {
             <div className="card-header-bar">
               <div className="card-header-title-wrap">
                 <h3 className="card-header-title">Scheme Documents</h3>
-                <span className="scheme-result-count">{filteredDocs.length} Documents</span>
               </div>
 
               {/* Search Control */}

@@ -180,13 +180,13 @@ const LEADERSHIP = [
     img: imgMallikharjuna,
     bio: 'Dr. Mallikharjuna brings over 30 years of rich experience in strategic human resource management, industrial relations, organizational development, talent management, employee engagement, business partnering, reward and recognition, Legal and HR technology. He has held leadership positions with reputed organizations, including Mylan Laboratories, Mahindra & Mahindra, Kewalram Chanrai Group, and Biological E. Limited.\n\nHe has extensive experience in HR transformation, mergers and acquisitions, workforce integration, organizational restructuring, and people strategy across domestic and international operations.'
   },
-  {
-    id: 10,
-    name: 'Dr. Pankaj Lohan',
-    position: 'Business Head, Animal Health - India',
-    img: imgPankajLohan,
-    bio: 'Dr. Pankaj Lohan has over 27 years of experience in animal health and pet food industry, with leadership roles across leading multinationals like Zoetis, MARS, RANBAXY across the poultry, cattle, companion animal pharma & vaccine businesses including Pet food. He is a trained Veterinary graduate from Veterinary College, Mhow and an alumnus of ICFAI Business School.'
-  },
+  // {Filings
+  //   id: 10,
+  //   name: 'Dr. Pankaj Lohan',
+  //   position: 'Business Head, Animal Health - India',
+  //   img: imgPankajLohan,
+  //   bio: 'Dr. Pankaj Lohan has over 27 years of experience in animal health and pet food industry, with leadership roles across leading multinationals like Zoetis, MARS, RANBAXY across the poultry, cattle, companion animal pharma & vaccine businesses including Pet food. He is a trained Veterinary graduate from Veterinary College, Mhow and an alumnus of ICFAI Business School.'
+  // },
   // {
   //   id: 11,
   //   name: 'Mr. Ramon Vila',

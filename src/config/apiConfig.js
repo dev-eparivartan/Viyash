@@ -4,7 +4,7 @@
  * Defaults to the active backend server.
  */
 export const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || 'https://viyash.whysocial.in'
+  import.meta.env.VITE_API_BASE_URL || 'https://viyash.com'
 ).replace(/\/+$/, '');
 
 export const CONTACT_API_ENDPOINT = `${API_BASE_URL}/apis/getInTouch`;
