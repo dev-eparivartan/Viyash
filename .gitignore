@@ -30,7 +30,5 @@ dist-ssr
 updates/
 dump/
 
-# Large static PDFs (hosted at https://viyash.whysocial.in/files/)
-/files/*
-!/files/manifest.json
-!/files/data/
+# Large static PDFs & data (hosted on server)
+/files/
