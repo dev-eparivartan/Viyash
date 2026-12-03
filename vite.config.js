@@ -26,6 +26,7 @@ function serveRootFilesPlugin() {
               '.jpg': 'image/jpeg',
               '.jpeg': 'image/jpeg',
               '.webp': 'image/webp',
+              '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
             }
             if (mimeTypes[ext]) {
               res.setHeader('Content-Type', mimeTypes[ext])

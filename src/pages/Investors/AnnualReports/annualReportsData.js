@@ -4,14 +4,14 @@
 export const annualReportsList = [
   {
     "id": "ar-1",
-    "title": "Draft Viyash AOA",
-    "period": "2025-2026",
-    "year": "2025-2026",
-    "file": "DraftVIYASHAOA.pdf",
-    "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2025-2026/DraftVIYASHAOA.pdf"
+    "title": "Viyash Scientific Website SEO Metadata",
+    "period": "2026-27",
+    "year": "2026-27",
+    "file": "Viyash_Scientific_Website_SEO_Metadata.docx",
+    "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2026-2027/Viyash_Scientific_Website_SEO_Metadata.docx"
   },
   {
-    "id": "ar-2",
+    "id": "ar-3",
     "title": "MGT-7",
     "period": "2025-2026",
     "year": "2025-2026",
@@ -19,7 +19,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2025-2026/MGT-7 2025-2026.pdf"
   },
   {
-    "id": "ar-3",
+    "id": "ar-4",
     "title": "ESOP Disclosure 2025-26",
     "period": "2025-2026",
     "year": "2025-2026",
@@ -27,7 +27,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2025-2026/ESOP-Disclosure-2025-26-1.pdf"
   },
   {
-    "id": "ar-4",
+    "id": "ar-5",
     "title": "Business Responsibility and Sustainability Report FY 2025-26",
     "period": "2025-2026",
     "year": "2025-2026",
@@ -35,7 +35,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2025-2026/BRSR 2025-2026.pdf"
   },
   {
-    "id": "ar-5",
+    "id": "ar-6",
     "title": "Annual Report FY 2025-26",
     "period": "2025-2026",
     "year": "2025-2026",
@@ -43,7 +43,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2025-2026/Annual-Report-FY-2025-26.pdf"
   },
   {
-    "id": "ar-6",
+    "id": "ar-7",
     "title": "MGT-7 2024-25",
     "period": "2024-2025",
     "year": "2024-2025",
@@ -51,7 +51,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2024-2025/MGT-7 2024-25.pdf"
   },
   {
-    "id": "ar-7",
+    "id": "ar-8",
     "title": "ESOP Disclosure",
     "period": "2024-2025",
     "year": "2024-2025",
@@ -59,7 +59,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2024-2025/ESOP Disclosure.pdf"
   },
   {
-    "id": "ar-8",
+    "id": "ar-9",
     "title": "Business Responsibility and Sustainability Report FY 2024-25",
     "period": "2024-2025",
     "year": "2024-2025",
@@ -67,7 +67,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2024-2025/Business Responsibility and Sustainability Report FY 2024-25.pdf"
   },
   {
-    "id": "ar-9",
+    "id": "ar-10",
     "title": "Annual Report FY 2024-25",
     "period": "2024-2025",
     "year": "2024-2025",
@@ -75,7 +75,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2024-2025/Annual Report FY 2024-25.pdf"
   },
   {
-    "id": "ar-10",
+    "id": "ar-11",
     "title": "MGT-7 2023-24",
     "period": "2023-2024",
     "year": "2023-2024",
@@ -83,7 +83,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2023-2024/MGT-7 2023-24.pdf"
   },
   {
-    "id": "ar-11",
+    "id": "ar-12",
     "title": "Business Responsibility and Sustainability FY 23-24",
     "period": "2023-2024",
     "year": "2023-2024",
@@ -91,7 +91,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2023-2024/Business Responsibility and Sustainability FY 23-24.pdf"
   },
   {
-    "id": "ar-12",
+    "id": "ar-13",
     "title": "Annual Report 2023-24",
     "period": "2023-2024",
     "year": "2023-2024",
@@ -99,7 +99,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2023-2024/Annual Report 2023-24.pdf"
   },
   {
-    "id": "ar-13",
+    "id": "ar-14",
     "title": "Business Responsibility and Sustainability FY 22-23",
     "period": "2022-2023",
     "year": "2022-2023",
@@ -107,7 +107,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2022-2023/Business Responsibility and Sustainability FY 22-23.pdf"
   },
   {
-    "id": "ar-14",
+    "id": "ar-15",
     "title": "Postal ballot notice Sept 20, 2023",
     "period": "2022-2023",
     "year": "2022-2023",
@@ -115,7 +115,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2022-2023/Postal ballot notice Sept 20, 2023.pdf"
   },
   {
-    "id": "ar-15",
+    "id": "ar-16",
     "title": "MGT 7 2022-23",
     "period": "2022-2023",
     "year": "2022-2023",
@@ -123,7 +123,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2022-2023/MGT 7 2022-23.pdf"
   },
   {
-    "id": "ar-16",
+    "id": "ar-17",
     "title": "Annual Report 2022-23",
     "period": "2022-2023",
     "year": "2022-2023",
@@ -131,7 +131,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2022-2023/Annual Report 2022-23.pdf"
   },
   {
-    "id": "ar-17",
+    "id": "ar-18",
     "title": "Postal Ballot Notice-November 10, 2022",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -139,7 +139,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Postal Ballot Notice-November 10, 2022.pdf"
   },
   {
-    "id": "ar-18",
+    "id": "ar-19",
     "title": "Certificate under 163(2)",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -147,7 +147,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Certificate under 163(2).pdf"
   },
   {
-    "id": "ar-19",
+    "id": "ar-20",
     "title": "Business Responsibility Report FY 2021-22",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -155,7 +155,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Business Responsibility Report FY 2021-22.pdf"
   },
   {
-    "id": "ar-20",
+    "id": "ar-21",
     "title": "AGM Notice 2021-22",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -163,7 +163,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/AGM Notice 2021-22.pdf"
   },
   {
-    "id": "ar-21",
+    "id": "ar-22",
     "title": "Annual Report 2021-22",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -171,7 +171,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Annual Report 2021-22.pdf"
   },
   {
-    "id": "ar-22",
+    "id": "ar-23",
     "title": "Annual Return 2021-22",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -179,7 +179,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Annual Return 2021-22.pdf"
   },
   {
-    "id": "ar-23",
+    "id": "ar-24",
     "title": "Report FY 2021-22",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -187,7 +187,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Report FY 2021-22.pdf"
   },
   {
-    "id": "ar-24",
+    "id": "ar-25",
     "title": "Postal Ballot Notice January 14, 2022",
     "period": "2021-2022",
     "year": "2021-2022",
@@ -195,7 +195,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2021-2022/Postal Ballot Notice January 14, 2022.pdf"
   },
   {
-    "id": "ar-25",
+    "id": "ar-26",
     "title": "2020-21",
     "period": "2020-2021",
     "year": "2020-2021",
@@ -203,7 +203,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2020-2021/2020-21.pdf"
   },
   {
-    "id": "ar-26",
+    "id": "ar-27",
     "title": "MGT-7;2020-21",
     "period": "2020-2021",
     "year": "2020-2021",
@@ -211,7 +211,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2020-2021/MGT-7;2020-21.pdf"
   },
   {
-    "id": "ar-27",
+    "id": "ar-28",
     "title": "Postal Ballot Notice February 08, 2021",
     "period": "2020-2021",
     "year": "2020-2021",
@@ -219,7 +219,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2020-2021/Postal Ballot Notice February 08, 2021.pdf"
   },
   {
-    "id": "ar-28",
+    "id": "ar-29",
     "title": "Postal Ballot Notice August 12, 2020",
     "period": "2020-2021",
     "year": "2020-2021",
@@ -227,7 +227,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2020-2021/Postal Ballot Notice August 12, 2020.pdf"
   },
   {
-    "id": "ar-29",
+    "id": "ar-30",
     "title": "Postal Ballot Notice December 14, 2020",
     "period": "2020-2021",
     "year": "2020-2021",
@@ -235,7 +235,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2020-2021/Postal Ballot Notice December 14, 2020.pdf"
   },
   {
-    "id": "ar-30",
+    "id": "ar-31",
     "title": "2019-20",
     "period": "2019-2020",
     "year": "2019-2020",
@@ -243,7 +243,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2019-2020/2019-20.pdf"
   },
   {
-    "id": "ar-31",
+    "id": "ar-32",
     "title": "MGT-9; 2019-20",
     "period": "2019-2020",
     "year": "2019-2020",
@@ -251,7 +251,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2019-2020/MGT-9; 2019-20.pdf"
   },
   {
-    "id": "ar-32",
+    "id": "ar-33",
     "title": "MGT-9; 2018-19",
     "period": "2018-2019",
     "year": "2018-2019",
@@ -259,7 +259,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2018-2019/MGT-9; 2018-19.pdf"
   },
   {
-    "id": "ar-33",
+    "id": "ar-34",
     "title": "MGT-7; 2018-19",
     "period": "2018-2019",
     "year": "2018-2019",
@@ -267,7 +267,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2018-2019/MGT-7; 2018-19.pdf"
   },
   {
-    "id": "ar-34",
+    "id": "ar-35",
     "title": "2018-19",
     "period": "2018-2019",
     "year": "2018-2019",
@@ -275,7 +275,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2018-2019/2018-19.pdf"
   },
   {
-    "id": "ar-35",
+    "id": "ar-36",
     "title": "2017-18",
     "period": "2017-2018",
     "year": "2017-2018",
@@ -283,7 +283,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2017-2018/2017-18.pdf"
   },
   {
-    "id": "ar-36",
+    "id": "ar-37",
     "title": "2016-17",
     "period": "2016-2017",
     "year": "2016-2017",
@@ -291,7 +291,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2016-2017/2016-17.pdf"
   },
   {
-    "id": "ar-37",
+    "id": "ar-38",
     "title": "Green Initiative Form",
     "period": "General",
     "year": "General",
@@ -299,7 +299,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_General/Green Initiative Form.pdf"
   },
   {
-    "id": "ar-38",
+    "id": "ar-39",
     "title": "2015-16",
     "period": "2015-2016",
     "year": "2015-2016",
@@ -307,7 +307,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2015-2016/2015-16.pdf"
   },
   {
-    "id": "ar-39",
+    "id": "ar-40",
     "title": "2014-15",
     "period": "2014-2015",
     "year": "2014-2015",
@@ -315,7 +315,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2014-2015/2014-15.pdf"
   },
   {
-    "id": "ar-40",
+    "id": "ar-41",
     "title": "2013-14",
     "period": "2013-2014",
     "year": "2013-2014",
@@ -323,7 +323,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2013-2014/2013-14.pdf"
   },
   {
-    "id": "ar-41",
+    "id": "ar-42",
     "title": "2012-13",
     "period": "2012-2013",
     "year": "2012-2013",
@@ -331,7 +331,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2012-2013/2012-13.pdf"
   },
   {
-    "id": "ar-42",
+    "id": "ar-43",
     "title": "2011-12",
     "period": "2011-2012",
     "year": "2011-2012",
@@ -339,7 +339,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2011-2012/2011-12.pdf"
   },
   {
-    "id": "ar-43",
+    "id": "ar-44",
     "title": "2010-11",
     "period": "2010-2011",
     "year": "2010-2011",
@@ -347,7 +347,7 @@ export const annualReportsList = [
     "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2010-2011/2010-11.pdf"
   },
   {
-    "id": "ar-44",
+    "id": "ar-45",
     "title": "2009-10",
     "period": "2009-2010",
     "year": "2009-2010",
