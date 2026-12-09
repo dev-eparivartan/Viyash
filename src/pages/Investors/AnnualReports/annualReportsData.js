@@ -3,14 +3,6 @@
 
 export const annualReportsList = [
   {
-    "id": "ar-1",
-    "title": "Viyash Scientific Website SEO Metadata",
-    "period": "2026-27",
-    "year": "2026-27",
-    "file": "Viyash_Scientific_Website_SEO_Metadata.docx",
-    "filePath": "/files/Annual_Reports_Pdfs/tb_annual_reports/lb_FY_2026-2027/Viyash_Scientific_Website_SEO_Metadata.docx"
-  },
-  {
     "id": "ar-3",
     "title": "MGT-7",
     "period": "2025-2026",

@@ -639,7 +639,7 @@ export const shareholdingPatternList = [
 export const dividendList = [
   {
     "id": "div-1",
-    "title": "2nd 100 Days Campaign \u2013 \\u201CSaksham Niveshak\\u201D",
+    "title": "2nd 100 Days Campaign – “Saksham Niveshak”",
     "period": "",
     "fileName": "unclaimed-dividendnew1.pdf",
     "filePath": "/files/Shareholder_Pdfs/tb_dividend/unclaimed-dividendnew1.pdf"
@@ -653,7 +653,7 @@ export const dividendList = [
   },
   {
     "id": "div-3",
-    "title": "100 Days Campaign \u2013 \\u201CSaksham Niveshak\\u201D",
+    "title": "100 Days Campaign – “Saksham Niveshak”",
     "period": "",
     "fileName": "unclaimed-dividend1.pdf",
     "filePath": "/files/Shareholder_Pdfs/tb_dividend/unclaimed-dividend1.pdf"
